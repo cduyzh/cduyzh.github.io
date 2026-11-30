@@ -99,12 +99,13 @@ if (!zipped.includes('dist/index.html')) die('压缩包里没有被 index.html')
 /* ---------- 说明文案 ---------- */
 
 const notesPath = valueOf('--notes');
+const viteVersion = run('npx', ['vite', '--version']).match(/\d+\.\d+\.\d+/)?.[0] ?? 'unknown';
 const notes = notesPath
   ? readFileSync(notesPath, 'utf8')
   : [
       `构建产物：\`${repoSlug}\` 站点，源提交 \`${shortHead}\`。`,
       '',
-      `- 工具链：Node ${process.version} / Vite ${run('npx', ['vite', '--version']).replace(/[^.\d]/g, '')}`,
+      `- 工具链：Node ${process.version} / Vite ${viteVersion}`,
       '- 命令：`tsc --noEmit` 通过后 `vite build`',
       `- 产物：${distFiles.length} 个文件`,
       '',
