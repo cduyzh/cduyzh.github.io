@@ -39,8 +39,8 @@ export const enProjects: LocalizedProject[] = [
     demoUrl: 'https://apps.cduyzh.top/iScreenshot/',
     repoUrl: 'https://github.com/cduyzh/SnapScreen',
     featured: true,
-    cover: '/assets/iscreenshot-concept.webp',
-    coverAlt: 'Concept artwork for capture and annotation, with a crop frame, long paper ribbon and arrow'
+    cover: '/assets/iscreenshot-project.webp',
+    coverAlt: 'iScreenshot concept artwork showing a macOS capture selection, arrow annotations, scrolling capture and recording indicator'
   },
   {
     id: '11',
@@ -62,8 +62,8 @@ export const enProjects: LocalizedProject[] = [
     demoUrl: 'https://apps.cduyzh.top/iTrans/',
     repoUrl: 'https://github.com/cduyzh/iTrans',
     featured: true,
-    cover: '/assets/itrans-concept.webp',
-    coverAlt: 'Translation concept artwork with speech bubbles connected by a bridge'
+    cover: '/assets/itrans-project.webp',
+    coverAlt: 'iTrans concept artwork showing selected English text and a side-by-side English and Chinese translation panel'
   },
   {
     id: '09',
@@ -84,8 +84,8 @@ export const enProjects: LocalizedProject[] = [
     ],
     qrCode: '/assets/cards-score-qrcode.jpg',
     featured: true,
-    cover: '/assets/cards-score-concept.webp',
-    coverAlt: 'Scorekeeping concept artwork with cards, scoring tokens and a notebook'
+    cover: '/assets/cards-score-project.webp',
+    coverAlt: 'Concept artwork of friends at a mahjong table recording four players’ scores on a phone'
   },
   {
     id: '14',
@@ -144,8 +144,8 @@ export const enProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-archive.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-archive-concept.webp',
-    coverAlt: 'Archive and speedrun concept artwork with indexed files and a race route'
+    cover: '/assets/hsr-archive-project.webp',
+    coverAlt: 'Chinese HSR archive concept artwork with Sparkle, Archer and other character portraits, four endgame modes, team filters and clear replays'
   },
   {
     id: '02',
@@ -166,8 +166,8 @@ export const enProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-trend.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-trend-concept.webp',
-    coverAlt: 'Paper-sculpture trend concept artwork, with illustrative values and curves'
+    cover: '/assets/hsr-trend-project.webp',
+    coverAlt: 'Chinese HSR trend concept artwork featuring Cocolia, Abundant Ebon Deer, Phantylia and Sunday, with an illustrative HP trend chart and wave composition'
   },
   {
     id: '15',
@@ -184,8 +184,8 @@ export const enProjects: LocalizedProject[] = [
     highlights: ['Calculate action value and speed thresholds', 'Simulate team action advance and buffs', 'Save and export battle plans'],
     demoUrl: 'https://hsr.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-action-lab-concept.webp',
-    coverAlt: 'Turn-planning concept artwork with multiple tracks and colored action balls'
+    cover: '/assets/hsr-action-lab-project.webp',
+    coverAlt: 'Chinese HSR Action Lab concept artwork with Sparkle, Archer, Rin Tohsaka and Robin on labeled action tracks, with action advance, skill points and energy simulation'
   },
   {
     id: '10',
@@ -207,8 +207,8 @@ export const enProjects: LocalizedProject[] = [
     demoUrl: 'https://panda.cduyzh.top/',
     repoUrl: 'https://github.com/cduyzh/panda-bicycle-svg-gallery',
     featured: true,
-    cover: '/assets/panda-concept.webp',
-    coverAlt: 'Project concept artwork of a handmade toy panda riding a bicycle'
+    cover: '/assets/panda-project.webp',
+    coverAlt: 'Panda Cycling Lab concept artwork with three SVG canvases comparing panda bicycle illustrations and Bezier control points'
   },
   {
     id: '03',

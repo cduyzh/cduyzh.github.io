@@ -1,0 +1,74 @@
+{
+  "description": "Initial project-specific portfolio artwork generation record. The current three HSR covers were superseded by scripts/artwork/hsr-cover-refinement.json.",
+  "model": "codex/gpt-image-2",
+  "quality": "high",
+  "requestedSize": "1536x960",
+  "generatedSize": "1586x992",
+  "publishedSize": "1280x800",
+  "webpQuality": 84,
+  "images": [
+    {
+      "slug": "iscreenshot",
+      "asset": "/assets/iscreenshot-project.webp",
+      "references": [
+        "public/assets/iscreenshot-icon.png"
+      ],
+      "prompt": "Use case: product-mockup. Asset: 16:10 portfolio cover for iScreenshot, a native macOS screen capture, annotation, scrolling screenshot and recording app. Design this image from the actual screenshot workflow, using the reference app icon only as brand/color reference. A refined, bright desktop software illustration with a large floating macOS screenshot editor in front of a soft sky-blue desktop. Within the editor a beautiful architectural interior photograph is being captured: crisp blue rectangular region-selection border with four corner handles, one bold red markup arrow, two tiny numbered annotation markers and a compact icon-only annotation toolbar. At the right, a tall narrow scrolling webpage capture showing three clearly continuous sections, partly behind the main editor. A small unobtrusive recording indicator with a red dot and tiny waveform suggests screen/audio recording. Blue, white and natural photographic tones; authentic flat glass native panels, precise readable geometry, no physical desk or computer hardware. Large visual elements understandable at thumbnail size, central 80 percent safe area; keep lower-left corner free for the site's small caption badge. Text: only 'iScreenshot' in small clean typography, no other body copy or invented marketing claims. This is a conceptual product visual, not an exact screenshot. No paper art, wooden objects, clay/toy rendering, abstract crop-frame sculpture, website lime palette, giant 3D icon, decorative sparkles, watermark or giant headline."
+    },
+    {
+      "slug": "mac-translator",
+      "asset": "/assets/itrans-project.webp",
+      "references": [
+        "../cduyzhTranslator/assets/ui-trans-google.png",
+        "../cduyzhTranslator/assets/app-icon.png"
+      ],
+      "prompt": "Use case: product-mockup. Asset: 16:10 project cover for iTrans, a native macOS selected-text translator for reading foreign documents. Reference image 1 is for the actual two-column translation interface STRUCTURE and blue-white native styling only. Replace all screenshot sample content and old window titles. Reference image 2 is the actual app identity. Show a believable close-up digital reading workspace: a softly defocused English article page behind, with one blue selected sentence; in front a beautiful native macOS floating translation panel with two wide columns and fine blue borders. Above the columns are discreet engine tabs reading exactly 'Google' and 'DeepSeek', a small 'iTrans' app name, and language headers 'English' and '简体中文'. Left column one large crisp sample 'Hello, world.'; right column its exact matching translation '你好，世界。'. These phrases are the main graphic: language conversion, not chat. Small copy and speaker outline icons complete the panel, no dense invented controls. Daylight white, clear azure, pale blue glass and ink typography; flat elegant software product visual with enough scale to read at thumbnail size. Central composition with generous edges, unobstructed lower-left for caption. Do not reproduce the reference's user name, old brand name, profanity or test phrases. No physical bridges, speech bubble sculptures, robots, paper craft, clay, wood, lime-green website styling, flags, watermark or large advertising headline. Concept artwork, not claimed exact screenshot."
+    },
+    {
+      "slug": "cards-score",
+      "asset": "/assets/cards-score-project.webp",
+      "references": [
+        "../微信小程序-麻将积分器/test/artifacts/ui-refresh/current/07-room.png"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: horizontal 16:10 portfolio cover for 打牌记分, a WeChat mini program that helps friends record points during mahjong, poker and board-game meetups. Create warm believable editorial lifestyle photography, not a software advertisement. A close three-quarter overhead view of a small home mahjong table in soft afternoon window light. Three friends' relaxed hands near a few naturally arranged ivory mahjong tiles and one modest cup of tea; no faces needed. Main subject: a modern smartphone resting beside the tiles, large and sharply legible in the foreground, showing a simple cream-and-forest-green four-person scorekeeping interface based on the reference's genuine cross-shaped four-player table layout. The screen header may read exactly '打牌记分', player labels 'A', 'B', 'C', 'D', and all four scores '0' for a neutral starting example, with one small green plus control. Screen is an illustrative interpretation, not claimed current screenshot; omit reference avatars, demo badges and all dense small print. The device is seen at a moderate angle so all four score cards are clear, real glass and soft reflections, no warped screen. Palette comes from the product and home game setting: jade-green felt, ivory tiles, warm daylight, quiet natural textures. Main visual centered with safe edge margins. No money, currency symbols, payment, betting, casino chips, poker casino glamour, brand logos, watermark, floating 3D objects, clay/paper craft style, neon website palette or giant promotional slogans. Make the act of casual scorekeeping, rather than gambling, obvious."
+    },
+    {
+      "slug": "hsr-archive",
+      "asset": "/assets/hsr-archive-project.webp",
+      "references": [
+        "../hsr-endgame-膨胀变化/public/banners/banner-1.webp",
+        "../HSR-花火红A拉条计算/public/game-assets/icon/character/1306.png",
+        "../HSR-花火红A拉条计算/public/game-assets/icon/character/1015.png",
+        "../hsr-endgame-竞速/hsr-endgame-archive-cn/public/images/characters/trailblazer-remembrance.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Asset: horizontal 16:10 project cover for a Honkai: Star Rail endgame SPEEDRUN RECORD ARCHIVE website. The actual function is finding player clear records, four-character team compositions and linked gameplay videos with cost/result filters. Use image 1 for the game's recognizable violet-blue mirror-palace cosmic environment and images 2-4 for recognizable actual character identities, not generic invented anime. Create a polished game companion-tool key visual, anime game-art and refined flat UI montage, champagne-gold record frames over a deep ink-blue archive console. Foreground focal point: two large offset gameplay-record cards, each showing a row of four distinct character portrait tiles, a clear video play triangle, two small filter chips and a subtle archive index tab. Incorporate the supplied characters faithfully and add another recognizable Star Rail teammate for a four-person lineup. A compact magnifying-glass search field and three restrained filter outlines make record retrieval evident. The background mirror palace stays atmospheric behind the cards, no generic outer-space wallpaper dominance. Only text, small and optional: 'TEAM ARCHIVE'. Do not add fabricated clear times, scores, player statistics, costs, rankings or real-looking chart numbers; the whole work is concept artwork. Premium navy, muted gold, violet game magic; enough contrast and large shapes to read as a thumbnail. Center safe area; keep lower-left free of critical information. No paper files, bookshelves, wooden buildings, physical race track, clay models, toy art, website lime color, huge title or watermark. This cover must read as Star Rail team-and-video records, not a real official game screenshot.",
+      "supersededBy": "/assets/hsr-archive-project.webp (current artwork is documented in hsr-cover-refinement.json)"
+    },
+    {
+      "slug": "hsr-trend",
+      "asset": "/assets/hsr-trend-project.webp",
+      "references": [
+        "../hsr-endgame-膨胀变化/public/banners/banner-1.webp",
+        "../HSR-花火红A拉条计算/public/game-assets/image/boss/1004.png"
+      ],
+      "prompt": "Use case: stylized-concept. Asset: 16:10 project cover for a Honkai: Star Rail endgame ENEMY HP TREND comparison tool. Context: compares past periods, total enemy HP, wave composition and change between versions; chart values are illustrative, never claim actual data. Use reference 1 for the actual game's mirror-palace and violet spatial atmosphere, reference 2 for the faithful recognizable pink-violet horned armored enemy design. Draw a richly detailed anime game research illustration, not paper sculpture or generic dashboard. Composition: large intimidating referenced armored boss from chest up at left/background, slightly transparent over the mirrored arena; on the right and lower center a sharply readable translucent analysis pane with one large horizontal segmented enemy HP bar and three clean period-to-period upward trend curves in cyan, amber and pale violet. A lower strip of three small differently sized wave blocks suggests wave composition. The curves and HP bars should be the graphic focus while the enemy makes the game context immediately identifiable. Elegant fine axes and grid, no numeric tick labels, no invented percentages, no concrete HP totals, no scores, no logos. Small neutral caption inside chart exactly 'HP TREND' and 'ILLUSTRATIVE' if text is used. Color language from this project's own theme: deep ocean navy, amber, mint-cyan with violet enemy highlights. Cinematic 2D game painting blended with precise flat data overlays, readable thumbnail, central safe margins, keep lower-left clear for site badge. No wooden blocks, clay, paper chart, mountains of bar-chart columns, generic financial trading graph, website lime palette, huge promotional headline, official screenshot claims or watermark.",
+      "supersededBy": "/assets/hsr-trend-project.webp (current artwork is documented in hsr-cover-refinement.json)"
+    },
+    {
+      "slug": "hsr-action-lab",
+      "asset": "/assets/hsr-action-lab-project.webp",
+      "references": [
+        "../HSR-花火红A拉条计算/public/game-assets/icon/character/1306.png",
+        "../HSR-花火红A拉条计算/public/game-assets/icon/character/1015.png"
+      ],
+      "prompt": "Use case: stylized-concept. Asset: 16:10 portfolio cover for a Honkai: Star Rail ACTION ORDER / SPEED-TUNING simulation laboratory, originally built around Sparkle and Archer. Use the supplied authentic character portraits to preserve Sparkle's black hair, red eyes and white fox mask accessory and Archer's white hair, tan skin and red-black outfit. Create a sophisticated anime tactical-planning illustration with those two recognizable characters flanking a prominent central flat horizontal turn-order timeline. One large red-and-ivory Sparkle portrait at upper-left and one Archer portrait at upper-right, both drawn as stylish close-up game art rather than physical figurines. Across the middle, three clean horizontal action tracks on a translucent dark-blue tactical console; circular character portrait tokens sit on tracks, one clear curved arrow advances a token leftward to an earlier action position, with a faint ghost position to explain action advance. Underneath are a small five-pip skill-point resource strip and a compact energy gauge, no complex fake controls. The timeline is the main function and remains legible at small card size. Palette rooted in the tool: midnight blue, mint-cyan time lines, red character accents, warm ivory, subtle fox-mask motifs. Only text if needed, small: 'ACTION LAB' and 'TURN ORDER'; no unverified speed numbers, stats, scores or claims. Overall concept artwork, no simulated official screenshot. Keep central 80 percent safe, bottom-left unobstructed for a badge. No wooden tracks, marble balls, toy figurines, paper craft, physical race track, generic racing/speed blur, website lime palette, giant headline or watermark.",
+      "supersededBy": "/assets/hsr-action-lab-project.webp (current artwork is documented in hsr-cover-refinement.json)"
+    },
+    {
+      "slug": "panda-svg",
+      "asset": "/assets/panda-project.webp",
+      "references": [],
+      "prompt": "Use case: illustration-story. Asset: 16:10 portfolio cover for 熊猫骑行实验室, an actual gallery comparing different AI models' generated SVG animations under the SAME prompt: a panda riding a bicycle. Make a cheerful refined FLAT 2D VECTOR-STYLE illustration that communicates same-task different-outputs. Three similarly sized adjacent mini browser/canvas windows, each contains one complete black-and-white panda riding a bicycle in profile, all travelling rightward, but drawn with three distinctly different vector approaches of equal quality: left crisp geometric circles and blocks on pale blue sky; center expressive clean outline cartoon on pale yellow with a red bike and a small yellow helmet; right smooth minimal filled curves with a blue bike on light mint hills and bamboo. The scenes are illustrative examples rather than reproductions or benchmarks. Beneath the three windows, a thin shared vector path with a few visible Bezier nodes and handles connects the idea of code-generated motion. Tiny wheel motion arcs, no 3D rendering. Large panda and bike silhouettes clearly read at thumbnail size; the wheels, frames, limbs, pedals connect plausibly, avoid cropped riders. Colors derived from cheerful SVG animation artwork: sky blue, warm yellow, leaf green, coral red, ink black and off-white, bright spacious backdrop. The central 80 percent is safe from cropping; keep lower-left clear for small site badge. The only text is a tiny readable '<svg>' code tag in the top strip of each window; no model names, no logos, no fabricated ratings, rankings, numerical benchmark claims, marketing headline or watermark. Absolutely no plush/wooden toy panda, clay, paper craft, photoreal fur, generic AI brain or neon website palette."
+    }
+  ]
+}

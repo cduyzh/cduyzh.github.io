@@ -1,0 +1,145 @@
+{
+  "description": "Revision of the three Honkai: Star Rail project covers. GPT Image supplies text-free scene art; scripts/artwork/compose_hsr_covers.py adds verified Chinese feature copy, portraits and illustrative UI locally so generated lettering or statistics cannot become user-facing claims.",
+  "model": "codex/gpt-image-2",
+  "quality": "high",
+  "requestedSize": "1536x960",
+  "generatedSize": "1586x992",
+  "publishedSize": "1280x800",
+  "webpQuality": 84,
+  "composer": "scripts/artwork/compose_hsr_covers.py",
+  "referenceProvenance": {
+    "characters": "Neighboring project game-assets/icon/character, sourced by that project from Mar-7th/StarRailRes at commit dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487. Game artwork rights remain with their original owners.",
+    "monsters": "Neighboring project archive seed hsr-monsters.json image URLs; downloaded assets are recorded in /tmp/cduyzh-hsr-cn/reference-sources.json for this local run.",
+    "scene": "The existing Star Rail endgame mirror-palace background in neighboring project hsr-endgame-膨胀变化/public/banners/banner-1.webp."
+  },
+  "covers": [
+    {
+      "slug": "hsr-archive",
+      "asset": "/assets/hsr-archive-project.webp",
+      "references": [
+        "../HSR-花火红A拉条计算/public/game-assets/icon/character/{1306,1015,1508,1309,1310,1401}.png",
+        "https://static.nanoka.cc/assets/hsr/monstermiddleicon/Monster_8034010.webp",
+        "https://static.nanoka.cc/assets/hsr/monstermiddleicon/Monster_2024010.webp",
+        "../hsr-endgame-膨胀变化/public/banners/banner-1.webp"
+      ],
+      "characters": [
+        "花火",
+        "Archer（红A）",
+        "远坂凛",
+        "知更鸟",
+        "流萤",
+        "大黑塔"
+      ],
+      "monsters": [
+        "「石心十人」诡弈砂金",
+        "丰饶玄鹿"
+      ],
+      "imagePrompt": "Use case: stylized-concept. Asset: 16:10 background illustration for a Chinese Honkai Star Rail team-and-speedrun archive project cover. Reference 1 is an identity sheet: Sparkle, Archer, Rin Tohsaka, Robin, Firefly, The Herta, plus the enemy Aventurine and Abundant Ebon Deer; preserve their recognizable faces, hair, costumes and enemy silhouettes. Reference 2 is for the game's mirror-palace environment only. Create exquisite polished 2D anime game companion-tool art, an archival roster montage rather than a claim that six characters form one team. IMPORTANT LAYOUT: all character and monster focal art lives in the LEFT 52 percent, from y=8 percent to y=68 percent. Two large busts Sparkle and Archer in front, four smaller distinct character busts behind, and the gold-antler deer and green-gold masked boss looming as distant enemy silhouettes. Give each face breathing room. The RIGHT 48 percent must remain calm, empty deep indigo atmosphere with a gentle champagne-gold edge light, suitable for exact Chinese typography added later. The BOTTOM 26 percent stays dark and quiet for an authentic portrait index added later. A few subtle archive frame lines and mirrored blue crystal scenery are welcome but NO interface panels, graphs or complicated border ornaments in the empty areas. Rich restrained navy, parchment gold, violet game magic and authentic character colors, no lime website palette. Entirely text-free: do not draw any letters, Chinese characters, labels, symbols resembling writing, titles, logos, watermarks, statistics or numbers. Do not copy the reference-sheet labels or grid layout. No paper craft, wooden models, clay, figurines, generic AI robots or unrelated anime. The generated background will be combined with exact Chinese function copy and real game portrait assets.",
+      "overlayCopy": {
+        "eyebrow": "终局通关记录",
+        "title": "星铁竞速档案",
+        "benefits": [
+          "查配队，找低金",
+          "看真实通关录像"
+        ],
+        "features": [
+          "角色与光锥筛选",
+          "队伍成本比较",
+          "通关成绩与实战录像"
+        ],
+        "bottomLabels": [
+          "混沌回忆",
+          "虚构叙事",
+          "末日幻影",
+          "异相仲裁",
+          "按角色、命座与光锥筛选"
+        ]
+      },
+      "notes": "The six portraits are explicitly presented as a search library, not a six-character team. Actual record filters and replay references are described without invented player records or rankings."
+    },
+    {
+      "slug": "hsr-trend",
+      "asset": "/assets/hsr-trend-project.webp",
+      "references": [
+        "https://static.nanoka.cc/assets/hsr/monstermiddleicon/Monster_1005010.webp",
+        "https://static.nanoka.cc/assets/hsr/monstermiddleicon/Monster_2024010.webp",
+        "https://static.nanoka.cc/assets/hsr/monstermiddleicon/Monster_8015020.webp",
+        "https://static.nanoka.cc/assets/hsr/monstermiddleicon/Monster_3025010.webp",
+        "../hsr-endgame-膨胀变化/public/banners/banner-1.webp"
+      ],
+      "characters": [],
+      "monsters": [
+        "可可利亚，虚妄之母",
+        "丰饶玄鹿",
+        "不死神实·幻胧",
+        "「齐响诗班」神主日"
+      ],
+      "imagePrompt": "Use case: stylized-concept. Asset: 16:10 background illustration for a Chinese Honkai Star Rail enemy-HP history and wave-analysis tool cover. Reference 1 shows four actual bosses: Abundant Ebon Deer with golden tree antlers, ice-armored Cocolia, the green-gold flower-crowned Phantylia, and the golden mechanical Harmonious Choir. Preserve four unmistakably different enemy silhouettes and their authentic colors; do not turn them into four similar human faces. Reference 2 is a world-environment reference. Make a sophisticated enemy research key visual, richly painted 2D anime game art, not a toy render and not a generic battle poster. IMPORTANT LAYOUT: arrange the FOUR BOSSES as a dramatic layered lineup in the LEFT 54 percent and upper-left, within y=5 to 62 percent; each head and signature silhouette should be identifiable. Icy cyan Cocolia forward, deer antlers beside her, enormous flower crown and golden mechanical head behind. The RIGHT 46 percent must be empty calm deep ocean-navy atmosphere suitable for exact Chinese typography added later, with faint warm amber and cyan refractions. BOTTOM 30 percent quiet and dark, reserved for a legible trend chart and original boss portraits to be added later; do not draw your own chart. This is an enemy data research tool, no fighting or explosions needed. Subtle mirror-palace geometry and restrained analytical grid texture may support depth. Entirely text-free: no English, Chinese, writing, numerals, axis labels, percentages, health values, logos, titles or watermark. No fake measured results, no red-green trading graph, no paper sculpture, wood, clay, generic sci-fi faces, lime website palette or heavy ornament. The background will be combined with exact Chinese function descriptions, a clearly illustrative chart and original game monster images.",
+      "overlayCopy": {
+        "eyebrow": "终局强敌数据",
+        "title": "星铁血量趋势",
+        "benefits": [
+          "对比历期血量",
+          "看清涨幅与波次"
+        ],
+        "features": [
+          "历期总血量",
+          "环比涨幅",
+          "节点与波次构成"
+        ],
+        "bottomLabels": [
+          "可可利亚",
+          "丰饶玄鹿",
+          "幻胧",
+          "神主日",
+          "曲线为功能示意"
+        ]
+      },
+      "notes": "The plotted trend is an illustrative graphic without HP values, percentages, version labels or score comparisons. Four enemy names and portraits identify examples, not a claim that all four share a measurement context."
+    },
+    {
+      "slug": "hsr-action-lab",
+      "asset": "/assets/hsr-action-lab-project.webp",
+      "references": [
+        "../HSR-花火红A拉条计算/public/game-assets/icon/character/{1306,1015,1508,1309}.png",
+        "https://static.nanoka.cc/assets/hsr/monstermiddleicon/Monster_2024010.webp"
+      ],
+      "characters": [
+        "花火",
+        "Archer（红A）",
+        "远坂凛",
+        "知更鸟"
+      ],
+      "monsters": [
+        "丰饶玄鹿"
+      ],
+      "imagePrompt": "Use case: stylized-concept. Asset: 16:10 background illustration for a Chinese Honkai Star Rail speed-tuning and action-order simulation project cover. Reference is an authentic identity sheet: Sparkle (black hair, red eyes, white fox mask), Archer (white hair, tan skin, red-black jacket), Rin Tohsaka (black twin tails, red outfit), Robin (pale blue hair and halo), plus Abundant Ebon Deer as the enemy target. Keep all FIVE identities recognizable. Create a premium 2D anime tactical laboratory key visual, related to this actual game's turn-based planning and the Sparkle/Archer team. IMPORTANT LAYOUT: the four character busts are arranged in the LEFT 54 percent and upper-left y=4 to 60 percent; Sparkle and Archer largest in front, Rin and Robin clearly visible behind. Include the gold-antler deer as a small distant opponent silhouette near the upper-left background edge, visually distinct from the party. Use a faint fox-mask motif, subtle starlit geometry and red ribbons for character atmosphere, but avoid clutter. RIGHT 46 percent must remain calm empty midnight-blue atmosphere for exact Chinese typography to be added later. BOTTOM 34 percent must be dark, simple and quiet for four authentic portrait action tracks to be added later: do not draw your own HUD, portraits, arrows or timeline there. Controlled red, ivory, mint-cyan and dark blue, precise character silhouettes and expressive eyes, not 3D figurines. Entirely text-free: no English, Chinese, writing, pseudo-script, title, labels, numbers, claims, logo or watermark. No fake simulated results, no oversized magic attack, generic speed/racing imagery, wood tracks, marble balls, paper craft or lime website styling. The final asset will combine this art with exact Chinese explanations of speed, action advance, energy and skill points, plus real game avatar images.",
+      "overlayCopy": {
+        "eyebrow": "队伍配速研究",
+        "title": "星铁行动实验室",
+        "benefits": [
+          "算配速，排出手",
+          "推演能量与战技点"
+        ],
+        "features": [
+          "速度与行动值",
+          "拉条与出手顺序",
+          "能量与战技点循环"
+        ],
+        "bottomLabels": [
+          "行动排轴",
+          "行动提前",
+          "花火",
+          "红A",
+          "远坂凛",
+          "知更鸟",
+          "敌方",
+          "战技点",
+          "能量",
+          "按规则假设推演"
+        ]
+      },
+      "notes": "The four pictured characters are verified teammate templates. Tracks contain no numeric speed or verified battle-result claim; the image explicitly says 按规则假设推演."
+    }
+  ]
+}

@@ -10,7 +10,7 @@
 .portfolio-hero-art { position: relative; display: block; min-width: 0; aspect-ratio: 8 / 5; background: #e8dece; border-radius: 100px 20px 20px 20px; overflow: clip; }
 .portfolio-hero-art img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
 .portfolio-hero-art:hover img { transform: scale(1.025); }
-.portfolio-art-caption { position: absolute; inset: auto 18px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 12px; border-radius: 8px; background: rgb(8 11 14 / 82%); color: #edf2ef; font-size: 11px; }
+.portfolio-art-caption { position: absolute; inset: auto 18px 18px auto; display: flex; align-items: center; gap: 8px; padding: 7px 10px; border-radius: 8px; background: rgb(8 11 14 / 82%); color: #edf2ef; font-size: 11px; }
 .portfolio-hero-related { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; margin-top: 42px; }
 .portfolio-hero-related > a { display: flex; align-items: center; gap: 18px; min-width: 0; padding-block: 20px; border-top: 1px solid #2e3632; color: #edf2ef; }
 .portfolio-hero-related img { display: block; width: 88px; height: 66px; flex: 0 0 auto; object-fit: cover; border-radius: 10px; }

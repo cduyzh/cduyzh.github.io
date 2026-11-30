@@ -39,8 +39,8 @@ export const zhProjects: LocalizedProject[] = [
     demoUrl: 'https://apps.cduyzh.top/iScreenshot/zh.html',
     repoUrl: 'https://github.com/cduyzh/SnapScreen',
     featured: true,
-    cover: '/assets/iscreenshot-concept.webp',
-    coverAlt: '裁剪框、长纸带与标注箭头组成的截屏功能概念图'
+    cover: '/assets/iscreenshot-project.webp',
+    coverAlt: 'iScreenshot 功能概念图：macOS 截屏选区、箭头标注、滚动长截图与录屏指示'
   },
   {
     id: '11',
@@ -62,8 +62,8 @@ export const zhProjects: LocalizedProject[] = [
     demoUrl: 'https://apps.cduyzh.top/iTrans/zh.html',
     repoUrl: 'https://github.com/cduyzh/iTrans',
     featured: true,
-    cover: '/assets/itrans-concept.webp',
-    coverAlt: '对话气泡与桥梁组成的翻译功能概念图'
+    cover: '/assets/itrans-project.webp',
+    coverAlt: 'iTrans 使用场景概念图：选中英文后呼出原文与中文译文并排的翻译面板'
   },
   {
     id: '09',
@@ -84,8 +84,8 @@ export const zhProjects: LocalizedProject[] = [
     ],
     qrCode: '/assets/cards-score-qrcode.jpg',
     featured: true,
-    cover: '/assets/cards-score-concept.webp',
-    coverAlt: '纸牌、计分筹码与记分本组成的功能概念图'
+    cover: '/assets/cards-score-project.webp',
+    coverAlt: '朋友围坐麻将桌、用手机记录四人积分的生活场景概念图'
   },
   {
     id: '14',
@@ -144,8 +144,8 @@ export const zhProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-archive.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-archive-concept.webp',
-    coverAlt: '档案索引与竞速路径组成的项目概念图'
+    cover: '/assets/hsr-archive-project.webp',
+    coverAlt: '星铁竞速档案中文概念图：花火、红A等角色检索，光锥与队伍成本筛选，四种终局模式和通关录像'
   },
   {
     id: '02',
@@ -166,8 +166,8 @@ export const zhProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-trend.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-trend-concept.webp',
-    coverAlt: '纸艺柱状趋势概念图，数值与曲线仅作示意'
+    cover: '/assets/hsr-trend-project.webp',
+    coverAlt: '星铁血量趋势中文概念图：可可利亚、丰饶玄鹿、幻胧和神主日，展示历期血量、环比涨幅与波次曲线示意'
   },
   {
     id: '15',
@@ -184,8 +184,8 @@ export const zhProjects: LocalizedProject[] = [
     highlights: ['计算行动值与 134/160 等速度断点', '模拟全队拉条、行动提前与队伍 Buff', '保存并导出排轴场景'],
     demoUrl: 'https://hsr.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-action-lab-concept.webp',
-    coverAlt: '多轨道与行动球组成的排轴功能概念图'
+    cover: '/assets/hsr-action-lab-project.webp',
+    coverAlt: '星铁行动实验室中文概念图：花火、红A、远坂凛与知更鸟的行动排轴，行动提前、战技点与能量推演'
   },
   {
     id: '10',
@@ -207,8 +207,8 @@ export const zhProjects: LocalizedProject[] = [
     demoUrl: 'https://panda.cduyzh.top/',
     repoUrl: 'https://github.com/cduyzh/panda-bicycle-svg-gallery',
     featured: true,
-    cover: '/assets/panda-concept.webp',
-    coverAlt: '手工玩具熊猫骑自行车的项目概念图'
+    cover: '/assets/panda-project.webp',
+    coverAlt: '熊猫骑行实验室概念图：三个 SVG 视窗并列展示不同画法的熊猫骑车与贝塞尔控制点'
   },
   {
     id: '03',
