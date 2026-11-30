@@ -1,3 +1,4 @@
+import { MotionConfig } from 'motion/react';
 import { LanguageProvider, useLanguage } from './context/LanguageContext';
 import type { Language } from './types/i18n';
 import Navbar from './components/Navbar';
@@ -10,7 +11,7 @@ function AppContent() {
   const { ui } = useLanguage();
 
   return (
-    <>
+    <MotionConfig reducedMotion="user">
       <a className="skip-link" href="#projects">{ui.nav.skipToProjects}</a>
       <Navbar />
       <main id="main-content">
@@ -19,7 +20,7 @@ function AppContent() {
         <ContactSection />
       </main>
       <Footer />
-    </>
+    </MotionConfig>
   );
 }
 
@@ -30,4 +31,3 @@ export default function App({ initialLanguage }: { initialLanguage?: Language })
     </LanguageProvider>
   );
 }
-

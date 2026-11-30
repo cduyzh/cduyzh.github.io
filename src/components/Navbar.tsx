@@ -1,15 +1,29 @@
+import { useEffect, useState } from 'react';
+import { motion, useScroll, useSpring } from 'motion/react';
 import { profileData } from '../data/profile';
 import { languagePath, useLanguage } from '../context/LanguageContext';
 import './chrome.css';
 
 export default function Navbar() {
   const { lang, ui } = useLanguage();
+  const [scrolled, setScrolled] = useState(false);
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress, { stiffness: 180, damping: 28, restDelta: 0.001 });
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 18);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   return (
-    <header id="main-navbar" className="chrome-header">
+    <header id="main-navbar" className={`chrome-header${scrolled ? ' chrome-header--scrolled' : ''}`}>
       <div className="section-shell chrome-bar">
         <a id="nav-brand-logo" href="#hero" className="chrome-brand" aria-label={ui.nav.brandAria}>
-          <img src={profileData.avatar.src} alt="" width={28} height={28} decoding="async" />
+          <span className="chrome-avatar-wrap">
+            <img src={profileData.avatar.src} alt="" width={28} height={28} decoding="async" />
+          </span>
           <span>CDUYZH</span>
         </a>
         <nav aria-label={ui.nav.mainNavAria} className="chrome-nav">
@@ -42,6 +56,7 @@ export default function Navbar() {
           </a>
         </nav>
       </div>
+      <motion.div className="chrome-scroll-progress" style={{ scaleX }} aria-hidden="true" />
     </header>
   );
 }

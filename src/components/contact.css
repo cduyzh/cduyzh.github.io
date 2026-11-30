@@ -1,7 +1,10 @@
 .contact-section {
-  padding-block: 76px 60px;
-  border-top: 1px solid #27312e;
-  background: #0e1315;
+  position: relative;
+  padding-block: 84px 68px;
+  border-top: 1px solid rgb(255 255 255 / 8%);
+  background:
+    radial-gradient(ellipse 50% 45% at 85% 0%, rgb(211 250 118 / 5%), transparent 62%),
+    #0c1114;
   color: #edf2ef;
 }
 
@@ -10,15 +13,16 @@
   align-items: baseline;
   justify-content: space-between;
   gap: 20px;
-  margin-bottom: 30px;
+  margin-bottom: 34px;
 }
 
 .contact-intro h2 {
   margin: 0;
-  font-size: clamp(2rem, 1.5rem + 1.4vw, 3rem);
-  font-weight: 570;
-  line-height: 1.2;
-  letter-spacing: -.04em;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.4rem + 1.5vw, 3.1rem);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -.045em;
   text-wrap: balance;
 }
 
@@ -27,14 +31,34 @@
   align-items: center;
   gap: 8px;
   min-height: 44px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 1px solid rgb(211 250 118 / 32%);
+  background: rgb(211 250 118 / 8%);
   color: #d3fa76;
-  font-size: 15px;
+  font-size: 14px;
+  font-weight: 560;
+  transition: transform .22s cubic-bezier(.22, 1, .36, 1), background-color .22s ease, border-color .22s ease;
+}
+
+.contact-email-send svg {
+  transition: transform .22s cubic-bezier(.22, 1, .36, 1);
+}
+
+.contact-email-send:hover {
+  background: rgb(211 250 118 / 16%);
+  border-color: rgb(211 250 118 / 65%);
+  transform: translateY(-2px);
+}
+
+.contact-email-send:hover svg {
+  transform: translate(2px, -2px);
 }
 
 .contact-channels {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  column-gap: 32px;
+  gap: 14px;
 }
 
 .contact-channel {
@@ -42,15 +66,16 @@
   align-items: center;
   gap: 14px;
   min-width: 0;
-  min-height: 110px;
-  border: 0;
-  border-bottom: 1px solid #2c3732;
-  padding: 24px 0;
-  background: transparent;
+  min-height: 94px;
+  border: 1px solid rgb(255 255 255 / 8%);
+  border-radius: 18px;
+  padding: 18px 18px;
+  background: linear-gradient(180deg, rgb(19 26 30 / 82%), rgb(13 18 21 / 92%));
   color: inherit;
   text-align: left;
   text-decoration: none;
   cursor: pointer;
+  transition: transform .26s cubic-bezier(.22, 1, .36, 1), border-color .26s ease, background-color .26s ease, box-shadow .26s ease;
 }
 
 .contact-channel-icon {
@@ -59,31 +84,96 @@
   justify-content: center;
   flex: none;
   width: 44px;
-  min-height: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid rgb(255 255 255 / 8%);
+  background: rgb(255 255 255 / 4%);
   color: #a9c8b8;
+  transition: color .22s ease, border-color .22s ease, background-color .22s ease;
 }
 
-.contact-channel-content { display: flex; flex: 1; flex-direction: column; min-width: 0; gap: 7px; }
-.contact-channel-name { color: #edf2ef; font-size: 16px; font-weight: 550; line-height: 1.4; }
-.contact-channel-handle { color: #96a59d; font-size: 13px; line-height: 1.6; overflow-wrap: anywhere; }
-.contact-channel-action { display: inline-flex; flex: none; color: #84968a; }
-.contact-channel:not(.contact-channel-pending):hover .contact-channel-name, .contact-channel:not(.contact-channel-pending):hover .contact-channel-action { color: #d3fa76; }
+.contact-channel-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  gap: 4px;
+}
+
+.contact-channel-name {
+  color: #edf2ef;
+  font-size: 15px;
+  font-weight: 570;
+  line-height: 1.35;
+  transition: color .2s ease;
+}
+
+.contact-channel-handle {
+  color: #8f9f97;
+  font-size: 12.5px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.contact-channel-action {
+  display: inline-flex;
+  flex: none;
+  color: #7d9086;
+  transition: color .22s ease, transform .24s cubic-bezier(.22, 1, .36, 1);
+}
+
+@media (hover: hover) {
+  .contact-channel:not(.contact-channel-pending):hover {
+    transform: translateY(-3px);
+    border-color: rgb(211 250 118 / 38%);
+    box-shadow: 0 16px 38px rgb(0 0 0 / 32%);
+  }
+  .contact-channel:not(.contact-channel-pending):hover .contact-channel-icon {
+    color: #d3fa76;
+    border-color: rgb(211 250 118 / 35%);
+    background: rgb(211 250 118 / 10%);
+  }
+  .contact-channel:not(.contact-channel-pending):hover .contact-channel-name,
+  .contact-channel:not(.contact-channel-pending):hover .contact-channel-action {
+    color: #d3fa76;
+  }
+  .contact-channel:not(.contact-channel-pending):hover .contact-channel-action {
+    transform: translate(2px, -2px);
+  }
+}
+
 .contact-channel-pending { cursor: default; }
 .contact-channel-pending .contact-channel-name { color: #96a59d; }
-.contact-channel:focus-visible, .contact-email-send:focus-visible { outline: 3px solid #d3fa76; outline-offset: 5px; }
-.contact-copy-status { min-height: 1.6em; margin: 20px 0 0; color: #d3fa76; font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
-.contact-copy-status-error { color: #ffc7ab; user-select: text; }
+.contact-channel:focus-visible, .contact-email-send:focus-visible { outline: 3px solid #d3fa76; outline-offset: 4px; }
 
-@media (max-width: 900px) {
-  .contact-channels { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+.contact-copy-status {
+  min-height: 1.6em;
+  margin: 20px 0 0;
+  color: #d3fa76;
+  font-size: 13.5px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.contact-copy-status-error {
+  color: #ffc7ab;
+  user-select: text;
+}
+
+@media (max-width: 960px) {
+  .contact-channels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 620px) {
-  .contact-section { padding-block: 54px 34px; }
-  .contact-intro { align-items: flex-start; flex-wrap: wrap; margin-bottom: 10px; gap: 12px 24px; }
-  .contact-channels { grid-template-columns: minmax(0, 1fr); }
-  .contact-channel { min-height: 98px; padding-block: 20px; }
-  .contact-channel-icon { justify-content: flex-start; width: 34px; }
-  .contact-channel-handle { font-size: 16px; }
-  .contact-copy-status { font-size: 16px; }
+  .contact-section { padding-block: 56px 40px; }
+  .contact-intro { align-items: flex-start; flex-wrap: wrap; margin-bottom: 20px; gap: 14px 24px; }
+  .contact-channels { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .contact-channel { min-height: 82px; padding: 16px; }
+  .contact-channel-handle { font-size: 14px; }
+  .contact-copy-status { font-size: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-channel, .contact-email-send, .contact-channel-action, .contact-email-send svg { transition: none; }
+  .contact-channel:hover, .contact-email-send:hover, .contact-channel:hover .contact-channel-action, .contact-email-send:hover svg { transform: none; }
 }

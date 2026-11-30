@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { motion } from 'motion/react';
 import { useLanguage } from '../context/LanguageContext';
 import { getPublishedProjects } from '../data/publishedProjects';
 import ProjectCard from './ProjectCard';
@@ -18,7 +19,8 @@ export default function ProjectsSection() {
     { value: 'mobile', label: ui.projects.categories.mobile },
   ];
 
-  const results = getPublishedProjects(projects).filter((project) => {
+  const published = getPublishedProjects(projects);
+  const results = published.filter((project) => {
     if (category !== 'all' && project.category !== category) return false;
     return true;
   });
@@ -31,36 +33,50 @@ export default function ProjectsSection() {
             <p className="eyebrow">{ui.projects.eyebrow}</p>
             <h2 id="projects-title">{ui.projects.title}</h2>
           </div>
+          {ui.projects.intro && <p className="projects-intro">{ui.projects.intro}</p>}
         </header>
 
         <div className="projects-toolbar">
           <div className="projects-filters" role="group" aria-label={ui.projects.filterGroupAria}>
-            {categories.map((item) => (
-              <button
-                key={item.value}
-                type="button"
-                aria-pressed={category === item.value}
-                aria-controls="projects-list"
-                onClick={() => setCategory(item.value)}
-              >
-                <span className="projects-filter-label">{item.label}</span>
-              </button>
-            ))}
+            {categories.map((item) => {
+              const active = category === item.value;
+              return (
+                <button
+                  key={item.value}
+                  type="button"
+                  aria-pressed={active}
+                  aria-controls="projects-list"
+                  onClick={() => setCategory(item.value)}
+                >
+                  {active && (
+                    <motion.span
+                      layoutId="projects-filter-pill"
+                      className="projects-filter-pill"
+                      transition={{ type: 'spring', stiffness: 420, damping: 32 }}
+                      aria-hidden="true"
+                    />
+                  )}
+                  <span className="projects-filter-label">{item.label}</span>
+                </button>
+              );
+            })}
           </div>
-        </div>
-
-        <div className="projects-results-bar">
           <p className="projects-count" role="status" aria-live="polite" aria-atomic="true">
             {ui.projects.countText(results.length)}
           </p>
         </div>
 
-        <div id="projects-list" className="projects-grid" data-category={category}>
-          {results.map((project) => (
-            <ProjectCard key={project.id} project={project} />
+        <motion.div
+          layout
+          id="projects-list"
+          className="projects-grid"
+          data-category={category}
+          transition={{ layout: { type: 'spring', stiffness: 320, damping: 32 } }}
+        >
+          {results.map((project, index) => (
+            <ProjectCard key={project.id} project={project} index={index} />
           ))}
-        </div>
-
+        </motion.div>
       </div>
     </section>
   );

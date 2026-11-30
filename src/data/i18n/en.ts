@@ -39,8 +39,8 @@ export const enProjects: LocalizedProject[] = [
     demoUrl: 'https://apps.cduyzh.top/iScreenshot/',
     repoUrl: 'https://github.com/cduyzh/SnapScreen',
     featured: true,
-    cover: '/assets/iscreenshot-project.webp',
-    coverAlt: 'iScreenshot concept artwork showing a macOS capture selection, arrow annotations, scrolling capture and recording indicator'
+    cover: '/assets/iscreenshot-project.svg',
+    coverAlt: 'iScreenshot dark-studio artwork showing a macOS capture selection frame, pixel loupe, markup toolbar, scrolling strip, and recording waveform'
   },
   {
     id: '11',
@@ -62,8 +62,8 @@ export const enProjects: LocalizedProject[] = [
     demoUrl: 'https://apps.cduyzh.top/iTrans/',
     repoUrl: 'https://github.com/cduyzh/iTrans',
     featured: true,
-    cover: '/assets/itrans-project.webp',
-    coverAlt: 'iTrans concept artwork showing selected English text and a side-by-side English and Chinese translation panel'
+    cover: '/assets/itrans-project.svg',
+    coverAlt: 'iTrans dark-studio artwork showing side-by-side translation glass panes, a luminous neural prism bridge, dual-engine toggle, and shortcut keycaps'
   },
   {
     id: '09',
@@ -84,8 +84,8 @@ export const enProjects: LocalizedProject[] = [
     ],
     qrCode: '/assets/cards-score-qrcode.jpg',
     featured: true,
-    cover: '/assets/cards-score-project.webp',
-    coverAlt: 'Concept artwork of friends at a mahjong table recording four players’ scores on a phone'
+    cover: '/assets/cards-score-project.svg',
+    coverAlt: 'Cards Score moody tabletop artwork with jade mahjong tiles, black-and-gold playing cards, and a dark-mode four-player scorekeeper phone on emerald felt'
   },
   {
     id: '14',
@@ -144,8 +144,8 @@ export const enProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-archive.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-archive-project.webp',
-    coverAlt: 'Chinese HSR archive concept artwork with Sparkle, Archer and other character portraits, four endgame modes, team filters and clear replays'
+    cover: '/assets/hsr-archive-project.svg',
+    coverAlt: 'HSR Speedrun Archive cosmic vault artwork with golden astrolabe rings, smoked-glass hexagonal monoliths, four endgame mode emblems, and replay filmstrips'
   },
   {
     id: '02',
@@ -166,8 +166,8 @@ export const enProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-trend.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-trend-project.webp',
-    coverAlt: 'Chinese HSR trend concept artwork featuring Cocolia, Abundant Ebon Deer, Phantylia and Sunday, with an illustrative HP trend chart and wave composition'
+    cover: '/assets/hsr-trend-project.svg',
+    coverAlt: 'HSR HP Trends dark data visualization artwork with ascending mint-cyan and amber-gold trend curves, perspective grid, and multi-wave crystal bars'
   },
   {
     id: '15',
@@ -184,8 +184,8 @@ export const enProjects: LocalizedProject[] = [
     highlights: ['Calculate action value and speed thresholds', 'Simulate team action advance and buffs', 'Save and export battle plans'],
     demoUrl: 'https://hsr.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-action-lab-project.webp',
-    coverAlt: 'Chinese HSR Action Lab concept artwork with Sparkle, Archer, Rin Tohsaka and Robin on labeled action tracks, with action advance, skill points and energy simulation'
+    cover: '/assets/hsr-action-lab-project.svg',
+    coverAlt: 'HSR Action Lab precision timeline artwork with a calibrated speed-breakpoint chronometer dial, four action-value tracks, coral action-advance leap arc, and SP/energy gauges'
   },
   {
     id: '10',
@@ -207,8 +207,8 @@ export const enProjects: LocalizedProject[] = [
     demoUrl: 'https://panda.cduyzh.top/',
     repoUrl: 'https://github.com/cduyzh/panda-bicycle-svg-gallery',
     featured: true,
-    cover: '/assets/panda-project.webp',
-    coverAlt: 'Panda Cycling Lab concept artwork with three SVG canvases comparing panda bicycle illustrations and Bezier control points'
+    cover: '/assets/panda-project.svg',
+    coverAlt: 'Panda Cycling Lab vector blueprint artwork showing a geometric neon-outlined panda riding a bicycle with Bezier handles and ghosted multi-model wireframe echoes'
   },
   {
     id: '03',

@@ -1,0 +1,301 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#142b3c"/>
+      <stop offset="48%" stop-color="#0b131b"/>
+      <stop offset="100%" stop-color="#070a0e"/>
+    </radialGradient>
+    <radialGradient id="cyanAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#70caff" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#70caff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#70caff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="limeAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d3fa76" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#d3fa76" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="winGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#192530" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0c1218" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="glassBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9ad8ff" stop-opacity="0.5"/>
+      <stop offset="45%" stop-color="#70caff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="cropStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8de0ff"/>
+      <stop offset="50%" stop-color="#70caff"/>
+      <stop offset="100%" stop-color="#d3fa76"/>
+    </linearGradient>
+    <linearGradient id="canvasInner" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#13222e"/>
+      <stop offset="55%" stop-color="#0f1822"/>
+      <stop offset="100%" stop-color="#17232c"/>
+    </linearGradient>
+    <linearGradient id="scrollStrip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#192632" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#101820" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0a0f14" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff6b6b"/>
+      <stop offset="100%" stop-color="#ff9a76"/>
+    </linearGradient>
+    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadowDeep" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+    <pattern id="dotGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1" fill="#70caff" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="loupeClip">
+      <circle cx="318" cy="488" r="76"/>
+    </clipPath>
+  </defs>
+
+  <!-- Studio Canvas -->
+  <rect width="1280" height="800" fill="url(#bgGlow)"/>
+  <rect width="1280" height="800" fill="url(#dotGrid)"/>
+  <ellipse cx="470" cy="360" rx="440" ry="310" fill="url(#cyanAura)"/>
+  <ellipse cx="960" cy="610" rx="340" ry="220" fill="url(#limeAura)"/>
+
+  <!-- Ambient precision axis lines -->
+  <g stroke="#70caff" stroke-opacity="0.09" stroke-width="1">
+    <line x1="0" y1="146" x2="1280" y2="146"/>
+    <line x1="0" y1="658" x2="1280" y2="658"/>
+    <line x1="158" y1="0" x2="158" y2="800"/>
+    <line x1="942" y1="0" x2="942" y2="800"/>
+  </g>
+
+  <!-- Right Scrolling Long-Capture Cascade Strip -->
+  <g filter="url(#shadowDeep)">
+    <rect x="974" y="92" width="218" height="632" rx="22" fill="url(#scrollStrip)" stroke="url(#glassBorder)" stroke-width="1.5"/>
+    <!-- Mini window bar -->
+    <circle cx="998" cy="116" r="4.5" fill="#ff5f57" fill-opacity="0.85"/>
+    <circle cx="1014" cy="116" r="4.5" fill="#febc2e" fill-opacity="0.85"/>
+    <circle cx="1030" cy="116" r="4.5" fill="#28c840" fill-opacity="0.85"/>
+    <rect x="1064" y="111" width="102" height="10" rx="5" fill="#273846"/>
+
+    <!-- Stitched frame 1 -->
+    <rect x="994" y="144" width="178" height="118" rx="12" fill="#13212d" stroke="#70caff" stroke-opacity="0.24"/>
+    <rect x="1010" y="162" width="84" height="10" rx="5" fill="#70caff" fill-opacity="0.45"/>
+    <rect x="1010" y="182" width="146" height="8" rx="4" fill="#324656"/>
+    <rect x="1010" y="198" width="118" height="8" rx="4" fill="#283846"/>
+    <rect x="1010" y="218" width="64" height="28" rx="8" fill="#1d3446" stroke="#70caff" stroke-opacity="0.35"/>
+
+    <!-- Stitch seam indicator -->
+    <line x1="994" y1="274" x2="1172" y2="274" stroke="#d3fa76" stroke-width="1.2" stroke-dasharray="5 5" stroke-opacity="0.7"/>
+
+    <!-- Stitched frame 2 -->
+    <rect x="994" y="286" width="178" height="132" rx="12" fill="#13212d" stroke="#70caff" stroke-opacity="0.22"/>
+    <rect x="1010" y="304" width="146" height="58" rx="8" fill="#1a2f3f"/>
+    <path d="M1022 350 L1052 324 L1080 340 L1116 314 L1144 350 Z" fill="#70caff" fill-opacity="0.25"/>
+    <circle cx="1044" cy="318" r="7" fill="#d3fa76" fill-opacity="0.5"/>
+    <rect x="1010" y="374" width="128" height="8" rx="4" fill="#324656"/>
+    <rect x="1010" y="390" width="94" height="8" rx="4" fill="#263643"/>
+
+    <!-- Stitch seam indicator 2 -->
+    <line x1="994" y1="430" x2="1172" y2="430" stroke="#70caff" stroke-width="1.2" stroke-dasharray="5 5" stroke-opacity="0.55"/>
+
+    <!-- Stitched frame 3 -->
+    <rect x="994" y="442" width="178" height="126" rx="12" fill="#111d27" stroke="#70caff" stroke-opacity="0.16"/>
+    <rect x="1010" y="460" width="68" height="44" rx="8" fill="#182a38"/>
+    <rect x="1088" y="460" width="68" height="44" rx="8" fill="#182a38"/>
+    <rect x="1010" y="518" width="146" height="8" rx="4" fill="#283846"/>
+    <rect x="1010" y="534" width="110" height="8" rx="4" fill="#202e3a"/>
+
+    <!-- Scroll direction track -->
+    <line x1="1182" y1="156" x2="1182" y2="672" stroke="#70caff" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="4 6"/>
+    <path d="M1176 664 L1182 674 L1188 664" stroke="#d3fa76" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Floating Recording Capsule (Top Center-Right) -->
+  <g filter="url(#shadowDeep)">
+    <rect x="654" y="72" width="268" height="58" rx="29" fill="#111a22" stroke="url(#glassBorder)" stroke-width="1.5"/>
+    <circle cx="688" cy="101" r="11" fill="#ff5f57" fill-opacity="0.2"/>
+    <circle cx="688" cy="101" r="6" fill="#ff5f57"/>
+    <!-- Waveform bars -->
+    <g fill="#70caff" rx="2">
+      <rect x="720" y="95" width="4" height="12" rx="2" fill-opacity="0.45"/>
+      <rect x="730" y="88" width="4" height="26" rx="2" fill-opacity="0.75"/>
+      <rect x="740" y="82" width="4" height="38" rx="2"/>
+      <rect x="750" y="90" width="4" height="22" rx="2" fill-opacity="0.8"/>
+      <rect x="760" y="85" width="4" height="32" rx="2" fill="#d3fa76"/>
+      <rect x="770" y="92" width="4" height="18" rx="2" fill-opacity="0.7"/>
+      <rect x="780" y="80" width="4" height="42" rx="2"/>
+      <rect x="790" y="89" width="4" height="24" rx="2" fill-opacity="0.85"/>
+      <rect x="800" y="84" width="4" height="34" rx="2" fill="#d3fa76"/>
+      <rect x="810" y="93" width="4" height="16" rx="2" fill-opacity="0.6"/>
+      <rect x="820" y="87" width="4" height="28" rx="2" fill-opacity="0.8"/>
+      <rect x="830" y="95" width="4" height="12" rx="2" fill-opacity="0.45"/>
+    </g>
+    <rect x="854" y="91" width="44" height="20" rx="10" fill="#1b2c39"/>
+    <circle cx="868" cy="101" r="3" fill="#d3fa76"/>
+    <rect x="876" y="99" width="14" height="4" rx="2" fill="#a9c8b8"/>
+  </g>
+
+  <!-- Main macOS Studio Window -->
+  <g filter="url(#shadowDeep)">
+    <rect x="98" y="152" width="830" height="534" rx="24" fill="url(#winGlass)" stroke="url(#glassBorder)" stroke-width="1.6"/>
+    <!-- Window Top Header -->
+    <path d="M98 176 C98 162.7 108.7 152 122 152 H904 C917.3 152 928 162.7 928 176 V206 H98 Z" fill="#14202b" fill-opacity="0.72"/>
+    <line x1="98" y1="206" x2="928" y2="206" stroke="#70caff" stroke-opacity="0.14"/>
+    <!-- Traffic lights -->
+    <circle cx="128" cy="179" r="6" fill="#ff5f57"/>
+    <circle cx="148" cy="179" r="6" fill="#febc2e"/>
+    <circle cx="168" cy="179" r="6" fill="#28c840"/>
+    <!-- Header pill controls -->
+    <rect x="218" y="166" width="66" height="26" rx="8" fill="#1d394e" stroke="#70caff" stroke-opacity="0.5"/>
+    <rect x="242" y="173" width="18" height="12" rx="2" stroke="#70caff" stroke-width="1.6" stroke-dasharray="3 2"/>
+    <rect x="298" y="166" width="44" height="26" rx="8" fill="#182530"/>
+    <rect x="352" y="166" width="44" height="26" rx="8" fill="#182530"/>
+    <rect x="406" y="166" width="44" height="26" rx="8" fill="#182530"/>
+    <!-- Right save/copy pills -->
+    <rect x="814" y="166" width="90" height="26" rx="13" fill="#d3fa76"/>
+    <path d="M848 179 L855 185 L869 172" stroke="#0d140c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Inner Workspace Canvas -->
+    <rect x="128" y="226" width="770" height="398" rx="16" fill="url(#canvasInner)"/>
+
+    <!-- Abstract UI cards inside captured canvas -->
+    <g opacity="0.9">
+      <rect x="164" y="258" width="224" height="148" rx="14" fill="#182b3a" stroke="#70caff" stroke-opacity="0.18"/>
+      <rect x="184" y="280" width="94" height="12" rx="6" fill="#70caff" fill-opacity="0.55"/>
+      <rect x="184" y="304" width="176" height="9" rx="4.5" fill="#2c4354"/>
+      <rect x="184" y="322" width="144" height="9" rx="4.5" fill="#253847"/>
+      <rect x="184" y="352" width="76" height="32" rx="10" fill="#213a4e"/>
+      <rect x="272" y="352" width="94" height="32" rx="10" fill="#14232f"/>
+
+      <rect x="412" y="258" width="450" height="236" rx="14" fill="#152635" stroke="#70caff" stroke-opacity="0.16"/>
+      <!-- Minimal visual wave/chart inside window -->
+      <path d="M442 446 C494 378 552 396 616 346 C676 298 742 336 832 288" stroke="#70caff" stroke-width="3" stroke-linecap="round"/>
+      <path d="M442 446 C494 378 552 396 616 346 C676 298 742 336 832 288 L832 468 L442 468 Z" fill="#70caff" fill-opacity="0.1"/>
+      <circle cx="616" cy="346" r="6" fill="#d3fa76"/>
+      <circle cx="746" cy="316" r="6" fill="#70caff"/>
+
+      <rect x="164" y="424" width="224" height="164" rx="14" fill="#12212d" stroke="#70caff" stroke-opacity="0.14"/>
+      <rect x="412" y="514" width="450" height="74" rx="14" fill="#12212d" stroke="#70caff" stroke-opacity="0.14"/>
+    </g>
+
+    <!-- Glowing Precision Crop Selection Frame -->
+    <g filter="url(#glowCyan)">
+      <rect x="242" y="248" width="592" height="332" rx="6" fill="#70caff" fill-opacity="0.04" stroke="url(#cropStroke)" stroke-width="2.5"/>
+    </g>
+    <!-- Rule of thirds inner crop lines -->
+    <g stroke="#70caff" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 6">
+      <line x1="439" y1="248" x2="439" y2="580"/>
+      <line x1="636" y1="248" x2="636" y2="580"/>
+      <line x1="242" y1="358" x2="834" y2="358"/>
+      <line x1="242" y1="469" x2="834" y2="469"/>
+    </g>
+    <!-- 8 Selection Corner & Edge Handles -->
+    <g fill="#0c151d" stroke="#9be2ff" stroke-width="2.5">
+      <rect x="235" y="241" width="14" height="14" rx="3.5"/>
+      <rect x="531" y="241" width="14" height="14" rx="3.5"/>
+      <rect x="827" y="241" width="14" height="14" rx="3.5"/>
+      <rect x="235" y="407" width="14" height="14" rx="3.5"/>
+      <rect x="827" y="407" width="14" height="14" rx="3.5"/>
+      <rect x="235" y="573" width="14" height="14" rx="3.5"/>
+      <rect x="531" y="573" width="14" height="14" rx="3.5"/>
+      <rect x="827" y="573" width="14" height="14" rx="3.5"/>
+    </g>
+
+    <!-- Annotation Arrow & Callout Badges -->
+    <path d="M518 456 Q604 446 672 368" stroke="url(#arrowGrad)" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M652 364 L676 364 L674 388" stroke="#ff9a76" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="484" cy="458" r="16" fill="#ff6b6b" stroke="#0c151d" stroke-width="3"/>
+    <circle cx="484" cy="458" r="4.5" fill="#ffffff"/>
+    <circle cx="716" cy="336" r="16" fill="#d3fa76" stroke="#0c151d" stroke-width="3"/>
+    <circle cx="716" cy="336" r="4.5" fill="#0d140c"/>
+  </g>
+
+  <!-- Magnifying Color-Picker Pixel Loupe -->
+  <g filter="url(#shadowDeep)">
+    <circle cx="318" cy="488" r="82" fill="#0d161e" stroke="url(#cropStroke)" stroke-width="3"/>
+    <g clip-path="url(#loupeClip)">
+      <rect x="242" y="412" width="152" height="152" fill="#101d28"/>
+      <!-- Enlarged pixel grid -->
+      <g>
+        <rect x="256" y="426" width="24" height="24" fill="#173145"/>
+        <rect x="280" y="426" width="24" height="24" fill="#1d445f"/>
+        <rect x="304" y="426" width="24" height="24" fill="#2b678a"/>
+        <rect x="328" y="426" width="24" height="24" fill="#4696be"/>
+        <rect x="352" y="426" width="24" height="24" fill="#2c6382"/>
+
+        <rect x="256" y="450" width="24" height="24" fill="#1c3c54"/>
+        <rect x="280" y="450" width="24" height="24" fill="#2c6587"/>
+        <rect x="304" y="450" width="24" height="24" fill="#52afd9"/>
+        <rect x="328" y="450" width="24" height="24" fill="#70caff"/>
+        <rect x="352" y="450" width="24" height="24" fill="#489bc4"/>
+
+        <rect x="256" y="474" width="24" height="24" fill="#224c69"/>
+        <rect x="280" y="474" width="24" height="24" fill="#4292ba"/>
+        <rect x="304" y="474" width="24" height="24" fill="#70caff"/>
+        <rect x="328" y="474" width="24" height="24" fill="#9ae0ff"/>
+        <rect x="352" y="474" width="24" height="24" fill="#58b0db"/>
+
+        <rect x="256" y="498" width="24" height="24" fill="#1a3b52"/>
+        <rect x="280" y="498" width="24" height="24" fill="#2a5f7e"/>
+        <rect x="304" y="498" width="24" height="24" fill="#4da5d1"/>
+        <rect x="328" y="498" width="24" height="24" fill="#6bc3f2"/>
+        <rect x="352" y="498" width="24" height="24" fill="#357294"/>
+
+        <rect x="256" y="522" width="24" height="24" fill="#132939"/>
+        <rect x="280" y="522" width="24" height="24" fill="#1d4057"/>
+        <rect x="304" y="522" width="24" height="24" fill="#2b5f7e"/>
+        <rect x="328" y="522" width="24" height="24" fill="#3a7ea3"/>
+        <rect x="352" y="522" width="24" height="24" fill="#20455c"/>
+      </g>
+      <!-- Grid lines -->
+      <g stroke="#091118" stroke-width="1.2">
+        <line x1="280" y1="412" x2="280" y2="564"/>
+        <line x1="304" y1="412" x2="304" y2="564"/>
+        <line x1="328" y1="412" x2="328" y2="564"/>
+        <line x1="352" y1="412" x2="352" y2="564"/>
+        <line x1="242" y1="450" x2="394" y2="450"/>
+        <line x1="242" y1="474" x2="394" y2="474"/>
+        <line x1="242" y1="498" x2="394" y2="498"/>
+        <line x1="242" y1="522" x2="394" y2="522"/>
+      </g>
+      <!-- Center target pixel -->
+      <rect x="304" y="474" width="24" height="24" fill="none" stroke="#d3fa76" stroke-width="2.8"/>
+    </g>
+    <!-- Glass specular highlight on loupe -->
+    <path d="M262 446 A68 68 0 0 1 362 434" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Floating Bottom Annotation Toolbar Dock -->
+  <g filter="url(#shadowDeep)">
+    <rect x="336" y="652" width="388" height="62" rx="31" fill="#121c25" stroke="url(#glassBorder)" stroke-width="1.5"/>
+    <!-- Active tool pill -->
+    <rect x="354" y="663" width="46" height="40" rx="20" fill="#70caff" fill-opacity="0.22" stroke="#70caff" stroke-opacity="0.6"/>
+    <!-- Cursor icon -->
+    <path d="M372 673 L372 693 L378 688 L384 694 L386 692 L381 686 L387 685 Z" fill="#70caff"/>
+    <!-- Pen icon -->
+    <path d="M424 690 L438 676 L442 680 L428 694 L422 695 Z" stroke="#a4b8c4" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Arrow icon -->
+    <path d="M476 692 L492 676 M483 676 H492 V685" stroke="#d3fa76" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Rectangle icon -->
+    <rect x="526" y="675" width="20" height="16" rx="3" stroke="#a4b8c4" stroke-width="2"/>
+    <!-- Circle icon -->
+    <circle cx="586" cy="683" r="9" stroke="#a4b8c4" stroke-width="2"/>
+    <!-- Mosaic icon -->
+    <g fill="#a4b8c4">
+      <rect x="626" y="675" width="6" height="6" rx="1"/>
+      <rect x="634" y="675" width="6" height="6" rx="1" fill-opacity="0.4"/>
+      <rect x="626" y="683" width="6" height="6" rx="1" fill-opacity="0.4"/>
+      <rect x="634" y="683" width="6" height="6" rx="1"/>
+    </g>
+    <!-- Divider & Save check -->
+    <line x1="658" y1="670" x2="658" y2="696" stroke="#2c3e4d" stroke-width="1.5"/>
+    <circle cx="690" cy="683" r="15" fill="#d3fa76"/>
+    <path d="M684 683 L688.5 687.5 L697 678.5" stroke="#0c140b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

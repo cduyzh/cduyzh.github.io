@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <radialGradient id="pandaBg" cx="50%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#112224"/>
+      <stop offset="55%" stop-color="#091115"/>
+      <stop offset="100%" stop-color="#06090c"/>
+    </radialGradient>
+    <radialGradient id="limeSpot" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c6ef7e" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#7cd7bc" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#c6ef7e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bikeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d3fa76"/>
+      <stop offset="100%" stop-color="#7cd7bc"/>
+    </linearGradient>
+    <linearGradient id="wheelGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#7cd7bc"/>
+      <stop offset="100%" stop-color="#c6ef7e"/>
+    </linearGradient>
+    <filter id="neonVector" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="cadGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0 H0 V32" stroke="#7cd7bc" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <pattern id="cadMajor" width="160" height="160" patternUnits="userSpaceOnUse">
+      <path d="M160 0 H0 V160" stroke="#7cd7bc" stroke-opacity="0.14" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Vector Blueprint Studio Backdrop -->
+  <rect width="1280" height="800" fill="url(#pandaBg)"/>
+  <rect width="1280" height="800" fill="url(#cadGrid)"/>
+  <rect width="1280" height="800" fill="url(#cadMajor)"/>
+  <ellipse cx="640" cy="410" rx="460" ry="300" fill="url(#limeSpot)"/>
+
+  <!-- Precision Drafting Frame & Ruler Ticks -->
+  <rect x="44" y="44" width="1192" height="712" rx="20" stroke="#7cd7bc" stroke-opacity="0.2" stroke-width="1.2"/>
+  <g stroke="#7cd7bc" stroke-opacity="0.35" stroke-width="1.2">
+    <line x1="640" y1="44" x2="640" y2="70"/>
+    <line x1="640" y1="730" x2="640" y2="756"/>
+    <line x1="44" y1="400" x2="70" y2="400"/>
+    <line x1="1210" y1="400" x2="1236" y2="400"/>
+  </g>
+
+  <!-- Motion Ground Rail -->
+  <line x1="130" y1="628" x2="1150" y2="628" stroke="#7cd7bc" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="250" y1="628" x2="1030" y2="628" stroke="#c6ef7e" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="10 14"/>
+
+  <!-- Ghosted Model Variation #1 (Left — Teal Wireframe) -->
+  <g transform="translate(-186 4) scale(0.92)" transform-origin="640 420" opacity="0.28" stroke="#7cd7bc" fill="none">
+    <!-- Wheels -->
+    <circle cx="484" cy="528" r="92" stroke-width="3"/>
+    <circle cx="484" cy="528" r="76" stroke-width="1.2" stroke-dasharray="6 6"/>
+    <circle cx="808" cy="528" r="92" stroke-width="3"/>
+    <circle cx="808" cy="528" r="76" stroke-width="1.2" stroke-dasharray="6 6"/>
+    <!-- Frame -->
+    <path d="M484 528 L596 528 L724 388 L560 392 Z" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M808 528 L712 344 L752 344 C774 344 784 360 772 374" stroke-width="3" stroke-linecap="round"/>
+    <!-- Panda wireframe -->
+    <ellipse cx="592" cy="316" rx="68" ry="82" transform="rotate(14 592 316)" stroke-width="2.5"/>
+    <circle cx="672" cy="222" r="52" stroke-width="2.5"/>
+    <circle cx="634" cy="178" r="18" stroke-width="2"/>
+    <circle cx="696" cy="176" r="16" stroke-width="2"/>
+  </g>
+
+  <!-- Ghosted Model Variation #2 (Right — Violet Wireframe) -->
+  <g transform="translate(192 8) scale(0.92)" transform-origin="640 420" opacity="0.26" stroke="#b5a7ff" fill="none">
+    <!-- Wheels -->
+    <circle cx="484" cy="528" r="92" stroke-width="3"/>
+    <circle cx="484" cy="528" r="76" stroke-width="1.2" stroke-dasharray="4 8"/>
+    <circle cx="808" cy="528" r="92" stroke-width="3"/>
+    <circle cx="808" cy="528" r="76" stroke-width="1.2" stroke-dasharray="4 8"/>
+    <!-- Frame -->
+    <path d="M484 528 L596 528 L724 388 L560 392 Z" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M808 528 L712 344 L752 344 C774 344 784 360 772 374" stroke-width="3" stroke-linecap="round"/>
+    <!-- Panda wireframe -->
+    <ellipse cx="592" cy="316" rx="68" ry="82" transform="rotate(14 592 316)" stroke-width="2.5"/>
+    <circle cx="672" cy="222" r="52" stroke-width="2.5"/>
+    <circle cx="634" cy="178" r="18" stroke-width="2"/>
+    <circle cx="696" cy="176" r="16" stroke-width="2"/>
+  </g>
+
+  <!-- Hero Centerpiece: Luminous Geometric Panda Riding Bicycle -->
+  <g>
+    <!-- Rear Wheel -->
+    <g filter="url(#neonVector)">
+      <circle cx="484" cy="528" r="94" stroke="url(#wheelGrad)" stroke-width="8"/>
+    </g>
+    <circle cx="484" cy="528" r="78" stroke="#7cd7bc" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="8 8"/>
+    <circle cx="484" cy="528" r="14" fill="#091115" stroke="#c6ef7e" stroke-width="3.5"/>
+    <!-- Spokes -->
+    <g stroke="#7cd7bc" stroke-opacity="0.3" stroke-width="1.5">
+      <line x1="484" y1="436" x2="484" y2="620"/>
+      <line x1="392" y1="528" x2="576" y2="528"/>
+      <line x1="418" y1="462" x2="550" y2="594"/>
+      <line x1="550" y1="462" x2="418" y2="594"/>
+    </g>
+
+    <!-- Front Wheel -->
+    <g filter="url(#neonVector)">
+      <circle cx="808" cy="528" r="94" stroke="url(#wheelGrad)" stroke-width="8"/>
+    </g>
+    <circle cx="808" cy="528" r="78" stroke="#7cd7bc" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="8 8"/>
+    <circle cx="808" cy="528" r="14" fill="#091115" stroke="#c6ef7e" stroke-width="3.5"/>
+    <g stroke="#7cd7bc" stroke-opacity="0.3" stroke-width="1.5">
+      <line x1="808" y1="436" x2="808" y2="620"/>
+      <line x1="716" y1="528" x2="900" y2="528"/>
+      <line x1="742" y1="462" x2="874" y2="594"/>
+      <line x1="874" y1="462" x2="742" y2="594"/>
+    </g>
+
+    <!-- Bicycle Frame (Neon Lime-Cyan) -->
+    <g stroke="url(#bikeGrad)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonVector)">
+      <path d="M484 528 L612 528 L732 384 L568 388 Z"/>
+      <line x1="568" y1="388" x2="612" y2="528"/>
+      <line x1="808" y1="528" x2="720" y2="342"/>
+    </g>
+    <!-- Drop Handlebars -->
+    <path d="M720 342 H766 C790 342 798 368 776 382" stroke="#edf2ef" stroke-width="8" stroke-linecap="round"/>
+    <!-- Saddle -->
+    <path d="M532 374 H592" stroke="#edf2ef" stroke-width="9" stroke-linecap="round"/>
+    <!-- Crankset & Chain -->
+    <circle cx="612" cy="528" r="24" fill="#091115" stroke="#7cd7bc" stroke-width="4.5"/>
+    <line x1="484" y1="514" x2="612" y2="504" stroke="#c6ef7e" stroke-opacity="0.7" stroke-width="2.5"/>
+    <line x1="484" y1="542" x2="612" y2="552" stroke="#c6ef7e" stroke-opacity="0.7" stroke-width="2.5"/>
+
+    <!-- Minimalist Geometric Panda Rider -->
+    <!-- Back Ear -->
+    <circle cx="712" cy="176" r="19" fill="#0d1418" stroke="#c6ef7e" stroke-width="3.5"/>
+    <!-- Torso (White geometric body with lime rim) -->
+    <path d="M530 356 C512 292 554 226 622 222 C666 220 694 254 686 306 C678 358 632 388 574 388 C550 388 536 376 530 356 Z" fill="#f2f6f4" stroke="#c6ef7e" stroke-width="3.5"/>
+    <!-- Cute Panda Tail -->
+    <circle cx="518" cy="364" r="13" fill="#f2f6f4" stroke="#7cd7bc" stroke-width="2.5"/>
+    <!-- Black Chest Band & Arm Reaching Handlebars -->
+    <path d="M578 242 C608 232 642 246 664 282 L732 332 C744 340 738 358 724 356 L642 330 C614 320 584 284 578 242 Z" fill="#10181d" stroke="#c6ef7e" stroke-width="3"/>
+    <!-- Black Leg Pedaling -->
+    <path d="M554 358 C590 344 634 366 638 416 L632 496 C630 510 606 510 604 494 L596 424 C570 422 544 400 546 374 C547 366 550 360 554 358 Z" fill="#10181d" stroke="#c6ef7e" stroke-width="3"/>
+    <!-- Pedal shoe -->
+    <rect x="598" y="496" width="38" height="14" rx="7" fill="#c6ef7e"/>
+
+    <!-- Panda Head -->
+    <circle cx="678" cy="226" r="56" fill="#f2f6f4" stroke="#7cd7bc" stroke-width="3.5"/>
+    <!-- Front Ear -->
+    <circle cx="644" cy="176" r="21" fill="#10181d" stroke="#c6ef7e" stroke-width="3.5"/>
+    <!-- Eye Patch & Sparkle Eye -->
+    <ellipse cx="702" cy="224" rx="14" ry="18" transform="rotate(-14 702 224)" fill="#10181d"/>
+    <circle cx="705" cy="220" r="4.5" fill="#ffffff"/>
+    <!-- Nose & Smile -->
+    <ellipse cx="731" cy="236" rx="7" ry="5" fill="#10181d"/>
+    <path d="M718 252 Q726 259 734 252" stroke="#10181d" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Vector Bezier Control Handles & Anchor Nodes Overlay -->
+  <g>
+    <!-- Bounding Box around wheels -->
+    <rect x="390" y="434" width="188" height="188" stroke="#7cd7bc" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <rect x="714" y="434" width="188" height="188" stroke="#7cd7bc" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="5 5"/>
+
+    <!-- Tangent Handle Lines -->
+    <g stroke="#7cd7bc" stroke-width="1.6" stroke-opacity="0.85">
+      <line x1="498" y1="262" x2="604" y2="156"/>
+      <line x1="654" y1="128" x2="754" y2="212"/>
+      <line x1="390" y1="434" x2="578" y2="434"/>
+      <line x1="714" y1="622" x2="902" y2="622"/>
+    </g>
+    <!-- Circular Handle Knobs -->
+    <g fill="#091115" stroke="#7cd7bc" stroke-width="2.2">
+      <circle cx="498" cy="262" r="5"/>
+      <circle cx="604" cy="156" r="5"/>
+      <circle cx="654" cy="128" r="5"/>
+      <circle cx="754" cy="212" r="5"/>
+    </g>
+    <!-- Square Bezier Anchor Nodes -->
+    <g fill="#c6ef7e" stroke="#091115" stroke-width="2">
+      <rect x="546" y="204" width="10" height="10" rx="2"/>
+      <rect x="698" y="166" width="10" height="10" rx="2"/>
+      <rect x="479" y="429" width="10" height="10" rx="2"/>
+      <rect x="479" y="617" width="10" height="10" rx="2"/>
+      <rect x="803" y="429" width="10" height="10" rx="2"/>
+      <rect x="803" y="617" width="10" height="10" rx="2"/>
+      <rect x="726" y="337" width="10" height="10" rx="2"/>
+    </g>
+  </g>
+
+  <!-- Bottom Minimal Animation Timeline Scrubber -->
+  <g>
+    <rect x="310" y="688" width="660" height="36" rx="18" fill="#0e181d" stroke="#7cd7bc" stroke-opacity="0.28"/>
+    <line x1="346" y1="706" x2="934" y2="706" stroke="#263c42" stroke-width="3" stroke-linecap="round"/>
+    <line x1="346" y1="706" x2="640" y2="706" stroke="#c6ef7e" stroke-width="3" stroke-linecap="round"/>
+    <!-- Keyframe diamonds -->
+    <polygon points="442,698 450,706 442,714 434,706" fill="#7cd7bc"/>
+    <polygon points="640,696 650,706 640,716 630,706" fill="#c6ef7e"/>
+    <polygon points="838,698 846,706 838,714 830,706" fill="#b5a7ff"/>
+  </g>
+</svg>

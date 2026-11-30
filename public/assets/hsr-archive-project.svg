@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <radialGradient id="cosmicBg" cx="50%" cy="46%" r="70%">
+      <stop offset="0%" stop-color="#191b2e"/>
+      <stop offset="48%" stop-color="#0b0e18"/>
+      <stop offset="100%" stop-color="#06080e"/>
+    </radialGradient>
+    <radialGradient id="goldBloom" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#efca77" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#efca77" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#efca77" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff0c2"/>
+      <stop offset="45%" stop-color="#efca77"/>
+      <stop offset="100%" stop-color="#8b6b2e"/>
+    </linearGradient>
+    <linearGradient id="monolithGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c2236" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0c101b" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="monolithBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe7a8" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#70caff" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#efca77" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="filmGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#70caff" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#efca77" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#70caff" stop-opacity="0.5"/>
+    </linearGradient>
+    <filter id="starGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="vaultShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#000000" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+
+  <!-- Cosmic Observatory Backdrop -->
+  <rect width="1280" height="800" fill="url(#cosmicBg)"/>
+  <ellipse cx="640" cy="396" rx="450" ry="290" fill="url(#goldBloom)"/>
+
+  <!-- Fine Starfield -->
+  <g fill="#ffffff">
+    <circle cx="148" cy="126" r="1.6" opacity="0.6"/>
+    <circle cx="246" cy="212" r="1.2" opacity="0.4"/>
+    <circle cx="364" cy="98" r="2" opacity="0.75" fill="#efca77"/>
+    <circle cx="512" cy="144" r="1.2" opacity="0.45"/>
+    <circle cx="812" cy="116" r="1.8" opacity="0.7" fill="#70caff"/>
+    <circle cx="964" cy="178" r="1.4" opacity="0.5"/>
+    <circle cx="1118" cy="124" r="2.1" opacity="0.75" fill="#efca77"/>
+    <circle cx="1062" cy="642" r="1.6" opacity="0.6"/>
+    <circle cx="212" cy="662" r="1.8" opacity="0.55" fill="#70caff"/>
+    <circle cx="388" cy="708" r="1.2" opacity="0.4"/>
+    <circle cx="912" cy="698" r="1.5" opacity="0.5" fill="#efca77"/>
+  </g>
+
+  <!-- Sweeping Astral Orbital Rails & Astrolabe Rings -->
+  <g fill="none">
+    <!-- Outer elliptical starlight rail -->
+    <ellipse cx="640" cy="404" rx="486" ry="188" transform="rotate(-14 640 404)" stroke="url(#filmGrad)" stroke-width="2.2" stroke-opacity="0.65"/>
+    <ellipse cx="640" cy="404" rx="456" ry="166" transform="rotate(-14 640 404)" stroke="#efca77" stroke-width="1" stroke-dasharray="6 10" stroke-opacity="0.4"/>
+
+    <!-- Counter-tilted combat replay filmstrip orbit -->
+    <ellipse cx="640" cy="404" rx="464" ry="168" transform="rotate(15 640 404)" stroke="#70caff" stroke-width="18" stroke-opacity="0.1"/>
+    <ellipse cx="640" cy="404" rx="464" ry="168" transform="rotate(15 640 404)" stroke="url(#filmGrad)" stroke-width="2" stroke-opacity="0.85"/>
+    <ellipse cx="640" cy="404" rx="464" ry="168" transform="rotate(15 640 404)" stroke="#fff3c9" stroke-width="10" stroke-dasharray="3 24" stroke-opacity="0.45"/>
+
+    <!-- Inner Golden Astrolabe Circles -->
+    <circle cx="640" cy="400" r="228" stroke="url(#goldRing)" stroke-width="2.2" stroke-opacity="0.6" filter="url(#starGlow)"/>
+    <circle cx="640" cy="400" r="204" stroke="#efca77" stroke-width="1.2" stroke-dasharray="4 10" stroke-opacity="0.45"/>
+    <circle cx="640" cy="400" r="168" stroke="#70caff" stroke-width="1" stroke-opacity="0.28"/>
+  </g>
+
+  <!-- Left Archival Monolith Card -->
+  <g filter="url(#vaultShadow)" transform="translate(264 218)">
+    <polygon points="96,0 192,48 192,312 96,360 0,312 0,48" fill="url(#monolithGlass)" stroke="url(#monolithBorder)" stroke-width="1.6"/>
+    <polygon points="96,14 178,56 178,304 96,346 14,304 14,56" fill="none" stroke="#efca77" stroke-opacity="0.2" stroke-width="1"/>
+    <!-- Diamond crest -->
+    <polygon points="96,42 108,56 96,70 84,56" fill="#70caff" fill-opacity="0.85"/>
+    <!-- Team slot bars -->
+    <rect x="40" y="114" width="112" height="12" rx="6" fill="#70caff" fill-opacity="0.55"/>
+    <rect x="52" y="140" width="88" height="8" rx="4" fill="#3a4c6e"/>
+    <!-- 4 Mini character slots -->
+    <g transform="translate(36 176)">
+      <rect x="0" y="0" width="24" height="24" rx="6" fill="#1d2c44" stroke="#70caff" stroke-opacity="0.6"/>
+      <rect x="32" y="0" width="24" height="24" rx="6" fill="#1d2c44" stroke="#efca77" stroke-opacity="0.6"/>
+      <rect x="64" y="0" width="24" height="24" rx="6" fill="#1d2c44" stroke="#70caff" stroke-opacity="0.6"/>
+      <rect x="96" y="0" width="24" height="24" rx="6" fill="#1d2c44" stroke="#efca77" stroke-opacity="0.6"/>
+    </g>
+    <!-- Replay play badge -->
+    <circle cx="96" cy="264" r="22" fill="#152035" stroke="#efca77" stroke-opacity="0.55"/>
+    <polygon points="91,255 106,264 91,273" fill="#efca77"/>
+  </g>
+
+  <!-- Right Archival Monolith Card -->
+  <g filter="url(#vaultShadow)" transform="translate(824 218)">
+    <polygon points="96,0 192,48 192,312 96,360 0,312 0,48" fill="url(#monolithGlass)" stroke="url(#monolithBorder)" stroke-width="1.6"/>
+    <polygon points="96,14 178,56 178,304 96,346 14,304 14,56" fill="none" stroke="#70caff" stroke-opacity="0.2" stroke-width="1"/>
+    <!-- Diamond crest -->
+    <polygon points="96,42 108,56 96,70 84,56" fill="#efca77"/>
+    <!-- Cost comparison bars -->
+    <rect x="44" y="114" width="104" height="12" rx="6" fill="#efca77" fill-opacity="0.72"/>
+    <rect x="54" y="140" width="84" height="8" rx="4" fill="#3a4c6e"/>
+    <!-- 4 Endgame Mode Emblems -->
+    <g transform="translate(50 178)">
+      <polygon points="18,0 36,18 18,36 0,18" fill="#1c273d" stroke="#efca77" stroke-width="1.4"/>
+      <polygon points="74,0 92,18 74,36 56,18" fill="#1c273d" stroke="#70caff" stroke-width="1.4"/>
+      <polygon points="18,52 36,70 18,88 0,70" fill="#1c273d" stroke="#78e5d5" stroke-width="1.4"/>
+      <polygon points="74,52 92,70 74,88 56,70" fill="#1c273d" stroke="#e9ac87" stroke-width="1.4"/>
+    </g>
+  </g>
+
+  <!-- Center Hero Hexagonal Archival Monolith -->
+  <g filter="url(#vaultShadow)" transform="translate(504 128)">
+    <polygon points="136,0 272,68 272,468 136,536 0,468 0,68" fill="url(#monolithGlass)" stroke="url(#goldRing)" stroke-width="2.2"/>
+    <polygon points="136,18 254,77 254,459 136,518 18,459 18,77" fill="none" stroke="#efca77" stroke-opacity="0.3" stroke-width="1.2"/>
+
+    <!-- Top Radiant 4-Point Star Crest -->
+    <g filter="url(#starGlow)">
+      <path d="M136 54 L144 82 L172 90 L144 98 L136 126 L128 98 L100 90 L128 82 Z" fill="#fff0c2"/>
+    </g>
+
+    <!-- Highlighted Low-Cost Speedrun Telemetry Module -->
+    <rect x="44" y="156" width="184" height="106" rx="16" fill="#121829" stroke="#efca77" stroke-opacity="0.45"/>
+    <!-- 4 Golden Star Nodes (Team Composition) -->
+    <g transform="translate(64 180)">
+      <circle cx="16" cy="16" r="14" fill="#1d2842" stroke="#efca77" stroke-width="2"/>
+      <circle cx="16" cy="16" r="5" fill="#efca77"/>
+      <circle cx="56" cy="16" r="14" fill="#1d2842" stroke="#70caff" stroke-width="2"/>
+      <circle cx="56" cy="16" r="5" fill="#70caff"/>
+      <circle cx="96" cy="16" r="14" fill="#1d2842" stroke="#e9ac87" stroke-width="2"/>
+      <circle cx="96" cy="16" r="5" fill="#e9ac87"/>
+      <circle cx="136" cy="16" r="14" fill="#1d2842" stroke="#78e5d5" stroke-width="2"/>
+      <circle cx="136" cy="16" r="5" fill="#78e5d5"/>
+    </g>
+    <!-- Cost bar -->
+    <rect x="64" y="230" width="144" height="10" rx="5" fill="#1c273f"/>
+    <rect x="64" y="230" width="96" height="10" rx="5" fill="url(#goldRing)"/>
+
+    <!-- Video Replay Frame Preview -->
+    <rect x="44" y="286" width="184" height="114" rx="16" fill="#0d1322" stroke="#70caff" stroke-opacity="0.4"/>
+    <path d="M62 374 L102 332 L138 356 L178 314 L210 374 Z" fill="#efca77" fill-opacity="0.14"/>
+    <circle cx="136" cy="343" r="24" fill="#efca77" fill-opacity="0.18" stroke="#efca77" stroke-width="2"/>
+    <polygon points="130,332 148,343 130,354" fill="#fff0c2"/>
+
+    <!-- Bottom Filter Pill Indicators -->
+    <rect x="54" y="424" width="76" height="22" rx="11" fill="#efca77" fill-opacity="0.2" stroke="#efca77" stroke-opacity="0.6"/>
+    <rect x="142" y="424" width="76" height="22" rx="11" fill="#70caff" fill-opacity="0.16" stroke="#70caff" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- Orbiting Golden Accent Nodes -->
+  <g filter="url(#starGlow)">
+    <circle cx="198" cy="488" r="7" fill="#efca77"/>
+    <circle cx="1074" cy="316" r="7" fill="#70caff"/>
+    <circle cx="888" cy="166" r="5" fill="#fff0c2"/>
+    <circle cx="394" cy="642" r="5" fill="#efca77"/>
+  </g>
+</svg>

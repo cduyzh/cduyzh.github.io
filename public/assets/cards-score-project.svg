@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <radialGradient id="feltBg" cx="46%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#133326"/>
+      <stop offset="55%" stop-color="#0b1d17"/>
+      <stop offset="100%" stop-color="#060e0b"/>
+    </radialGradient>
+    <radialGradient id="emeraldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b8ee8c" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#7cd7bc" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#b8ee8c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tileTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f3e8"/>
+      <stop offset="100%" stop-color="#e3dccb"/>
+    </linearGradient>
+    <linearGradient id="tileJade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c6f52"/>
+      <stop offset="100%" stop-color="#194533"/>
+    </linearGradient>
+    <linearGradient id="phoneBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#27322e"/>
+      <stop offset="50%" stop-color="#131917"/>
+      <stop offset="100%" stop-color="#2d3934"/>
+    </linearGradient>
+    <linearGradient id="phoneScreen" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#0d1814"/>
+      <stop offset="100%" stop-color="#070e0c"/>
+    </linearGradient>
+    <linearGradient id="cardGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#efca77"/>
+      <stop offset="100%" stop-color="#a8843f"/>
+    </linearGradient>
+    <filter id="dropHard" x="-20%" y="-20%" width="145%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+    <filter id="limeBloom" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="feltWeave" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="0.8" fill="#b8ee8c" fill-opacity="0.06"/>
+      <circle cx="12" cy="12" r="0.8" fill="#000000" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <!-- Moody Emerald Felt Surface -->
+  <rect width="1280" height="800" fill="url(#feltBg)"/>
+  <rect width="1280" height="800" fill="url(#feltWeave)"/>
+  <ellipse cx="836" cy="410" rx="340" ry="320" fill="url(#emeraldGlow)"/>
+
+  <!-- Subtle tabletop geometric border trim -->
+  <rect x="34" y="34" width="1212" height="732" rx="28" stroke="#b8ee8c" stroke-opacity="0.1" stroke-width="1.5"/>
+
+  <!-- Top-Left Stacked Jade Mahjong Wall -->
+  <g filter="url(#dropHard)" transform="translate(92 86) rotate(-14)">
+    <g>
+      <rect x="0" y="0" width="76" height="58" rx="11" fill="url(#tileJade)" stroke="#4c9d78" stroke-opacity="0.4"/>
+      <rect x="0" y="42" width="76" height="16" rx="6" fill="#ebe4d4"/>
+    </g>
+    <g transform="translate(82 0)">
+      <rect x="0" y="0" width="76" height="58" rx="11" fill="url(#tileJade)" stroke="#4c9d78" stroke-opacity="0.4"/>
+      <rect x="0" y="42" width="76" height="16" rx="6" fill="#ebe4d4"/>
+    </g>
+    <g transform="translate(164 0)">
+      <rect x="0" y="0" width="76" height="58" rx="11" fill="url(#tileJade)" stroke="#4c9d78" stroke-opacity="0.4"/>
+      <rect x="0" y="42" width="76" height="16" rx="6" fill="#ebe4d4"/>
+    </g>
+    <g transform="translate(246 0)">
+      <rect x="0" y="0" width="76" height="58" rx="11" fill="url(#tileJade)" stroke="#4c9d78" stroke-opacity="0.4"/>
+      <rect x="0" y="42" width="76" height="16" rx="6" fill="#ebe4d4"/>
+    </g>
+  </g>
+
+  <!-- Artfully Placed Face-Up Ivory & Jade Mahjong Tiles -->
+  <!-- Tile 1: Five Dots (五筒) -->
+  <g filter="url(#dropHard)" transform="translate(132 254) rotate(-8)">
+    <rect x="0" y="14" width="112" height="148" rx="18" fill="url(#tileJade)"/>
+    <rect x="0" y="0" width="112" height="144" rx="18" fill="url(#tileTop)" stroke="#ffffff" stroke-opacity="0.8"/>
+    <!-- 5 ornamental pips -->
+    <circle cx="34" cy="38" r="13" fill="none" stroke="#1e6f50" stroke-width="5"/>
+    <circle cx="34" cy="38" r="4" fill="#1e6f50"/>
+    <circle cx="78" cy="38" r="13" fill="none" stroke="#1f4e79" stroke-width="5"/>
+    <circle cx="78" cy="38" r="4" fill="#1f4e79"/>
+    <circle cx="56" cy="72" r="14" fill="none" stroke="#c83e3b" stroke-width="5"/>
+    <circle cx="56" cy="72" r="4.5" fill="#c83e3b"/>
+    <circle cx="34" cy="106" r="13" fill="none" stroke="#1f4e79" stroke-width="5"/>
+    <circle cx="34" cy="106" r="4" fill="#1f4e79"/>
+    <circle cx="78" cy="106" r="13" fill="none" stroke="#1e6f50" stroke-width="5"/>
+    <circle cx="78" cy="106" r="4" fill="#1e6f50"/>
+  </g>
+
+  <!-- Tile 2: Red Dragon geometric emblem (红中) -->
+  <g filter="url(#dropHard)" transform="translate(274 282) rotate(11)">
+    <rect x="0" y="14" width="112" height="148" rx="18" fill="url(#tileJade)"/>
+    <rect x="0" y="0" width="112" height="144" rx="18" fill="url(#tileTop)" stroke="#ffffff" stroke-opacity="0.8"/>
+    <rect x="28" y="42" width="56" height="36" rx="6" fill="none" stroke="#c83e3b" stroke-width="8"/>
+    <line x1="56" y1="22" x2="56" y2="122" stroke="#c83e3b" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <!-- Tile 3: Four Bamboos (四条) -->
+  <g filter="url(#dropHard)" transform="translate(416 226) rotate(-4)">
+    <rect x="0" y="14" width="112" height="148" rx="18" fill="url(#tileJade)"/>
+    <rect x="0" y="0" width="112" height="144" rx="18" fill="url(#tileTop)" stroke="#ffffff" stroke-opacity="0.8"/>
+    <g stroke-width="10" stroke-linecap="round">
+      <line x1="36" y1="30" x2="36" y2="60" stroke="#1e6f50"/>
+      <line x1="76" y1="30" x2="76" y2="60" stroke="#1f4e79"/>
+      <line x1="36" y1="84" x2="36" y2="114" stroke="#1f4e79"/>
+      <line x1="76" y1="84" x2="76" y2="114" stroke="#1e6f50"/>
+    </g>
+  </g>
+
+  <!-- Fanned Matte-Black & Gold Luxury Playing Cards (Bottom Left) -->
+  <g filter="url(#dropHard)" transform="translate(218 522)">
+    <!-- Back card 1 -->
+    <g transform="rotate(-24)">
+      <rect x="-78" y="-30" width="156" height="218" rx="16" fill="#121716" stroke="url(#cardGold)" stroke-width="1.8"/>
+      <rect x="-64" y="-16" width="128" height="190" rx="10" stroke="url(#cardGold)" stroke-opacity="0.4" stroke-width="1.2"/>
+      <polygon points="0,42 28,79 0,116 -28,79" stroke="url(#cardGold)" stroke-width="1.5" fill="none"/>
+    </g>
+    <!-- Back card 2 -->
+    <g transform="translate(46 -10) rotate(-10)">
+      <rect x="-78" y="-30" width="156" height="218" rx="16" fill="#161c1a" stroke="url(#cardGold)" stroke-width="1.8"/>
+      <rect x="-64" y="-16" width="128" height="190" rx="10" stroke="url(#cardGold)" stroke-opacity="0.45" stroke-width="1.2"/>
+      <polygon points="0,36 32,79 0,122 -32,79" stroke="url(#cardGold)" stroke-width="1.6" fill="#efca77" fill-opacity="0.08"/>
+    </g>
+    <!-- Front card with clean Spade emblem -->
+    <g transform="translate(96 -14) rotate(5)">
+      <rect x="-78" y="-30" width="156" height="218" rx="16" fill="#18201d" stroke="#b8ee8c" stroke-opacity="0.65" stroke-width="2"/>
+      <rect x="-66" y="-18" width="132" height="194" rx="10" stroke="#b8ee8c" stroke-opacity="0.2" stroke-width="1"/>
+      <!-- Minimal geometric diamond + spade -->
+      <path d="M0 44 C18 68 30 82 30 96 C30 109 19 116 9 112 C4 110 2 106 0 103 C-2 106 -4 110 -9 112 C-19 116 -30 109 -30 96 C-30 82 -18 68 0 44 Z" fill="#b8ee8c"/>
+      <path d="M-12 124 L0 104 L12 124 Z" fill="#b8ee8c"/>
+    </g>
+  </g>
+
+  <!-- Dark Titanium Smartphone displaying Glowing 4-Player Scorekeeper UI -->
+  <g filter="url(#dropHard)" transform="translate(838 408) rotate(12)">
+    <!-- Outer titanium frame -->
+    <rect x="-178" y="-324" width="356" height="648" rx="54" fill="url(#phoneBody)" stroke="#5b7568" stroke-opacity="0.55" stroke-width="2.5"/>
+    <!-- Inner screen -->
+    <rect x="-162" y="-308" width="324" height="616" rx="42" fill="url(#phoneScreen)" stroke="#23372e" stroke-width="1.2"/>
+    <!-- Dynamic island -->
+    <rect x="-48" y="-292" width="96" height="24" rx="12" fill="#040807"/>
+
+    <!-- Top status & live sync pill -->
+    <circle cx="-116" cy="-244" r="5" fill="#b8ee8c"/>
+    <rect x="-102" y="-249" width="84" height="10" rx="5" fill="#4f6d5e"/>
+    <rect x="64" y="-254" width="66" height="20" rx="10" fill="#152920" stroke="#b8ee8c" stroke-opacity="0.4"/>
+    <rect x="78" y="-247" width="38" height="6" rx="3" fill="#b8ee8c"/>
+
+    <!-- 4-Quadrant Glowing Score Cards -->
+    <!-- Top-Left Player (Winner glow) -->
+    <rect x="-136" y="-204" width="124" height="162" rx="22" fill="#13291f" stroke="#b8ee8c" stroke-opacity="0.7" stroke-width="1.8"/>
+    <circle cx="-74" cy="-162" r="20" fill="#1d3d2d" stroke="#b8ee8c" stroke-width="1.5"/>
+    <circle cx="-74" cy="-167" r="6" fill="#b8ee8c"/>
+    <path d="M-86 -149 C-84 -156 -64 -156 -62 -149" stroke="#b8ee8c" stroke-width="2" stroke-linecap="round"/>
+    <!-- Score bar representation -->
+    <rect x="-108" y="-116" width="68" height="16" rx="8" fill="#b8ee8c"/>
+    <rect x="-98" y="-88" width="48" height="8" rx="4" fill="#4d7560"/>
+
+    <!-- Top-Right Player -->
+    <rect x="12" y="-204" width="124" height="162" rx="22" fill="#0f1e18" stroke="#7cd7bc" stroke-opacity="0.35" stroke-width="1.5"/>
+    <circle cx="74" cy="-162" r="20" fill="#172d25" stroke="#7cd7bc" stroke-opacity="0.6" stroke-width="1.5"/>
+    <circle cx="74" cy="-167" r="6" fill="#7cd7bc"/>
+    <path d="M62 -149 C64 -156 84 -156 86 -149" stroke="#7cd7bc" stroke-width="2" stroke-linecap="round"/>
+    <rect x="44" y="-116" width="60" height="16" rx="8" fill="#7cd7bc" fill-opacity="0.8"/>
+    <rect x="52" y="-88" width="44" height="8" rx="4" fill="#355248"/>
+
+    <!-- Bottom-Left Player -->
+    <rect x="-136" y="42" width="124" height="162" rx="22" fill="#0f1e18" stroke="#7cd7bc" stroke-opacity="0.35" stroke-width="1.5"/>
+    <circle cx="-74" cy="84" r="20" fill="#172d25" stroke="#7cd7bc" stroke-opacity="0.6" stroke-width="1.5"/>
+    <circle cx="-74" cy="79" r="6" fill="#7cd7bc"/>
+    <path d="M-86 97 C-84 90 -64 90 -62 97" stroke="#7cd7bc" stroke-width="2" stroke-linecap="round"/>
+    <rect x="-104" y="130" width="60" height="16" rx="8" fill="#7cd7bc" fill-opacity="0.72"/>
+    <rect x="-96" y="158" width="44" height="8" rx="4" fill="#355248"/>
+
+    <!-- Bottom-Right Player -->
+    <rect x="12" y="42" width="124" height="162" rx="22" fill="#151b1a" stroke="#efca77" stroke-opacity="0.4" stroke-width="1.5"/>
+    <circle cx="74" cy="84" r="20" fill="#232822" stroke="#efca77" stroke-opacity="0.65" stroke-width="1.5"/>
+    <circle cx="74" cy="79" r="6" fill="#efca77"/>
+    <path d="M62 97 C64 90 84 90 86 97" stroke="#efca77" stroke-width="2" stroke-linecap="round"/>
+    <rect x="42" y="130" width="64" height="16" rx="8" fill="#efca77" fill-opacity="0.85"/>
+    <rect x="52" y="158" width="44" height="8" rx="4" fill="#4f4d3b"/>
+
+    <!-- Central Luminous Plus Action Button -->
+    <g filter="url(#limeBloom)">
+      <circle cx="0" cy="0" r="46" fill="#0d1c16" stroke="#b8ee8c" stroke-width="2.5"/>
+      <circle cx="0" cy="0" r="34" fill="#b8ee8c"/>
+      <path d="M0 -14 V14 M-14 0 H14" stroke="#0b170e" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Bottom Settlement Summary Bar -->
+    <rect x="-136" y="228" width="272" height="52" rx="18" fill="#10211a" stroke="#284236"/>
+    <rect x="-112" y="248" width="94" height="12" rx="6" fill="#4e6f5f"/>
+    <rect x="52" y="242" width="64" height="24" rx="12" fill="#b8ee8c" fill-opacity="0.2" stroke="#b8ee8c" stroke-opacity="0.6"/>
+  </g>
+</svg>

@@ -39,8 +39,8 @@ export const zhProjects: LocalizedProject[] = [
     demoUrl: 'https://apps.cduyzh.top/iScreenshot/zh.html',
     repoUrl: 'https://github.com/cduyzh/SnapScreen',
     featured: true,
-    cover: '/assets/iscreenshot-project.webp',
-    coverAlt: 'iScreenshot 功能概念图：macOS 截屏选区、箭头标注、滚动长截图与录屏指示'
+    cover: '/assets/iscreenshot-project.svg',
+    coverAlt: 'iScreenshot 深色工作室配图：macOS 截屏选区、像素取色放大镜、标注工具栏、滚动长图与录屏声波'
   },
   {
     id: '11',
@@ -62,8 +62,8 @@ export const zhProjects: LocalizedProject[] = [
     demoUrl: 'https://apps.cduyzh.top/iTrans/zh.html',
     repoUrl: 'https://github.com/cduyzh/iTrans',
     featured: true,
-    cover: '/assets/itrans-project.webp',
-    coverAlt: 'iTrans 使用场景概念图：选中英文后呼出原文与中文译文并排的翻译面板'
+    cover: '/assets/itrans-project.svg',
+    coverAlt: 'iTrans 深色工作室配图：双栏对照翻译面板、AI 棱镜光束、双引擎切换与快捷键键帽'
   },
   {
     id: '09',
@@ -84,8 +84,8 @@ export const zhProjects: LocalizedProject[] = [
     ],
     qrCode: '/assets/cards-score-qrcode.jpg',
     featured: true,
-    cover: '/assets/cards-score-project.webp',
-    coverAlt: '朋友围坐麻将桌、用手机记录四人积分的生活场景概念图'
+    cover: '/assets/cards-score-project.svg',
+    coverAlt: '打牌记分深色桌面配图：翡翠呢绒牌桌上的麻将牌、黑金扑克牌与手机四人实时记分界面'
   },
   {
     id: '14',
@@ -144,8 +144,8 @@ export const zhProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-archive.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-archive-project.webp',
-    coverAlt: '星铁竞速档案中文概念图：花火、红A等角色检索，光锥与队伍成本筛选，四种终局模式和通关录像'
+    cover: '/assets/hsr-archive-project.svg',
+    coverAlt: '星铁竞速档案星穹配图：金色星盘轨道、六边形玻璃档案碑、四种终局徽记与实战录像胶片环'
   },
   {
     id: '02',
@@ -166,8 +166,8 @@ export const zhProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-trend.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-trend-project.webp',
-    coverAlt: '星铁血量趋势中文概念图：可可利亚、丰饶玄鹿、幻胧和神主日，展示历期血量、环比涨幅与波次曲线示意'
+    cover: '/assets/hsr-trend-project.svg',
+    coverAlt: '星铁血量趋势数据可视化配图：青金双色立体血量涨幅曲线、透视网格与多波次柱状图'
   },
   {
     id: '15',
@@ -184,8 +184,8 @@ export const zhProjects: LocalizedProject[] = [
     highlights: ['计算行动值与 134/160 等速度断点', '模拟全队拉条、行动提前与队伍 Buff', '保存并导出排轴场景'],
     demoUrl: 'https://hsr.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-action-lab-project.webp',
-    coverAlt: '星铁行动实验室中文概念图：花火、红A、远坂凛与知更鸟的行动排轴，行动提前、战技点与能量推演'
+    cover: '/assets/hsr-action-lab-project.svg',
+    coverAlt: '星铁行动实验室时序配图：精密速度断点星表盘、四条行动值轨道、拉条跃迁光弧与战技能量槽'
   },
   {
     id: '10',
@@ -207,8 +207,8 @@ export const zhProjects: LocalizedProject[] = [
     demoUrl: 'https://panda.cduyzh.top/',
     repoUrl: 'https://github.com/cduyzh/panda-bicycle-svg-gallery',
     featured: true,
-    cover: '/assets/panda-project.webp',
-    coverAlt: '熊猫骑行实验室概念图：三个 SVG 视窗并列展示不同画法的熊猫骑车与贝塞尔控制点'
+    cover: '/assets/panda-project.svg',
+    coverAlt: '熊猫骑行实验室矢量蓝图配图：深色网格上的几何熊猫骑车、荧光贝塞尔控制柄与多模型线框残影'
   },
   {
     id: '03',
