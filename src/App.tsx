@@ -1,5 +1,6 @@
 import { MotionConfig } from 'motion/react';
 import { LanguageProvider, useLanguage } from './context/LanguageContext';
+import { ThemeProvider } from './context/ThemeContext';
 import type { Language } from './types/i18n';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -26,8 +27,10 @@ function AppContent() {
 
 export default function App({ initialLanguage }: { initialLanguage?: Language }) {
   return (
-    <LanguageProvider initialLanguage={initialLanguage}>
-      <AppContent />
-    </LanguageProvider>
+    <ThemeProvider>
+      <LanguageProvider initialLanguage={initialLanguage}>
+        <AppContent />
+      </LanguageProvider>
+    </ThemeProvider>
   );
 }

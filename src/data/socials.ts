@@ -29,7 +29,7 @@ export const socialsData: SocialLink[] = [
     icon: 'Mail'
   },
   {
-    name: '微信',
+    name: '微信 / 公众号',
     handle: 'cduyzh',
     url: '#contact',
     isCopyable: true,
@@ -41,14 +41,6 @@ export const socialsData: SocialLink[] = [
     handle: 'UID 21083720',
     url: 'https://space.bilibili.com/21083720',
     icon: 'Video'
-  },
-  {
-    name: '公众号',
-    handle: 'cduyzh',
-    url: '#contact',
-    isCopyable: true,
-    copyValue: 'cduyzh',
-    icon: 'Newspaper'
   },
   {
     name: 'X（推特）',
