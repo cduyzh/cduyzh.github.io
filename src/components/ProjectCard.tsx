@@ -1,67 +1,49 @@
-import { useEffect, useRef, useState, type Key } from 'react';
+import { useRef } from 'react';
 import type { LocalizedProject } from '../types/i18n';
 import { useLanguage } from '../context/LanguageContext';
 
 interface ProjectCardProps {
-  key?: Key;
   project: LocalizedProject;
 }
 
 export default function ProjectCard({ project }: ProjectCardProps) {
   const { ui, lang } = useLanguage();
-  const [showQrModal, setShowQrModal] = useState(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const projectUrl = project.demoUrl || project.repoUrl;
-  const isLive = project.status === '已上线' || project.status === 'Live';
-
-  useEffect(() => {
-    if (!showQrModal || !dialogRef.current) return;
-    const dialog = dialogRef.current;
-    const previousOverflow = document.body.style.overflow;
-    dialog.showModal();
-    document.body.style.overflow = 'hidden';
-    return () => {
-      dialog.close();
-      document.body.style.overflow = previousOverflow;
-    };
-  }, [showQrModal]);
 
   const p = ui.projects;
+  const isReleasePage = project.demoUrl?.includes('/releases/') ?? false;
+  const actionLabel = project.demoUrl ? (isReleasePage ? p.downloadRelease : p.openProject) : p.viewSource;
 
   return (
     <article
       id={`project-card-${project.slug}`}
-      className="projects-card"
+      className={`projects-card projects-card--${project.slug}`}
       aria-labelledby={`project-title-${project.slug}`}
     >
-      <div className={`projects-cover${project.category === 'mac' || project.slug === 'mac-translator' || project.slug === 'iscreenshot' ? ' projects-cover-icon' : ''}`}>
+      <div className="projects-cover">
         <img
           src={project.cover}
           alt={project.coverAlt || `${project.title}`}
-          width={800}
-          height={500}
+          width={1280}
+          height={800}
           loading="lazy"
           decoding="async"
         />
+        <span className="projects-art-label">{lang === 'zh' ? '概念配图' : 'Concept artwork'}</span>
       </div>
 
       <div className="projects-card-content">
         <div className="projects-meta">
-          <span className={`projects-status${isLive ? ' projects-status-live' : ''}`}>
-            <span aria-hidden="true" />{project.status}
-          </span>
-          <span>{project.year}</span>
+          <span className="projects-category">{p.categories[project.category]}</span>
         </div>
         <h3 id={`project-title-${project.slug}`}>{project.title}</h3>
         <p className="projects-summary">{project.summary}</p>
 
         <div className="projects-card-bottom">
-          <p className="projects-tags" aria-label={lang === 'zh' ? '项目标签' : 'Project tags'}>
-            {project.tags.slice(0, 3).join(' / ')}
-          </p>
           <div className="projects-card-action">
             {project.qrCode ? (
-              <button type="button" className="text-link" onClick={() => setShowQrModal(true)} aria-haspopup="dialog">
+              <button type="button" className="text-link" onClick={() => dialogRef.current?.showModal()} aria-haspopup="dialog" aria-controls={`qr-dialog-${project.slug}`}>
                 {p.scanQr} <span aria-hidden="true">↗</span>
               </button>
             ) : projectUrl ? (
@@ -70,28 +52,39 @@ export default function ProjectCard({ project }: ProjectCardProps) {
                 href={projectUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`${project.demoUrl ? p.openProject : p.viewSource}: ${project.title}`}
+                aria-label={`${actionLabel} · ${project.title}`}
               >
-                {project.demoUrl ? p.openProject : p.viewSource} <span aria-hidden="true">↗</span>
+                {actionLabel} <span aria-hidden="true">↗</span>
               </a>
             ) : (
               <span className="projects-in-progress">
                 {project.status === '即将上线' || project.status === 'Coming Soon' ? p.comingSoon : p.inProgress}
               </span>
             )}
+            {project.repoUrl && (project.qrCode || project.repoUrl !== projectUrl) && (
+              <a className="project-source-link" href={project.repoUrl} target="_blank" rel="noopener noreferrer" aria-label={`GitHub · ${project.title}`}>
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            )}
           </div>
         </div>
       </div>
 
-      {showQrModal && project.qrCode && (
+      {project.qrCode && (
         <dialog
           ref={dialogRef}
+          id={`qr-dialog-${project.slug}`}
           className="projects-qr-dialog"
+          {...{ closedby: 'any' }}
           aria-labelledby={`qr-title-${project.slug}`}
           aria-describedby={`qr-description-${project.slug}`}
-          onClose={() => setShowQrModal(false)}
           onClick={(event) => {
-            if (event.target === event.currentTarget) dialogRef.current?.close();
+            const dialog = event.currentTarget;
+            if ('closedBy' in dialog || event.target !== dialog) return;
+            const bounds = dialog.getBoundingClientRect();
+            if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) {
+              dialog.close();
+            }
           }}
           data-lenis-prevent
         >

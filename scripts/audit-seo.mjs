@@ -10,16 +10,15 @@ const DEFAULT_HOSTS = [
   'hsr-trend.cduyzh.top',
   'hsr.cduyzh.top',
   'panda.cduyzh.top',
-  'shijian.cduyzh.top',
 ];
 const PRIVATE_PATH = /^\/(?:api|admin|me|submit|_releases|\.netlify|webhook|auth)(?:\/|$)/i;
 const STATIC_ASSET = /\.(?:png|jpe?g|webp|gif|svg|ico|css|js|mjs|json|xml|txt|md|zip|dmg|woff2?|ttf|mp4|webm|pdf)$/i;
 const XML_NAMESPACE = 'http://www.sitemaps.org/schemas/sitemap/0.9';
 const concurrency = 5;
 
-function argumentValue(name, fallback) {
+function argumentValue(name, defaultValue) {
   const position = process.argv.indexOf(name);
-  return position >= 0 ? process.argv[position + 1] : fallback;
+  return position >= 0 ? process.argv[position + 1] : defaultValue;
 }
 
 const hosts = argumentValue('--hosts', DEFAULT_HOSTS.join(',')).split(',').map((host) => host.trim()).filter(Boolean);

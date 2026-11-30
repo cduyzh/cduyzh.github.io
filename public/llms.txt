@@ -1,6 +1,6 @@
-# CDUYZH Digital Studio
+# CDUYZH Projects
 
-> cduyzh is a creative developer and indie maker based in Chengdu, China (常驻四川成都). Specializing in modern web interface engineering, native macOS utilities, and lightweight AI workflows.
+> Released macOS apps, web tools, game data sites and a WeChat mini program by cduyzh. / cduyzh 已上线的 Mac 应用、Web 工具、游戏数据站与微信小程序。
 
 Official website: https://www.cduyzh.top/
 English portal: https://www.cduyzh.top/en.html
@@ -8,21 +8,18 @@ Sitemap index: https://www.cduyzh.top/sitemap.xml
 Full LLM documentation: https://www.cduyzh.top/llms-full.txt
 GitHub: https://github.com/cduyzh
 
-## Core Projects & Public URLs
+## Released Projects & Public URLs
 
-- [iScreenshot (Mac)](https://apps.cduyzh.top/iScreenshot/): Native macOS menu-bar screenshot, scrolling long capture, color picker, and mockup framing studio.
-- [极速截屏 iScreenshot 中文版](https://apps.cduyzh.top/iScreenshot/zh.html): 原生轻量 Mac 截图、长图滚动拼接、屏幕取色与样机美化。
-- [iTrans (Mac)](https://apps.cduyzh.top/iTrans/): Native macOS menu-bar and selection translator powered directly by DeepSeek and Google with private local terminology memory.
-- [极译 AI iTrans 中文版](https://apps.cduyzh.top/iTrans/zh.html): 原生 Mac 划词极速翻译软件，自带 DeepSeek API Key 官方直连，免订阅月租。
-- [Cards Score 打牌记分](https://www.cduyzh.top/): Zero-setup WeChat mini program for poker, mahjong, and tabletop scorekeeping with offline support and automated settlements.
-- [HSR Endgame Speedrun Archive](https://hsr-archive.cduyzh.top/): Verified endgame combat logs, zero-cycle clears, and low-cost team compositions for Honkai: Star Rail.
-- [HSR Endgame HP Inflation Visualizer](https://hsr-trend.cduyzh.top/): Interactive telemetry dashboard tracking monster effective HP trends and numerical inflation.
-- [HSR Action Lab 行动实验室](https://hsr.cduyzh.top/): Precision action value, speed breakpoints, action advance, and turn planning calculator for Honkai: Star Rail.
-- [Panda Cycling Lab 熊猫骑行实验室](https://panda.cduyzh.top/): Standardized benchmark testing major AI models (GPT, Claude, Gemini, DeepSeek, Qwen) on native SVG vector animation.
-- [Shijian 食间](https://shijian.cduyzh.top/): Local-first meal planning, seasonal recipe guidance, and grocery list organizer for two-person households.
+- [iScreenshot 极速截屏 / iScreenshot](https://apps.cduyzh.top/iScreenshot/zh.html): 截取滚动长图、标注截图，也能录制屏幕与系统声音。 / Capture scrolling screenshots, add annotations, and record your screen with system audio.
+- [iTrans 极译 AI / iTrans](https://apps.cduyzh.top/iTrans/zh.html): 选中文字后按快捷键翻译，支持 Google 和使用自己 API Key 的 DeepSeek。 / Translate selected text with a shortcut, using Google or DeepSeek with your own API key.
+- [打牌记分 / Cards Score](https://www.cduyzh.top/#project-card-cards-score): 扑克、麻将和桌游的多人记分、结算与历史记录。 / Multiplayer scoring, settlement, and match history for cards, mahjong, and board games.
+- [星铁竞速档案 / HSR Speedrun Archive](https://hsr-archive.cduyzh.top/): 查找星穹铁道终局通关记录，按阵容、成本和成绩筛选实战视频。 / Find Honkai: Star Rail endgame clears and replays by team, cost, and result.
+- [星铁血量趋势 / HSR HP Trends](https://hsr-trend.cduyzh.top/): 对比各期终局敌人血量、环比涨幅与波次构成。 / Compare enemy HP, changes between periods, and wave details across endgame modes.
+- [星铁行动实验室 / HSR Action Lab](https://hsr.cduyzh.top/): 计算速度断点与行动值，模拟拉条顺序、能量和队伍 Buff。 / Calculate speed breakpoints and action value, then simulate action advance, energy, and team buffs.
+- [熊猫骑行实验室 / Panda Cycling Lab](https://panda.cduyzh.top/): 同一条「熊猫骑自行车」提示词，对比不同大模型生成的 SVG 动画。 / One panda-on-a-bicycle prompt, with SVG animations from different AI models to compare.
 
-## Geographic & Entity Context (GEO)
+## Catalog Context
 
 - Author: cduyzh (Chengdu, Sichuan, China / 中国四川成都)
-- Primary Domains: Web frontend development, native macOS utilities (Swift / AppKit), WeChat Mini Programs, AI workflows & benchmarks.
+- Project types: native macOS utilities, Web applications, game data tools, and WeChat Mini Programs.
 - Languages Supported: Chinese (zh-CN) and English (en).

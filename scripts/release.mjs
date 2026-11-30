@@ -53,7 +53,7 @@ const shortHead = head.slice(0, 7);
 
 const dirty = run('git', ['status', '--porcelain'])
   .split('\n')
-  .filter((l) => l && !l.startsWith('??'));
+  .filter(Boolean);
 if (dirty.length && !has('--allow-dirty')) {
   die('工作区有未提交改动', `Release 的产物必须对应已提交的版本。先提交，或确认无误后加 --allow-dirty\n  ${dirty.join('\n  ')}`);
 }
@@ -78,7 +78,7 @@ run('npx', ['tsc', '--noEmit']);
 console.log('2/4 构建');
 rmSync(join(ROOT, 'dist'), { recursive: true, force: true });
 const buildOut = execFileSync('npm', ['run', 'build'], { cwd: ROOT, encoding: 'utf8' });
-const assets = [...buildOut.matchAll(/^(dist\/\S+\.(?:js|css))\s+([\d.,]+ kB)(?:\s+\| gzip:\s+([\d.,]+ kB))?$/gm)]
+const assets = [...buildOut.matchAll(/^(dist\/\S+\.(?:js|css))\s+([\d.,]+ kB)(?:\s+[|│]\s*gzip:\s*([\d.,]+ kB))?\s*$/gm)]
   .map(([, file, size, gzip]) => ({ file, size, gzip }));
 
 console.log('3/4 打包');
@@ -122,14 +122,14 @@ writeFileSync(notesFile, notes + '\n');
 console.log('4/4 发布');
 if (has('--dry-run')) {
   console.log(`\n[dry-run] 将执行：`);
-  console.log(`  gh release create ${tag} --repo ${repoSlug} --target main \\`);
+  console.log(`  gh release create ${tag} --repo ${repoSlug} --target ${head} \\`);
   console.log(`    --title "${repoSlug.split('/')[1]} ${tag}" --notes-file <临时文件> ${zipName}`);
   console.log(`\n[dry-run] 包内容（${zipped.length} 个文件）：\n  ${zipped.join('\n  ')}`);
   rmSync(work, { recursive: true, force: true });
   process.exit(0);
 }
 
-execFileSync('gh', ['release', 'create', tag, '--repo', repoSlug, '--target', 'main',
+execFileSync('gh', ['release', 'create', tag, '--repo', repoSlug, '--target', head,
   '--title', `${repoSlug.split('/')[1]} ${tag}`, '--notes-file', notesFile, zipPath],
   { cwd: ROOT, stdio: 'inherit' });
 

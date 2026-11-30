@@ -3,14 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080b0e" />
 
     <!-- SEO Primary Meta Tags -->
-    <title>CDUYZH - 做产品，也做一些有意思的东西 | 独立开发与 Web 前端作品集</title>
+    <title>CDUYZH 项目集 - Mac 应用、Web 工具与独立软件</title>
     <meta
       name="description"
-      content="cduyzh 的个人数字工作室与公开作品集。常驻成都，专注 Web 界面工程、轻量 AI 应用探索与自用高频工具落地。收录极速截屏 iScreenshot、极译 AI iTrans 等 Mac 原生工具，以及打牌记分微信小程序、星穹铁道竞速档案站等独立作品。"
+      content="cduyzh 已上线项目，包括 iScreenshot 与 iTrans 两款 macOS 应用，星穹铁道数据工具、熊猫骑行实验室与打牌记分微信小程序。"
     />
-    <meta name="keywords" content="cduyzh, 成都独立开发, Web 前端开发, 前端工程师, 个人作品集, AI 应用, Mac 原生工具, 极速截屏, iScreenshot, 极译 AI, iTrans, 打牌记分, 星穹铁道竞速, 星铁血量膨胀, Panda SVG 画廊" />
+    <meta name="keywords" content="cduyzh, Mac 应用, Web 工具, iScreenshot, iTrans, 星穹铁道, 打牌记分" />
     <meta name="author" content="cduyzh" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="geo.region" content="CN-51" />
@@ -25,377 +26,37 @@
 
     <!-- OpenGraph / Social Share Cards -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="CDUYZH 个人数字工作室" />
-    <meta property="og:title" content="CDUYZH - 做产品，也做一些有意思的东西 | 独立开发与 Web 前端作品集" />
+    <meta property="og:site_name" content="CDUYZH Projects" />
+    <meta property="og:title" content="CDUYZH 项目集 - Mac 应用、Web 工具与独立软件" />
     <meta
       property="og:description"
-      content="cduyzh 的个人数字工作室与公开作品集。常驻成都，专注 Web 界面工程、轻量 AI 工具与自用产品落地。涵盖极速截屏 iScreenshot、极译 AI iTrans、打牌记分小程序、星铁竞速档案站等独立作品。"
+      content="iScreenshot、iTrans、星穹铁道数据工具、熊猫骑行实验室与打牌记分微信小程序。"
     />
     <meta property="og:url" content="https://www.cduyzh.top/" />
     <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://www.cduyzh.top/assets/visual-manifesto-architecture.png" />
-    <meta property="og:image:width" content="2000" />
-    <meta property="og:image:height" content="1335" />
-    <meta property="og:image:alt" content="CDUYZH 个人作品集 - 建筑几何与极简光影" />
+    <meta property="og:image" content="https://www.cduyzh.top/assets/iscreenshot-concept.webp" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="800" />
+    <meta property="og:image:alt" content="iScreenshot capture and annotation concept artwork" />
 
     <!-- Twitter / X Cards -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="CDUYZH - 做产品，也做一些有意思的东西 | 独立开发与 Web 前端作品集" />
+    <meta name="twitter:title" content="CDUYZH 项目集 - Mac 应用、Web 工具与独立软件" />
     <meta
       name="twitter:description"
-      content="cduyzh 的个人数字工作室与公开作品集。常驻成都，专注 Web 界面工程、轻量 AI 工具与自用产品落地。涵盖极速截屏 iScreenshot、极译 AI iTrans、打牌记分小程序、星铁竞速档案站等独立作品。"
+      content="iScreenshot、iTrans、星穹铁道数据工具、熊猫骑行实验室与打牌记分微信小程序。"
     />
-    <meta name="twitter:image" content="https://www.cduyzh.top/assets/visual-manifesto-architecture.png" />
+    <meta name="twitter:image" content="https://www.cduyzh.top/assets/iscreenshot-concept.webp" />
 
-    <!-- Schema.org JSON-LD Structured Data (GEO & SEO Enhanced) -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "ProfilePage",
-            "@id": "https://www.cduyzh.top/#profilepage",
-            "url": "https://www.cduyzh.top/",
-            "name": "CDUYZH - 独立开发与 Web 前端作品集",
-            "isPartOf": {
-              "@id": "https://www.cduyzh.top/#website"
-            },
-            "mainEntity": {
-              "@id": "https://www.cduyzh.top/#person"
-            }
-          },
-          {
-            "@type": "Person",
-            "@id": "https://www.cduyzh.top/#person",
-            "name": "cduyzh",
-            "alternateName": ["CDUYZH", "cduyzh"],
-            "jobTitle": "Web 前端开发者 / 独立产品人",
-            "url": "https://www.cduyzh.top",
-            "image": "https://www.cduyzh.top/assets/avatar-cduyzh.png",
-            "description": "常驻成都的 Web 前端工程师与独立开发者，专注 Web 界面工程、AI 交互工作流及自用高频工具落地。",
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": "成都",
-              "addressRegion": "四川",
-              "addressCountry": "CN"
-            },
-            "knowsAbout": [
-              "React",
-              "Vue",
-              "TypeScript",
-              "Tailwind CSS",
-              "Three.js",
-              "macOS 原生开发",
-              "微信小程序开发",
-              "AI Agent",
-              "前端工程化",
-              "独立开发"
-            ],
-            "sameAs": [
-              "https://github.com/cduyzh"
-            ]
-          },
-          {
-            "@type": "WebSite",
-            "@id": "https://www.cduyzh.top/#website",
-            "url": "https://www.cduyzh.top/",
-            "name": "CDUYZH - 做产品，也做一些有意思的东西",
-            "description": "cduyzh 的个人数字工作室与公开作品集。Web 前端开发 · AI 应用 · 独立项目落地。",
-            "inLanguage": "zh-CN",
-            "publisher": {
-              "@id": "https://www.cduyzh.top/#person"
-            },
-            "hasPart": [
-              {
-                "@type": "SoftwareApplication",
-                "name": "打牌记分",
-                "applicationCategory": "UtilitiesApplication",
-                "operatingSystem": "WeChat Mini Program",
-                "description": "各类牌局的随手记分助手：扑克、麻将、桌游聚会开桌，多人建房实时同步、断网离线记分可用、自动结算与历史积分排行。",
-                "offers": {
-                  "@type": "Offer",
-                  "price": "0",
-                  "priceCurrency": "CNY"
-                }
-              },
-              {
-                "@type": "WebApplication",
-                "name": "星穹铁道竞速档案站｜终局配队与低金通关攻略",
-                "url": "https://hsr-archive.cduyzh.top/",
-                "applicationCategory": "GameApplication",
-                "operatingSystem": "Web",
-                "description": "收录《崩坏：星穹铁道》混沌回忆、虚构叙事、末日幻影及异相仲裁的真实通关记录，支持按阵容、命座、光锥、金数成本及轮次筛选低金满星与0轮竞速配队。"
-              },
-              {
-                "@type": "WebApplication",
-                "name": "崩坏：星穹铁道 · 终局血量膨胀趋势可视化",
-                "url": "https://hsr-trend.cduyzh.top/",
-                "applicationCategory": "GameApplication",
-                "operatingSystem": "Web",
-                "description": "汇总《崩坏：星穹铁道》历期混沌回忆、虚构叙事、末日幻影等终局玩法怪物血量数据，以交互式图表直观展示血量绝对值增长、环比涨幅与难度膨胀趋势。"
-              },
-              {
-                "@type": "WebApplication",
-                "name": "AI 大模型 SVG 动画能力大比拼：熊猫骑行实验室",
-                "url": "https://panda.cduyzh.top/",
-                "applicationCategory": "MultimediaApplication",
-                "operatingSystem": "Web",
-                "description": "用同一道“熊猫骑自行车”提示词，实测主流大模型（GPT、Claude、DeepSeek、Qwen等）生成原生 SVG 代码动画与空间推理表现的横评实验室。"
-              },
-              {
-                "@type": "SoftwareApplication",
-                "name": "极速截屏（iScreenshot）",
-                "url": "https://apps.cduyzh.top/iScreenshot/zh.html",
-                "applicationCategory": "UtilitiesApplication",
-                "operatingSystem": "macOS 14+",
-                "description": "原生 macOS 菜单栏轻量截屏与画板美化工具，支持快捷键即时截屏、精准屏幕取色、长截图滚动拼接、多款渐变背景与柔和阴影美化，随时随地优雅出图。",
-                "offers": {
-                  "@type": "Offer",
-                  "price": "0",
-                  "priceCurrency": "CNY"
-                }
-              },
-              {
-                "@type": "SoftwareApplication",
-                "name": "极译 AI（iTrans）",
-                "url": "https://apps.cduyzh.top/iTrans/zh.html",
-                "applicationCategory": "UtilitiesApplication",
-                "operatingSystem": "macOS 14+",
-                "description": "原生 macOS 菜单栏轻量翻译与全局划词工具，随时快捷呼出，支持 Google 与 DeepSeek 官方直连并排对比与本地术语记忆。"
-              }
-            ]
-          },
-          {
-            "@type": "FAQPage",
-            "@id": "https://www.cduyzh.top/#faq",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "cduyzh 是谁，公开作品包括哪些？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "cduyzh 是常驻成都的 Web 前端开发者与独立开发者。公开作品包括 iScreenshot 极速截屏、iTrans 极译 AI、打牌记分微信小程序，以及星穹铁道数据工具和熊猫骑行 AI SVG 实验室。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "iScreenshot 极速截屏适合哪些 Mac 场景？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "iScreenshot 是原生 macOS 菜单栏工具，适合区域截图、滚动长截图、屏幕取色、截图样机美化与录屏。产品页提供中英文说明和下载入口。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "iTrans 极译 AI 如何处理翻译与隐私？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "iTrans 提供菜单栏与划词翻译、DeepSeek 自带 API Key、Google 翻译和本地术语记忆。待翻译文本会发送给所选翻译服务，并非完全离线；术语库保存在本机。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "星穹铁道工具站分别解决什么问题？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "竞速档案站检索真实终局通关配队；血量趋势站展示历期怪物总 HP 与膨胀变化；行动实验室计算行动值、速度断点、拉条和排轴。三个站当前均以中文内容为主。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "哪些页面支持中英文？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "个人主站、Mac 工具门户、iScreenshot 与 iTrans 产品页提供独立中英文 URL。游戏数据站、熊猫骑行实验室和食间目前以中文为主；llms 文件提供双语项目摘要，不代表这些站已有完整英文页面。"
-                }
-              }
-            ]
-          }
-        ]
-      }
-    </script>
+    <!-- Schema.org JSON-LD is generated from the published project catalog during prerender. -->
+    <script type="application/ld+json">{}</script>
 
     <!-- Umami Analytics -->
     <script defer src="https://umami.cduyzh.top/script.js" data-website-id="ffdf01d8-a8f8-4974-93fe-4539fb72a80c"></script>
     <script defer src="https://umami.cduyzh.top/recorder.js" data-website-id="ffdf01d8-a8f8-4974-93fe-4539fb72a80c"></script>
 
-    <!-- First-paint CSS: Zero JS dependency, Instant Loading Screen & Accessible SEO Clipping -->
-    <style>
-      .seo-prerender-container {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 24px;
-        color: #1d1d1f;
-        background: #f5f5f7;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
-        line-height: 1.75;
-      }
-      .seo-prerender-container h1 { font-size: 32px; line-height: 1.3; }
-      .seo-prerender-container h2 { margin-top: 36px; font-size: 24px; }
-      .seo-prerender-container h3 { margin-top: 24px; font-size: 18px; }
-      .seo-prerender-container a { color: #0066cc; }
-      .seo-prerender-container ul { padding-left: 22px; }
-
-      /* 静态首屏 Loading：匹配站点 Quiet Native 风格，零 JS 依赖，消除刷新时的文字跳闪与白屏 */
-      .initial-loader {
-        position: fixed !important;
-        top: 0 !important;
-        left: 0 !important;
-        right: 0 !important;
-        bottom: 0 !important;
-        width: 100vw !important;
-        height: 100vh !important;
-        z-index: 999999 !important;
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-        background-color: #f5f5f7 !important;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
-        user-select: none;
-        -webkit-user-select: none;
-      }
-      .initial-loader-content {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 16px;
-        padding: 24px;
-        text-align: center;
-      }
-      .initial-loader-badge {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        padding: 6px 14px;
-        border-radius: 999px;
-        background: rgba(0, 0, 0, 0.04);
-        box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.05);
-      }
-      .initial-loader-dot {
-        width: 7px;
-        height: 7px;
-        border-radius: 50%;
-        background: #32864c;
-        box-shadow: 0 0 0 3px rgba(50, 134, 76, 0.16);
-        animation: initial-loader-pulse 1.8s ease-in-out infinite;
-      }
-      .initial-loader-brand {
-        font-size: 13px;
-        font-weight: 650;
-        letter-spacing: 0.14em;
-        color: #1d1d1f;
-      }
-      .initial-loader-progress {
-        width: 130px;
-        height: 2px;
-        border-radius: 999px;
-        background: rgba(0, 0, 0, 0.08);
-        overflow: hidden;
-        position: relative;
-      }
-      .initial-loader-bar {
-        position: absolute;
-        top: 0;
-        bottom: 0;
-        left: 0;
-        width: 40%;
-        border-radius: 999px;
-        background: #0071e3;
-        animation: initial-loader-slide 1.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
-      }
-      .initial-loader-tip {
-        font-size: 12px;
-        font-weight: 400;
-        color: #86868b;
-        letter-spacing: 0.02em;
-      }
-      @keyframes initial-loader-pulse {
-        0%, 100% { opacity: 0.8; transform: scale(0.96); }
-        50% { opacity: 1; transform: scale(1.08); box-shadow: 0 0 0 5px rgba(50, 134, 76, 0.22); }
-      }
-      @keyframes initial-loader-slide {
-        0% { left: -40%; width: 30%; }
-        50% { width: 55%; }
-        100% { left: 100%; width: 30%; }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .initial-loader-dot,
-        .initial-loader-bar {
-          animation: none;
-        }
-        .initial-loader-bar {
-          left: 0;
-          width: 100%;
-        }
-      }
-    </style>
-    <noscript>
-      <style>
-        #initial-loader { display: none !important; }
-        .seo-prerender-container {
-          position: static !important;
-          width: auto !important;
-          height: auto !important;
-          clip: auto !important;
-          overflow: visible !important;
-          white-space: normal !important;
-        }
-      </style>
-    </noscript>
   </head>
   <body>
-    <script>
-      (function () {
-        try {
-          var lang = null;
-          var pathname = window.location.pathname.toLowerCase();
-          if (pathname.indexOf('/en.html') !== -1 || pathname.endsWith('/en')) {
-            lang = 'en';
-          }
-          if (!lang) {
-            var params = new URLSearchParams(window.location.search);
-            var q = params.get('lang');
-            if (q === 'en' || q === 'zh') lang = q;
-          }
-          if (!lang) {
-            var saved = localStorage.getItem('cduyzh_preferred_lang');
-            if (saved === 'en' || saved === 'zh') lang = saved;
-          }
-          if (!lang) {
-            var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
-            var isZh = false;
-            for (var i = 0; i < langs.length; i++) {
-              if (langs[i] && langs[i].toLowerCase().indexOf('zh') === 0) {
-                isZh = true;
-                break;
-              }
-            }
-            lang = isZh ? 'zh' : 'en';
-          }
-          if (lang === 'en') {
-            document.documentElement.lang = 'en';
-            window.__INITIAL_LANG__ = 'en';
-          } else {
-            document.documentElement.lang = 'zh-CN';
-            window.__INITIAL_LANG__ = 'zh';
-          }
-        } catch (e) {}
-      })();
-    </script>
-    <!-- First-paint Loading Animation (React 挂载后平滑淡出并卸载) -->
-    <div id="initial-loader" class="initial-loader" style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; width: 100vw; height: 100vh; z-index: 999999; display: flex; align-items: center; justify-content: center; background-color: #f5f5f7;" aria-hidden="true">
-      <div class="initial-loader-content">
-        <div class="initial-loader-badge">
-          <span class="initial-loader-dot"></span>
-          <span class="initial-loader-brand">CDUYZH</span>
-        </div>
-        <div class="initial-loader-progress">
-          <div class="initial-loader-bar"></div>
-        </div>
-        <div class="initial-loader-tip">做产品，也做一些有意思的东西</div>
-      </div>
-    </div>
-
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

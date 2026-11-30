@@ -1,39 +1,27 @@
 import { useState } from 'react';
-import { motion, useReducedMotion } from 'motion/react';
 import { useLanguage } from '../context/LanguageContext';
+import { getPublishedProjects } from '../data/publishedProjects';
 import ProjectCard from './ProjectCard';
 import './projects.css';
 
-type ProjectCategory = 'all' | 'game' | 'mobile' | 'mac';
-const PAGE_SIZE = 6;
-
-const projectPriority = (status: string) => {
-  if (status === '即将上线' || status === 'Coming Soon') return 0;
-  if (status === '已上线' || status === 'Live') return 1;
-  return 2;
-};
+type ProjectCategory = 'all' | 'game' | 'mobile' | 'mac' | 'web';
 
 export default function ProjectsSection() {
   const { ui, projects } = useLanguage();
   const [category, setCategory] = useState<ProjectCategory>('all');
-  const reducedMotion = useReducedMotion();
-  const [limit, setLimit] = useState(PAGE_SIZE);
 
   const categories: { value: ProjectCategory; label: string }[] = [
     { value: 'all', label: ui.projects.categories.all },
+    { value: 'mac', label: ui.projects.categories.mac },
+    { value: 'web', label: ui.projects.categories.web },
     { value: 'game', label: ui.projects.categories.game },
     { value: 'mobile', label: ui.projects.categories.mobile },
-    { value: 'mac', label: ui.projects.categories.mac },
   ];
 
-  const results = projects.filter((project) => {
-    if (['研究中', '构思中', '开发中', 'In Research', 'Concept', 'In Progress'].includes(project.status)) return false;
+  const results = getPublishedProjects(projects).filter((project) => {
     if (category !== 'all' && project.category !== category) return false;
     return true;
-  }).sort((a, b) => projectPriority(a.status) - projectPriority(b.status));
-
-  const visibleProjects = results.slice(0, limit);
-  const resetLimit = () => setLimit(PAGE_SIZE);
+  });
 
   return (
     <section id="projects" className="projects-section" aria-labelledby="projects-title">
@@ -43,9 +31,6 @@ export default function ProjectsSection() {
             <p className="eyebrow">{ui.projects.eyebrow}</p>
             <h2 id="projects-title">{ui.projects.title}</h2>
           </div>
-          <p className="projects-intro">
-            {ui.projects.intro}
-          </p>
         </header>
 
         <div className="projects-toolbar">
@@ -56,16 +41,8 @@ export default function ProjectsSection() {
                 type="button"
                 aria-pressed={category === item.value}
                 aria-controls="projects-list"
-                onClick={() => { setCategory(item.value); resetLimit(); }}
+                onClick={() => setCategory(item.value)}
               >
-                {category === item.value && (
-                  <motion.span
-                    className="projects-filter-indicator"
-                    layoutId="project-category-indicator"
-                    transition={reducedMotion ? { duration: 0 } : { type: 'spring', stiffness: 440, damping: 34 }}
-                    aria-hidden="true"
-                  />
-                )}
                 <span className="projects-filter-label">{item.label}</span>
               </button>
             ))}
@@ -74,23 +51,16 @@ export default function ProjectsSection() {
 
         <div className="projects-results-bar">
           <p className="projects-count" role="status" aria-live="polite" aria-atomic="true">
-            {ui.projects.countText(results.length, results.length > limit ? visibleProjects.length : undefined)}
+            {ui.projects.countText(results.length)}
           </p>
         </div>
 
-        <div id="projects-list" className="projects-grid" key={category}>
-          {visibleProjects.map((project) => (
+        <div id="projects-list" className="projects-grid" data-category={category}>
+          {results.map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}
         </div>
 
-        {limit < results.length && (
-          <div className="projects-more">
-            <button type="button" onClick={() => setLimit((current) => current + PAGE_SIZE)}>
-              {ui.projects.viewMore} <span aria-hidden="true">↓</span>
-            </button>
-          </div>
-        )}
       </div>
     </section>
   );

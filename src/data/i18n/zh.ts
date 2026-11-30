@@ -1,4 +1,5 @@
 import { LocalizedProfile, LocalizedProject, LocalizedUI } from '../../types/i18n';
+import { projectCovers } from '../projectCovers';
 
 export const zhProfile: LocalizedProfile = {
   name: 'CDUYZH',
@@ -22,9 +23,9 @@ export const zhProjects: LocalizedProject[] = [
     id: '12',
     slug: 'iscreenshot',
     category: 'mac',
-    title: '极速截屏（iScreenshot）',
-    summary: '随时从菜单栏唤出截屏，支持精准取色、长截图滚动拼接与专业画板美化。',
-    description: '一款轻量原生的 macOS 截图与标注工具，支持快捷键即时截屏、精准屏幕取色、长截图滚动拼接、多款渐变背景与柔和阴影美化，随时随地优雅出图。',
+    title: 'iScreenshot 极速截屏',
+    summary: '截取滚动长图、标注截图，也能录制屏幕与系统声音。',
+    description: '原生 macOS 截图与录屏工具，支持滚动长截图、屏幕取色、截图标注、画布背景与阴影，以及屏幕和系统声音录制。',
     status: '已上线',
     tags: ['Mac 工具', '截屏', '图片美化'],
     year: '2026',
@@ -36,39 +37,41 @@ export const zhProjects: LocalizedProject[] = [
       '支持截屏即时标注、马赛克遮挡与一键保存或复制剪贴板'
     ],
     demoUrl: 'https://apps.cduyzh.top/iScreenshot/zh.html',
+    repoUrl: 'https://github.com/cduyzh/SnapScreen',
     featured: true,
-    cover: '/assets/iscreenshot-icon.png',
-    coverAlt: '极速截屏（iScreenshot）应用图标'
+    cover: '/assets/iscreenshot-concept.webp',
+    coverAlt: '裁剪框、长纸带与标注箭头组成的截屏功能概念图'
   },
   {
     id: '11',
     slug: 'mac-translator',
     category: 'mac',
-    title: '极译 AI（iTrans）',
-    summary: '随时从菜单栏唤出翻译面板，支持 Google 和 DeepSeek 翻译。',
-    description: '一款原生 macOS 翻译工具，支持原文与译文并排查看、语言选择及个人术语记忆。',
+    title: 'iTrans 极译 AI',
+    summary: '选中文字后按快捷键翻译，支持 Google 和使用自己 API Key 的 DeepSeek。',
+    description: '原生 macOS 菜单栏翻译工具，支持选中文字后用快捷键呼出、Google 与 DeepSeek 双引擎、原文译文并排查看，以及保存在本机的术语记忆。',
     status: '已上线',
     tags: ['Mac 工具', '翻译', '菜单栏'],
     year: '2026',
     role: '独立开发',
     technologies: ['Swift', 'SwiftUI', 'macOS'],
     highlights: [
-      '原生 macOS 菜单栏驻留，快捷键即选即译与并排对比',
-      '支持自带 DeepSeek 与 Google 翻译引擎，零中转更隐私',
-      '支持个人本地术语记忆库与沉浸划词翻译'
+      '快捷键呼出翻译面板，原文与译文并排查看',
+      'Google 翻译与使用个人 API Key 的 DeepSeek',
+      '本机保存个人术语记忆与行业词库'
     ],
     demoUrl: 'https://apps.cduyzh.top/iTrans/zh.html',
+    repoUrl: 'https://github.com/cduyzh/iTrans',
     featured: true,
-    cover: '/assets/mac-translator-icon.png',
-    coverAlt: '极译 AI（iTrans）应用图标'
+    cover: '/assets/itrans-concept.webp',
+    coverAlt: '对话气泡与桥梁组成的翻译功能概念图'
   },
   {
     id: '09',
     slug: 'cards-score',
     category: 'mobile',
     title: '打牌记分',
-    summary: '各类牌局的随手记分助手：打牌记账、打牌计分、积分排行，一个小程序全管。',
-    description: '扑克、麻将、桌游、聚会都能开桌，多人建房、实时录入、自动结算、历史记录与积分排行；房主记分即时生效、断网可用，云端自动备份，不打扰打牌节奏——主打一个随性随记。',
+    summary: '扑克、麻将和桌游的多人记分、结算与历史记录。',
+    description: '微信多人记分小程序，支持扑克、麻将与桌游开桌记分、实时同步、自动结算、历史记录和积分排行。',
     status: '已上线',
     tags: ['微信小程序', '记分工具', '聚会桌游'],
     year: '2026',
@@ -76,20 +79,58 @@ export const zhProjects: LocalizedProject[] = [
     technologies: ['微信小程序', '云开发', 'TypeScript'],
     highlights: [
       '多人实时记分同步，支持断网离线记分与自动恢复',
-      '极简操作路径，不打扰打牌节奏的主态控制',
+      '建房后按轮录入，查看各位玩家的累计积分',
       '涵盖扑克、麻将等多种计分模式与排行榜结算'
     ],
     qrCode: '/assets/cards-score-qrcode.jpg',
     featured: true,
-    cover: '/assets/cards-score-cover.jpg',
-    coverAlt: '打牌记分小程序封面图'
+    cover: '/assets/cards-score-concept.webp',
+    coverAlt: '纸牌、计分筹码与记分本组成的功能概念图'
+  },
+  {
+    id: '14',
+    slug: 'disksweep',
+    category: 'mac',
+    title: 'DiskSweep 磁盘清理',
+    summary: '查找大文件、重复文件与应用残留，确认后移入废纸篓。',
+    description: '原生 macOS 磁盘与文件整理工具，按真实文件元数据统计目录空间，定位大文件和字节级重复文件，整理应用及残留。日常删除操作经确认后移入系统废纸篓，方便恢复。',
+    status: '未发布',
+    tags: ['Mac 工具', '磁盘空间', '文件整理'],
+    year: '2026',
+    role: '独立开发',
+    technologies: ['Swift', 'SwiftUI', 'AppKit', 'SQLite'],
+    highlights: ['磁盘空间概览与目录树', '大文件与 SHA-256 重复文件检测', '废纸篓优先的安全清理与应用卸载'],
+    demoUrl: 'https://github.com/cduyzh/DiskSweep/releases/tag/v0.3.0',
+    repoUrl: 'https://github.com/cduyzh/DiskSweep',
+    featured: true,
+    cover: '/assets/disksweep-icon.png',
+    coverAlt: 'DiskSweep 应用图标'
+  },
+  {
+    id: '13',
+    slug: 'mediaforge',
+    category: 'mac',
+    title: 'MediaForge 媒体工坊',
+    summary: '提取网络视频，把片段转成 Live Photo 或 GIF，并在本机整理归档。',
+    description: '一款原生 macOS 媒体工具，也可通过命令行使用。支持多个平台的视频提取、剪辑与格式转换、Apple Live Photo 制作和本地分层归档，媒体处理留在本机。',
+    status: '未发布',
+    tags: ['Mac 工具', '媒体处理', '视频归档'],
+    year: '2026',
+    role: '独立开发',
+    technologies: ['Swift', 'SwiftUI', 'AVFoundation', 'Photos'],
+    highlights: ['B 站、小红书与 X 视频提取', '制作 Live Photo 与公众号 GIF', '桌面应用和命令行共用本地处理能力'],
+    demoUrl: 'https://github.com/cduyzh/MediaSaver/releases/tag/v1.10.0',
+    repoUrl: 'https://github.com/cduyzh/MediaSaver',
+    featured: true,
+    cover: '/assets/mediaforge-live.webp',
+    coverAlt: 'MediaForge v1.10.0 实际窗口，展示视频导入和实况照片、GIF 输出选项'
   },
   {
     id: '01',
     slug: 'hsr-archive',
     category: 'game',
-    title: '星穹铁道竞速档案站｜终局配队与低金通关攻略',
-    summary: '收录《崩坏：星穹铁道》混沌回忆、虚构叙事、末日幻影及异相仲裁的真实通关记录，支持按阵容、命座、光锥、金数及通关成绩筛选，轻松查找低金满星、0轮竞速配队与实战视频。',
+    title: '星铁竞速档案',
+    summary: '查找星穹铁道终局通关记录，按阵容、成本和成绩筛选实战视频。',
     description: '收录《崩坏：星穹铁道》混沌回忆、虚构叙事、末日幻影及异相仲裁的真实通关记录，支持按阵容、命座、光锥、金数及通关成绩筛选，轻松查找低金满星、0轮竞速配队与实战视频。',
     status: '已上线',
     tags: ['游戏数据', '竞速档案', '投稿系统', '星穹铁道'],
@@ -103,15 +144,15 @@ export const zhProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-archive.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-archive-cover.jpg',
-    coverAlt: '星穹铁道竞速档案站界面图'
+    cover: '/assets/hsr-archive-concept.webp',
+    coverAlt: '档案索引与竞速路径组成的项目概念图'
   },
   {
     id: '02',
     slug: 'hsr-trend',
     category: 'game',
-    title: '崩坏：星穹铁道 · 终局血量膨胀趋势可视化',
-    summary: '汇总《崩坏：星穹铁道》混沌回忆、虚构叙事、末日幻影及异相仲裁等终局玩法的历期怪物血量数据，通过交互式趋势图展示血量变化、环比涨幅与版本间的数值膨胀情况。',
+    title: '星铁血量趋势',
+    summary: '对比各期终局敌人血量、环比涨幅与波次构成。',
     description: '汇总《崩坏：星穹铁道》混沌回忆、虚构叙事、末日幻影及异相仲裁等终局玩法的历期怪物血量数据，通过交互式趋势图展示血量变化、环比涨幅与版本间的数值膨胀情况。',
     status: '已上线',
     tags: ['游戏数据', '数据可视化', '趋势分析', '星穹铁道'],
@@ -125,15 +166,33 @@ export const zhProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-trend.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-trend-cover.jpg',
-    coverAlt: '星铁终局血量趋势数据看板'
+    cover: '/assets/hsr-trend-concept.webp',
+    coverAlt: '纸艺柱状趋势概念图，数值与曲线仅作示意'
+  },
+  {
+    id: '15',
+    slug: 'hsr-action-lab',
+    category: 'game',
+    title: '星铁行动实验室',
+    summary: '计算速度断点与行动值，模拟拉条顺序、能量和队伍 Buff。',
+    description: '星穹铁道行动实验室支持行动值与速度断点计算、队伍配置和 Buff 模拟、行动提前与能量循环推演，参数可保存、导入和导出。',
+    status: '已上线',
+    tags: ['星穹铁道', '配速计算', '队伍实验室'],
+    year: '2026',
+    role: '独立开发',
+    technologies: ['TypeScript', 'Vue', 'Web Workers'],
+    highlights: ['计算行动值与 134/160 等速度断点', '模拟全队拉条、行动提前与队伍 Buff', '保存并导出排轴场景'],
+    demoUrl: 'https://hsr.cduyzh.top/',
+    featured: true,
+    cover: '/assets/hsr-action-lab-concept.webp',
+    coverAlt: '多轨道与行动球组成的排轴功能概念图'
   },
   {
     id: '10',
     slug: 'panda-svg',
-    category: 'game',
-    title: 'AI 大模型 SVG 动画能力大比拼：熊猫骑行实验室',
-    summary: '实测 GPT、Claude、DeepSeek、Qwen 等主流 AI 大模型的 SVG 动画生成能力。',
+    category: 'web',
+    title: '熊猫骑行实验室',
+    summary: '同一条「熊猫骑自行车」提示词，对比不同大模型生成的 SVG 动画。',
     description: '用同一道“熊猫骑自行车”提示词，实测 GPT、Claude、DeepSeek、Qwen 等主流 AI 大模型的 SVG 动画生成能力。集中展示不同模型的实际作品，直观对比代码生成、画面表现与动画效果。',
     status: '已上线',
     tags: ['AI大模型', 'SVG动画', '代码生成', '评测对比'],
@@ -143,12 +202,13 @@ export const zhProjects: LocalizedProject[] = [
     highlights: [
       '用同一提示词实测主流大模型 SVG 动画生成',
       '集中展示并直观对比代码生成、画面表现与动画效果',
-      '无框架轻量级原生前端实现，沉浸式动画对比体验'
+      '原生 HTML、CSS 与 JavaScript 页面，可切换不同模型作品'
     ],
     demoUrl: 'https://panda.cduyzh.top/',
+    repoUrl: 'https://github.com/cduyzh/panda-bicycle-svg-gallery',
     featured: true,
-    cover: '/assets/panda-svg-cover.jpg',
-    coverAlt: '熊猫骑行实验室界面图'
+    cover: '/assets/panda-concept.webp',
+    coverAlt: '手工玩具熊猫骑自行车的项目概念图'
   },
   {
     id: '03',
@@ -168,7 +228,7 @@ export const zhProjects: LocalizedProject[] = [
       '伴侣轻提醒方案，提供温和、非侵入式的状态通知与关怀建议'
     ],
     featured: true,
-    cover: '/assets/visual-manifesto-architecture.png',
+    cover: projectCovers.lunaNote,
     coverAlt: '月来信界面概念设计图'
   },
   {
@@ -189,7 +249,7 @@ export const zhProjects: LocalizedProject[] = [
       '针对高分辨率雷达切片实现轻量渲染管线'
     ],
     featured: true,
-    cover: '/assets/visual-manifesto-architecture.png',
+    cover: projectCovers.chengduWeather,
     coverAlt: '成都区级降雨概念图'
   },
   {
@@ -210,7 +270,7 @@ export const zhProjects: LocalizedProject[] = [
       '个人期待清单与日历订阅导入导出'
     ],
     featured: true,
-    cover: '/assets/visual-manifesto-architecture.png',
+    cover: projectCovers.gameRadar,
     coverAlt: '未来未发售游戏时间线示意图'
   },
   {
@@ -231,7 +291,7 @@ export const zhProjects: LocalizedProject[] = [
       '本地快照导出，沉淀高可用高质量的生图配方'
     ],
     featured: false,
-    cover: '/assets/visual-manifesto-architecture.png',
+    cover: projectCovers.promptMatrix,
     coverAlt: 'GPT Image 提示词语法树概念图'
   },
   {
@@ -252,7 +312,7 @@ export const zhProjects: LocalizedProject[] = [
       '轻量纯静态架构，离线环境亦可毫秒级模糊检索'
     ],
     featured: false,
-    cover: '/assets/visual-manifesto-architecture.png',
+    cover: projectCovers.starRailIntel,
     coverAlt: '星穹铁道强敌资料速查界面图'
   },
   {
@@ -273,18 +333,18 @@ export const zhProjects: LocalizedProject[] = [
       '前端即时微调布局，快速修正提示词与图文比例'
     ],
     featured: false,
-    cover: '/assets/visual-manifesto-architecture.png',
+    cover: projectCovers.avatarWorkflow,
     coverAlt: '人物卡片自动化工作流概念图'
   }
 ];
 
 export const zhUI: LocalizedUI = {
   nav: {
-    about: '关于',
-    projects: '作品',
+    about: '项目说明',
+    projects: '项目',
     capabilities: '技术',
     contact: '联系',
-    cta: '聊聊想法',
+    cta: 'GitHub',
     brandAria: 'CDUYZH 首页',
     openMenuAria: '打开导航菜单',
     closeMenuAria: '关闭导航菜单',
@@ -330,20 +390,22 @@ export const zhUI: LocalizedUI = {
     footnoteIndex: '01 — THE MINDSET'
   },
   projects: {
-    eyebrow: '作品与探索',
-    title: '找到你需要的作品。',
-    intro: '游戏工具、移动应用和 Mac 工具。从这里发现已经上线和即将上线的项目。',
+    eyebrow: 'THE COLLECTION',
+    title: '作品',
+    intro: 'Mac 上的小工具，牌桌上的记分员，还有星铁数据与熊猫骑行。',
     filterGroupAria: '按作品分类筛选',
     categories: {
-      all: '全部作品',
+      all: '全部项目',
       game: '游戏工具',
-      mobile: '移动应用',
-      mac: 'Mac 工具'
+      mobile: '微信小程序',
+      mac: 'Mac 工具',
+      web: 'Web 工具'
     },
     countText: (count: number, visibleCount?: number) =>
       `${count} 个作品${visibleCount && count > visibleCount ? ` · 已展示 ${visibleCount} 个` : ''}`,
     viewMore: '查看更多作品',
     openProject: '打开项目',
+    downloadRelease: '下载应用',
     viewSource: '查看源码',
     scanQr: '扫码体验',
     comingSoon: '敬请期待',
@@ -377,10 +439,10 @@ export const zhUI: LocalizedUI = {
     ]
   },
   contact: {
-    eyebrow: '保持联系',
-    heading: '有想法？随时聊聊。',
-    headingHighlight: '一起把它做出来。',
-    description: '无论是探讨 Web 前端技术、AI 工具工作流，还是一个有趣的想法，都欢迎给我写信。',
+    eyebrow: 'CONTACT / LINKS',
+    heading: '项目与反馈',
+    headingHighlight: 'Email / GitHub',
+    description: '',
     sendEmail: '发送邮件',
     copySuccess: '已复制邮箱地址',
     copyError: '复制失败，请手动复制：',
@@ -388,10 +450,10 @@ export const zhUI: LocalizedUI = {
     emailLabel: '邮箱地址',
     copyEmailAria: '复制',
     channelsAria: '个人主页与联系通道',
-    availability: '目前开放探索性合作、独立工具反馈与技术交流。'
+    availability: ''
   },
   footer: {
-    tagline: '把想法，变成日常。',
+    tagline: 'Selected projects · Chengdu',
     backToTop: '返回顶部',
     copyright: `Copyright © ${new Date().getFullYear()} CDUYZH.`,
     rights: '保留所有权利。',
@@ -399,11 +461,11 @@ export const zhUI: LocalizedUI = {
     location: '中国 · 成都'
   },
   seo: {
-    title: 'CDUYZH - 做产品，也做一些有意思的东西 | 独立开发与 Web 前端作品集',
-    description: 'cduyzh 的个人数字工作室与公开作品集。常驻成都，专注 Web 界面工程、轻量 AI 应用探索与自用高频工具落地。收录极速截屏 iScreenshot、极译 AI iTrans 等 Mac 原生工具，以及打牌记分微信小程序、星穹铁道竞速档案站等独立作品。',
-    keywords: 'cduyzh, 成都独立开发, Web 前端开发, 前端工程师, 个人作品集, AI 应用, Mac 原生工具, 极速截屏, iScreenshot, 极译 AI, iTrans, 打牌记分, 星穹铁道竞速, 星铁血量膨胀, Panda SVG 画廊',
-    ogTitle: 'CDUYZH - 做产品，也做一些有意思的东西 | 独立开发与 Web 前端作品集',
-    ogDescription: 'cduyzh 的个人数字工作室与公开作品集。常驻成都，专注 Web 界面工程、轻量 AI 工具与自用产品落地。涵盖极速截屏 iScreenshot、极译 AI iTrans、打牌记分小程序、星铁竞速档案站等独立作品。',
+    title: 'CDUYZH 项目集 - Mac 应用、Web 工具与独立软件',
+    description: 'cduyzh 已上线的独立项目，包括 iScreenshot 与 iTrans 两款 macOS 应用，星穹铁道数据工具、熊猫骑行实验室和打牌记分微信小程序。',
+    keywords: 'cduyzh, Mac 应用, Web 工具, iScreenshot, 极速截屏, iTrans, 极译 AI, 打牌记分, 星穹铁道, 星铁竞速档案, 星铁血量趋势, 星铁行动实验室, 熊猫骑行实验室',
+    ogTitle: 'CDUYZH 项目集 - Mac 应用、Web 工具与独立软件',
+    ogDescription: 'iScreenshot、iTrans、星穹铁道数据工具、熊猫骑行实验室与打牌记分微信小程序。',
     geoPlace: '成都'
   }
 };

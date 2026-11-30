@@ -1,4 +1,5 @@
 import { LocalizedProfile, LocalizedProject, LocalizedUI } from '../../types/i18n';
+import { projectCovers } from '../projectCovers';
 
 export const enProfile: LocalizedProfile = {
   name: 'CDUYZH',
@@ -23,8 +24,8 @@ export const enProjects: LocalizedProject[] = [
     slug: 'iscreenshot',
     category: 'mac',
     title: 'iScreenshot',
-    summary: 'Instant menu bar screen capture, screen color pipette, smart stitching, and gradient canvas framing.',
-    description: 'A lightweight native macOS screenshot utility featuring instant global hotkeys, high-precision loupe color picking, scrolling long screenshots, and beautiful canvas framing with gradients and soft shadows.',
+    summary: 'Capture scrolling screenshots, add annotations, and record your screen with system audio.',
+    description: 'A native macOS capture tool for scrolling screenshots, screen color picking, annotations, canvas framing, and screen recording with system audio.',
     status: 'Released',
     tags: ['macOS Utility', 'Screen Capture', 'Design Tool'],
     year: '2026',
@@ -36,39 +37,41 @@ export const enProjects: LocalizedProject[] = [
       'Instant markup annotations, privacy pixel mosaics, and clipboard copy or file export'
     ],
     demoUrl: 'https://apps.cduyzh.top/iScreenshot/',
+    repoUrl: 'https://github.com/cduyzh/SnapScreen',
     featured: true,
-    cover: '/assets/iscreenshot-icon.png',
-    coverAlt: 'iScreenshot App Icon'
+    cover: '/assets/iscreenshot-concept.webp',
+    coverAlt: 'Concept artwork for capture and annotation, with a crop frame, long paper ribbon and arrow'
   },
   {
     id: '11',
     slug: 'mac-translator',
     category: 'mac',
     title: 'iTrans',
-    summary: 'Native menu bar translator powered by DeepSeek and Google with zero intermediate hops.',
-    description: 'A minimalist macOS translation tool featuring side-by-side comparison, instant OCR word selection, and private local glossaries.',
+    summary: 'Translate selected text with a shortcut, using Google or DeepSeek with your own API key.',
+    description: 'A native macOS menu bar translator with selected-text shortcuts, Google and DeepSeek engines, side-by-side translation, and terminology memory stored locally.',
     status: 'Released',
     tags: ['macOS Utility', 'Translation', 'Menu Bar'],
     year: '2026',
     role: 'Creator & Developer',
     technologies: ['Swift', 'SwiftUI', 'macOS'],
     highlights: [
-      'Native macOS menu bar resident with global hotkey and side-by-side translation',
-      'Direct integration with DeepSeek and Google engines for maximum privacy and zero latency',
-      'Private offline terminology bank and immersive word hover translation'
+      'Open a side-by-side translation panel with a keyboard shortcut',
+      'Choose Google or connect DeepSeek using your own API key',
+      'Keep personal terminology memory and domain glossaries locally'
     ],
     demoUrl: 'https://apps.cduyzh.top/iTrans/',
+    repoUrl: 'https://github.com/cduyzh/iTrans',
     featured: true,
-    cover: '/assets/mac-translator-icon.png',
-    coverAlt: 'iTrans App Icon'
+    cover: '/assets/itrans-concept.webp',
+    coverAlt: 'Translation concept artwork with speech bubbles connected by a bridge'
   },
   {
     id: '09',
     slug: 'cards-score',
     category: 'mobile',
     title: 'Cards Score',
-    summary: 'A minimalist scorekeeper and settlement companion for card and board game nights.',
-    description: 'Effortless round scoring for poker, mahjong, and tabletop games. Features multi-player rooms, real-time sync, offline persistence, and automated winner calculation without interrupting game flow.',
+    summary: 'Multiplayer scoring, settlement, and match history for cards, mahjong, and board games.',
+    description: 'A WeChat mini program with multiplayer rooms, round scoring, real-time sync, automated settlement, match history, and leaderboards.',
     status: 'Released',
     tags: ['WeChat Mini-Program', 'Scorekeeper', 'Board Games'],
     year: '2026',
@@ -76,20 +79,58 @@ export const enProjects: LocalizedProject[] = [
     technologies: ['WeChat Mini Program', 'Cloud Base', 'TypeScript'],
     highlights: [
       'Multiplayer real-time score sync with seamless offline recovery',
-      'Distraction-free ergonomic UI designed for one-handed operation',
-      'Customizable settlement rules and tournament leaderboard tracking'
+      'Record each round and review every player’s running total',
+      'Scoring modes and settlement rankings for cards and mahjong'
     ],
     qrCode: '/assets/cards-score-qrcode.jpg',
     featured: true,
-    cover: '/assets/cards-score-cover.jpg',
-    coverAlt: 'Cards Score Mini Program Cover'
+    cover: '/assets/cards-score-concept.webp',
+    coverAlt: 'Scorekeeping concept artwork with cards, scoring tokens and a notebook'
+  },
+  {
+    id: '14',
+    slug: 'disksweep',
+    category: 'mac',
+    title: 'DiskSweep',
+    summary: 'Find large files, exact duplicates, and app leftovers, then confirm what goes to Trash.',
+    description: 'A native macOS disk and file cleanup utility. It aggregates directory sizes from real file metadata, locates large and byte-identical duplicate files, and organizes apps and leftovers. Everyday cleanup moves items to the system Trash after confirmation, where they remain recoverable.',
+    status: 'Unreleased',
+    tags: ['macOS Utility', 'Disk Space', 'File Cleanup'],
+    year: '2026',
+    role: 'Creator & Developer',
+    technologies: ['Swift', 'SwiftUI', 'AppKit', 'SQLite'],
+    highlights: ['Disk overview and directory tree', 'Large-file and SHA-256 duplicate detection', 'Trash-first cleanup and app uninstaller'],
+    demoUrl: 'https://github.com/cduyzh/DiskSweep/releases/tag/v0.3.0',
+    repoUrl: 'https://github.com/cduyzh/DiskSweep',
+    featured: true,
+    cover: '/assets/disksweep-icon.png',
+    coverAlt: 'DiskSweep application icon'
+  },
+  {
+    id: '13',
+    slug: 'mediaforge',
+    category: 'mac',
+    title: 'MediaForge',
+    summary: 'Extract web videos, turn clips into Live Photos or GIFs, and organize them locally.',
+    description: 'A native macOS media workshop that also runs from the command line. It extracts, trims, and converts videos from several platforms, creates Apple Live Photos, and files the results into a local archive.',
+    status: 'Unreleased',
+    tags: ['macOS Utility', 'Media Processing', 'Video Archive'],
+    year: '2026',
+    role: 'Creator & Developer',
+    technologies: ['Swift', 'SwiftUI', 'AVFoundation', 'Photos'],
+    highlights: ['Video extraction from Bilibili, RED, and X', 'Live Photo and WeChat-ready GIF creation', 'Shared local processing through the desktop app and CLI'],
+    demoUrl: 'https://github.com/cduyzh/MediaSaver/releases/tag/v1.10.0',
+    repoUrl: 'https://github.com/cduyzh/MediaSaver',
+    featured: true,
+    cover: '/assets/mediaforge-live.webp',
+    coverAlt: 'Actual MediaForge v1.10.0 window showing video import and Live Photo and GIF output options'
   },
   {
     id: '01',
     slug: 'hsr-archive',
     category: 'game',
     title: 'HSR Speedrun Archive',
-    summary: 'Combat logs, low-cost zero-cycle run tracking, and endgame boss analytics for Honkai: Star Rail.',
+    summary: 'Find Honkai: Star Rail endgame clears and replays by team, cost, and result.',
     description: 'Curated clearing logs across Memory of Chaos, Pure Fiction, and Apocalyptic Shadow. Filter by character eidolons, light cones, gold cost, and replay videos.',
     status: 'Released',
     tags: ['Game Analytics', 'Speedrun Database', 'Submission System', 'Star Rail'],
@@ -103,16 +144,16 @@ export const enProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-archive.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-archive-cover.jpg',
-    coverAlt: 'HSR Speedrun Archive UI Preview'
+    cover: '/assets/hsr-archive-concept.webp',
+    coverAlt: 'Archive and speedrun concept artwork with indexed files and a race route'
   },
   {
     id: '02',
     slug: 'hsr-trend',
     category: 'game',
-    title: 'HSR Endgame HP Inflation Visualizer',
-    summary: 'Interactive telemetry dashboard visualizing boss HP inflation and scaling trends across Honkai: Star Rail versions.',
-    description: 'Tracks historical monster effective HP and period-over-period growth across all endgame modes, providing clarity on difficulty power creep.',
+    title: 'HSR HP Trends',
+    summary: 'Compare enemy HP, changes between periods, and wave details across endgame modes.',
+    description: 'Interactive Honkai: Star Rail endgame charts showing enemy HP, period-over-period changes, and wave breakdowns across Memory of Chaos, Pure Fiction, Apocalyptic Shadow, and Anomaly Arbitration.',
     status: 'Released',
     tags: ['Game Analytics', 'Data Visualization', 'Trend Modeling', 'Star Rail'],
     year: '2026',
@@ -125,30 +166,49 @@ export const enProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-trend.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-trend-cover.jpg',
-    coverAlt: 'HSR HP Inflation Dashboard'
+    cover: '/assets/hsr-trend-concept.webp',
+    coverAlt: 'Paper-sculpture trend concept artwork, with illustrative values and curves'
+  },
+  {
+    id: '15',
+    slug: 'hsr-action-lab',
+    category: 'game',
+    title: 'HSR Action Lab',
+    summary: 'Calculate speed breakpoints and action value, then simulate action advance, energy, and team buffs.',
+    description: 'A Honkai: Star Rail battle planner for action value and speed breakpoint calculations, team and buff simulations, action advance, and energy-cycle planning. Scenarios can be saved, imported, and exported.',
+    status: 'Released',
+    tags: ['Honkai: Star Rail', 'Speed Calculator', 'Team Planner'],
+    year: '2026',
+    role: 'Creator & Developer',
+    technologies: ['TypeScript', 'Vue', 'Web Workers'],
+    highlights: ['Calculate action value and speed thresholds', 'Simulate team action advance and buffs', 'Save and export battle plans'],
+    demoUrl: 'https://hsr.cduyzh.top/',
+    featured: true,
+    cover: '/assets/hsr-action-lab-concept.webp',
+    coverAlt: 'Turn-planning concept artwork with multiple tracks and colored action balls'
   },
   {
     id: '10',
     slug: 'panda-svg',
-    category: 'game',
-    title: 'Panda Cycling Lab: LLM SVG Animation Arena',
-    summary: 'Side-by-side benchmark testing GPT, Claude, DeepSeek, and Qwen on declarative SVG vector animation.',
-    description: 'Benchmarking leading AI models with a single prompt: "A panda riding a bicycle". Side-by-side comparison of vector aesthetics, clean SVG code structure, and frame fluidness.',
+    category: 'web',
+    title: 'Panda Cycling Lab',
+    summary: 'One panda-on-a-bicycle prompt, with SVG animations from different AI models to compare.',
+    description: 'A gallery of SVG animations generated by GPT, Claude, DeepSeek, Qwen, and other models from the same panda-riding-a-bicycle prompt. Browse the resulting drawings and animation styles.',
     status: 'Released',
     tags: ['Generative AI', 'SVG Animation', 'Code Gen', 'LLM Benchmark'],
     year: '2026',
     role: 'Creator & Developer',
     technologies: ['HTML', 'CSS', 'JavaScript', 'Generative AI'],
     highlights: [
-      'Single-prompt standardized benchmark evaluating vector generation fidelity',
-      'Side-by-side inspection of SVG DOM complexity, path elegance, and keyframe fluidness',
-      'Zero-framework lightweight canvas offering high-frame-rate comparative playback'
+      'Compare model outputs created from the same prompt',
+      'Browse different drawings, SVG structures, and animation styles',
+      'Built with native HTML, CSS, and JavaScript'
     ],
     demoUrl: 'https://panda.cduyzh.top/',
+    repoUrl: 'https://github.com/cduyzh/panda-bicycle-svg-gallery',
     featured: true,
-    cover: '/assets/panda-svg-cover.jpg',
-    coverAlt: 'Panda Cycling Lab Preview'
+    cover: '/assets/panda-concept.webp',
+    coverAlt: 'Project concept artwork of a handmade toy panda riding a bicycle'
   },
   {
     id: '03',
@@ -168,7 +228,7 @@ export const enProjects: LocalizedProject[] = [
       'Gentle partner synchronization delivering mindful, non-intrusive status reminders'
     ],
     featured: true,
-    cover: '/assets/visual-manifesto-architecture.png',
+    cover: projectCovers.lunaNote,
     coverAlt: 'Luna Note Concept Preview'
   },
   {
@@ -189,7 +249,7 @@ export const enProjects: LocalizedProject[] = [
       'Lightweight GPU rendering pipeline optimized for high-resolution Doppler tiles'
     ],
     featured: true,
-    cover: '/assets/visual-manifesto-architecture.png',
+    cover: projectCovers.chengduWeather,
     coverAlt: 'Chengdu Rain Radar Concept'
   },
   {
@@ -210,7 +270,7 @@ export const enProjects: LocalizedProject[] = [
       'Personal anticipation shortlist with one-click iCal calendar export'
     ],
     featured: true,
-    cover: '/assets/visual-manifesto-architecture.png',
+    cover: projectCovers.gameRadar,
     coverAlt: 'Upcoming Game Radar Timeline'
   },
   {
@@ -231,7 +291,7 @@ export const enProjects: LocalizedProject[] = [
       'Offline JSON snapshot exports preserving battle-tested production recipes'
     ],
     featured: false,
-    cover: '/assets/visual-manifesto-architecture.png',
+    cover: projectCovers.promptMatrix,
     coverAlt: 'Prompt Matrix Syntax Tree'
   },
   {
@@ -252,7 +312,7 @@ export const enProjects: LocalizedProject[] = [
       'Zero-dependency static architecture delivering sub-millisecond offline fuzzy search'
     ],
     featured: false,
-    cover: '/assets/visual-manifesto-architecture.png',
+    cover: projectCovers.starRailIntel,
     coverAlt: 'Star Rail Boss Intelligence Preview'
   },
   {
@@ -273,18 +333,18 @@ export const enProjects: LocalizedProject[] = [
       'Real-time web layout tuner for rapid prompt refinement and proportion balancing'
     ],
     featured: false,
-    cover: '/assets/visual-manifesto-architecture.png',
+    cover: projectCovers.avatarWorkflow,
     coverAlt: 'Character Portrait Pipeline Preview'
   }
 ];
 
 export const enUI: LocalizedUI = {
   nav: {
-    about: 'About',
-    projects: 'Works',
+    about: 'Project notes',
+    projects: 'Projects',
     capabilities: 'Technical DNA',
     contact: 'Contact',
-    cta: 'Get in Touch',
+    cta: 'GitHub',
     brandAria: 'CDUYZH Home',
     openMenuAria: 'Open navigation menu',
     closeMenuAria: 'Close navigation menu',
@@ -330,20 +390,22 @@ export const enUI: LocalizedUI = {
     footnoteIndex: '01 — THE MINDSET'
   },
   projects: {
-    eyebrow: 'CURATED WORKS & EXPERIMENTS',
-    title: 'Find the tools you need.',
-    intro: 'Gaming telemetry, mobile apps, and native macOS utilities. Discover released products and upcoming releases.',
+    eyebrow: 'THE COLLECTION',
+    title: 'The collection',
+    intro: 'Mac utilities, game data, a scorekeeper, and pandas on bicycles.',
     filterGroupAria: 'Filter by category',
     categories: {
-      all: 'All Works',
+      all: 'All projects',
       game: 'Gaming Tools',
-      mobile: 'Mobile Apps',
-      mac: 'macOS Utilities'
+      mobile: 'WeChat Mini Program',
+      mac: 'macOS Utilities',
+      web: 'Web Tools'
     },
     countText: (count: number, visibleCount?: number) =>
       `${count} Project${count === 1 ? '' : 's'}${visibleCount && count > visibleCount ? ` · Showing ${visibleCount}` : ''}`,
     viewMore: 'Load More Works',
-    openProject: 'Open Project',
+    openProject: 'Open project',
+    downloadRelease: 'Download app',
     viewSource: 'View Source',
     scanQr: 'Scan QR Code',
     comingSoon: 'Coming Soon',
@@ -377,10 +439,10 @@ export const enUI: LocalizedUI = {
     ]
   },
   contact: {
-    eyebrow: 'STAY CONNECTED',
-    heading: 'Have a project in mind?',
-    headingHighlight: "Let's bring it to life.",
-    description: 'Whether you want to discuss frontend engineering, generative AI workflows, or explore a creative collaboration, my inbox is always open.',
+    eyebrow: 'CONTACT / LINKS',
+    heading: 'Projects & feedback',
+    headingHighlight: 'Email / GitHub',
+    description: '',
     sendEmail: 'Send Email',
     copySuccess: 'Email address copied to clipboard',
     copyError: 'Copy failed. Please copy manually: ',
@@ -388,10 +450,10 @@ export const enUI: LocalizedUI = {
     emailLabel: 'Email Address',
     copyEmailAria: 'Copy',
     channelsAria: 'Profiles & Contact Channels',
-    availability: 'Open to creative collaborations, indie tool feedback, and engineering chats.'
+    availability: ''
   },
   footer: {
-    tagline: 'Turning ideas into intuitive everyday craft.',
+    tagline: 'Selected projects · Chengdu',
     backToTop: 'Back to Top',
     copyright: `Copyright © ${new Date().getFullYear()} CDUYZH.`,
     rights: 'All rights reserved.',
@@ -399,11 +461,11 @@ export const enUI: LocalizedUI = {
     location: 'Chengdu, China'
   },
   seo: {
-    title: 'CDUYZH - Creative Developer & AI Tools Studio | Works Portfolio',
-    description: 'Chengdu-based frontend developer cduyzh builds native Mac apps, AI workflows, and practical web tools. Explore iScreenshot, iTrans, and public indie projects.',
-    keywords: 'cduyzh, creative developer, indie developer, frontend engineer, Chengdu developer, AI tools, macOS utilities, iScreenshot, iTrans, React, TypeScript, portfolio',
-    ogTitle: 'CDUYZH - Creative Developer & AI Tools Studio | Works Portfolio',
-    ogDescription: 'Chengdu-based frontend developer cduyzh builds native Mac apps, AI workflows, and practical web tools. Explore iScreenshot, iTrans, and public indie projects.',
+    title: 'CDUYZH Projects - macOS Apps, Web Tools & Indie Software',
+    description: 'Released projects by cduyzh, including iScreenshot, iTrans, Honkai: Star Rail data tools, Panda Cycling Lab, and Cards Score.',
+    keywords: 'cduyzh, macOS apps, Web tools, iScreenshot, iTrans, Cards Score, Honkai Star Rail, HSR Speedrun Archive, HSR HP Trends, HSR Action Lab, Panda Cycling Lab',
+    ogTitle: 'CDUYZH Projects - macOS Apps, Web Tools & Indie Software',
+    ogDescription: 'iScreenshot, iTrans, Honkai: Star Rail data tools, Panda Cycling Lab, and the Cards Score WeChat mini program.',
     geoPlace: 'Chengdu'
   }
 };

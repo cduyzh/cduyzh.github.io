@@ -20,7 +20,7 @@ export interface LocalizedProfile {
 export interface LocalizedProject {
   id: string;
   slug: string;
-  category: 'game' | 'mobile' | 'mac';
+  category: 'game' | 'mobile' | 'mac' | 'web';
   title: string;
   summary: string;
   description: string;
@@ -113,10 +113,12 @@ export interface LocalizedUI {
       game: string;
       mobile: string;
       mac: string;
+      web: string;
     };
     countText: (count: number, visibleCount?: number) => string;
     viewMore: string;
     openProject: string;
+    downloadRelease: string;
     viewSource: string;
     scanQr: string;
     comingSoon: string;

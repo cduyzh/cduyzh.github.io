@@ -23,7 +23,6 @@ export const sitemapIndexEntries = [
   'https://hsr-trend.cduyzh.top/sitemap.xml',
   'https://hsr.cduyzh.top/sitemap.xml',
   'https://panda.cduyzh.top/sitemap.xml',
-  'https://shijian.cduyzh.top/sitemap.xml',
 ];
 
 export const additionalLiveSites: LiveSiteCatalogEntry[] = [
@@ -66,22 +65,7 @@ export const additionalLiveSites: LiveSiteCatalogEntry[] = [
       keywords: ['Honkai Star Rail', 'HSR speed calculator', 'action value', 'speed breakpoints', 'turn planning', 'Elation'],
     },
   },
-  {
-    host: 'shijian.cduyzh.top',
-    sitemapUrl: 'https://shijian.cduyzh.top/sitemap.xml',
-    llmsUrl: 'https://shijian.cduyzh.top/llms.txt',
-    pages: ['https://shijian.cduyzh.top/'],
-    zh: {
-      title: '食间 · 双人饮食规划与备餐助手',
-      description: '面向双人家庭的本地优先菜单规划、时令食材与家常菜参考、采购清单聚合工具。当前内容以中文为主，营养内容不替代医疗建议。',
-      keywords: ['食间', '双人菜单', '饮食规划', '备餐助手', '买菜清单', '时令食材', '川渝家常菜'],
-    },
-    en: {
-      title: 'Shijian · Meal Planning for Two',
-      description: 'A Chinese-language, local-first meal planner for two-person households, with seasonal ingredients, home-style recipes, and consolidated shopping lists.',
-      keywords: ['meal planning for two', 'menu planner', 'meal prep', 'shopping list', 'seasonal ingredients', 'local-first'],
-    },
-  },
+
 ];
 
 export const networkSiteCatalog: LiveSiteCatalogEntry[] = [
@@ -91,13 +75,13 @@ export const networkSiteCatalog: LiveSiteCatalogEntry[] = [
     llmsUrl: `${canonicalOrigin}/llms.txt`,
     pages: [`${canonicalOrigin}/`, `${canonicalOrigin}/en.html`],
     zh: {
-      title: 'CDUYZH 个人数字工作室',
-      description: '成都 Web 前端开发者 cduyzh 的中英文作品集，公开 Mac 原生工具、微信小程序、游戏数据站与 AI SVG 实验项目。',
+      title: 'CDUYZH 项目集',
+      description: 'cduyzh 已上线的 Mac 应用、Web 工具、游戏数据站与微信小程序，提供项目介绍与访问入口。',
       keywords: ['cduyzh', '成都独立开发', 'Web 前端作品集', 'AI 工具', 'Mac 原生工具'],
     },
     en: {
-      title: 'CDUYZH Digital Studio',
-      description: 'The bilingual portfolio of Chengdu-based frontend developer cduyzh, covering native Mac utilities, a WeChat mini program, game data tools, and AI SVG experiments.',
+      title: 'CDUYZH Projects',
+      description: 'Released macOS apps, web tools, game data sites and a WeChat mini program by cduyzh, with project summaries and public entry points.',
       keywords: ['cduyzh', 'Chengdu developer', 'frontend portfolio', 'indie software', 'AI tools'],
     },
   },

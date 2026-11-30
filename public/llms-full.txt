@@ -1,6 +1,6 @@
-# CDUYZH Digital Studio — Complete LLM Knowledge Base
+# CDUYZH Projects — Complete Catalog
 
-> Comprehensive machine-readable documentation of projects, technical architectures, and public endpoints by cduyzh (Chengdu, Sichuan, China).
+> Project facts and public entry points generated from the same published catalog as the visible website.
 
 Author: cduyzh
 Location: Chengdu, Sichuan, China (中国四川成都)
@@ -13,12 +13,12 @@ GitHub Profile: https://github.com/cduyzh
 
 ## 1. Network Sites & Endpoints
 
-### CDUYZH 个人数字工作室 (www.cduyzh.top)
+### CDUYZH 项目集 (www.cduyzh.top)
 - Host: https://www.cduyzh.top/
 - Sitemap: https://www.cduyzh.top/sitemap-pages.xml
 - LLM discovery: https://www.cduyzh.top/llms.txt
-- Chinese Description: 成都 Web 前端开发者 cduyzh 的中英文作品集，公开 Mac 原生工具、微信小程序、游戏数据站与 AI SVG 实验项目。
-- English Description: The bilingual portfolio of Chengdu-based frontend developer cduyzh, covering native Mac utilities, a WeChat mini program, game data tools, and AI SVG experiments.
+- Chinese Description: cduyzh 已上线的 Mac 应用、Web 工具、游戏数据站与微信小程序，提供项目介绍与访问入口。
+- English Description: Released macOS apps, web tools, game data sites and a WeChat mini program by cduyzh, with project summaries and public entry points.
 - Chinese Keywords: cduyzh, 成都独立开发, Web 前端作品集, AI 工具, Mac 原生工具
 - English Keywords: cduyzh, Chengdu developer, frontend portfolio, indie software, AI tools
 - Public URLs:
@@ -52,17 +52,6 @@ GitHub Profile: https://github.com/cduyzh
 - Public URLs:
   - https://hsr.cduyzh.top/
   - https://hsr.cduyzh.top/elation/
-
-### 食间 · 双人饮食规划与备餐助手 (shijian.cduyzh.top)
-- Host: https://shijian.cduyzh.top/
-- Sitemap: https://shijian.cduyzh.top/sitemap.xml
-- LLM discovery: https://shijian.cduyzh.top/llms.txt
-- Chinese Description: 面向双人家庭的本地优先菜单规划、时令食材与家常菜参考、采购清单聚合工具。当前内容以中文为主，营养内容不替代医疗建议。
-- English Description: A Chinese-language, local-first meal planner for two-person households, with seasonal ingredients, home-style recipes, and consolidated shopping lists.
-- Chinese Keywords: 食间, 双人菜单, 饮食规划, 备餐助手, 买菜清单, 时令食材, 川渝家常菜
-- English Keywords: meal planning for two, menu planner, meal prep, shopping list, seasonal ingredients, local-first
-- Public URLs:
-  - https://shijian.cduyzh.top/
 
 ### 星穹铁道竞速档案站 (hsr-archive.cduyzh.top)
 - Host: https://hsr-archive.cduyzh.top/
@@ -106,33 +95,35 @@ GitHub Profile: https://github.com/cduyzh
 
 ## 2. Featured Projects Catalog
 
-### 极速截屏（iScreenshot） / iScreenshot
+### iScreenshot 极速截屏 / iScreenshot
 - Category: mac
 - Status: 已上线 (Released)
 - Year: 2026
 - Role: 独立开发
 - Demo / Live URL: https://apps.cduyzh.top/iScreenshot/zh.html
+- Source / Project Repository: https://github.com/cduyzh/SnapScreen
 - Technologies: Swift, SwiftUI, macOS
-- Chinese Summary: 随时从菜单栏唤出截屏，支持精准取色、长截图滚动拼接与专业画板美化。
-- English Summary: Instant menu bar screen capture, screen color pipette, smart stitching, and gradient canvas framing.
+- Chinese Summary: 截取滚动长图、标注截图，也能录制屏幕与系统声音。
+- English Summary: Capture scrolling screenshots, add annotations, and record your screen with system audio.
 - Chinese Highlights:
   - 原生 macOS 菜单栏驻留，快捷键极速截屏、取色与长截图
   - 内置专业画板美化，多款渐变背景、阴影与圆角参数随心调
   - 支持截屏即时标注、马赛克遮挡与一键保存或复制剪贴板
 
-### 极译 AI（iTrans） / iTrans
+### iTrans 极译 AI / iTrans
 - Category: mac
 - Status: 已上线 (Released)
 - Year: 2026
 - Role: 独立开发
 - Demo / Live URL: https://apps.cduyzh.top/iTrans/zh.html
+- Source / Project Repository: https://github.com/cduyzh/iTrans
 - Technologies: Swift, SwiftUI, macOS
-- Chinese Summary: 随时从菜单栏唤出翻译面板，支持 Google 和 DeepSeek 翻译。
-- English Summary: Native menu bar translator powered by DeepSeek and Google with zero intermediate hops.
+- Chinese Summary: 选中文字后按快捷键翻译，支持 Google 和使用自己 API Key 的 DeepSeek。
+- English Summary: Translate selected text with a shortcut, using Google or DeepSeek with your own API key.
 - Chinese Highlights:
-  - 原生 macOS 菜单栏驻留，快捷键即选即译与并排对比
-  - 支持自带 DeepSeek 与 Google 翻译引擎，零中转更隐私
-  - 支持个人本地术语记忆库与沉浸划词翻译
+  - 快捷键呼出翻译面板，原文与译文并排查看
+  - Google 翻译与使用个人 API Key 的 DeepSeek
+  - 本机保存个人术语记忆与行业词库
 
 ### 打牌记分 / Cards Score
 - Category: mobile
@@ -140,159 +131,76 @@ GitHub Profile: https://github.com/cduyzh
 - Year: 2026
 - Role: 独立开发
 - Technologies: 微信小程序, 云开发, TypeScript
-- Chinese Summary: 各类牌局的随手记分助手：打牌记账、打牌计分、积分排行，一个小程序全管。
-- English Summary: A minimalist scorekeeper and settlement companion for card and board game nights.
+- Chinese Summary: 扑克、麻将和桌游的多人记分、结算与历史记录。
+- English Summary: Multiplayer scoring, settlement, and match history for cards, mahjong, and board games.
 - Chinese Highlights:
   - 多人实时记分同步，支持断网离线记分与自动恢复
-  - 极简操作路径，不打扰打牌节奏的主态控制
+  - 建房后按轮录入，查看各位玩家的累计积分
   - 涵盖扑克、麻将等多种计分模式与排行榜结算
 
-### 星穹铁道竞速档案站｜终局配队与低金通关攻略 / HSR Speedrun Archive
+### 星铁竞速档案 / HSR Speedrun Archive
 - Category: game
 - Status: 已上线 (Released)
 - Year: 2026
 - Role: 独立开发与前端实现
 - Demo / Live URL: https://hsr-archive.cduyzh.top/
 - Technologies: Vue 3, TypeScript, Vite, Pinia, Tailwind CSS
-- Chinese Summary: 收录《崩坏：星穹铁道》混沌回忆、虚构叙事、末日幻影及异相仲裁的真实通关记录，支持按阵容、命座、光锥、金数及通关成绩筛选，轻松查找低金满星、0轮竞速配队与实战视频。
-- English Summary: Combat logs, low-cost zero-cycle run tracking, and endgame boss analytics for Honkai: Star Rail.
+- Chinese Summary: 查找星穹铁道终局通关记录，按阵容、成本和成绩筛选实战视频。
+- English Summary: Find Honkai: Star Rail endgame clears and replays by team, cost, and result.
 - Chinese Highlights:
   - 多模式多赛季检索工作台，筛选条件同步进 URL 可直接分享
   - 环境统计面板展示角色/光锥使用率与队伍组合分布
   - 自助投稿系统含自动查重、成本自动计算与草稿本地保存
 
-### 崩坏：星穹铁道 · 终局血量膨胀趋势可视化 / HSR Endgame HP Inflation Visualizer
+### 星铁血量趋势 / HSR HP Trends
 - Category: game
 - Status: 已上线 (Released)
 - Year: 2026
 - Role: 独立开发与数据分析
 - Demo / Live URL: https://hsr-trend.cduyzh.top/
 - Technologies: Vue 3, TypeScript, Vite, ECharts, Tailwind CSS
-- Chinese Summary: 汇总《崩坏：星穹铁道》混沌回忆、虚构叙事、末日幻影及异相仲裁等终局玩法的历期怪物血量数据，通过交互式趋势图展示血量变化、环比涨幅与版本间的数值膨胀情况。
-- English Summary: Interactive telemetry dashboard visualizing boss HP inflation and scaling trends across Honkai: Star Rail versions.
+- Chinese Summary: 对比各期终局敌人血量、环比涨幅与波次构成。
+- English Summary: Compare enemy HP, changes between periods, and wave details across endgame modes.
 - Chinese Highlights:
   - 四模式统一统计口径，看板上直接显示总 HP 与环比涨幅
   - 本地缓存驱动，首次加载边算边出图表，二次访问秒开
   - 移动端适配，窄屏下长标签组件内横向滚动
 
-### AI 大模型 SVG 动画能力大比拼：熊猫骑行实验室 / Panda Cycling Lab: LLM SVG Animation Arena
+### 星铁行动实验室 / HSR Action Lab
 - Category: game
 - Status: 已上线 (Released)
 - Year: 2026
 - Role: 独立开发
+- Demo / Live URL: https://hsr.cduyzh.top/
+- Technologies: TypeScript, Vue, Web Workers
+- Chinese Summary: 计算速度断点与行动值，模拟拉条顺序、能量和队伍 Buff。
+- English Summary: Calculate speed breakpoints and action value, then simulate action advance, energy, and team buffs.
+- Chinese Highlights:
+  - 计算行动值与 134/160 等速度断点
+  - 模拟全队拉条、行动提前与队伍 Buff
+  - 保存并导出排轴场景
+
+### 熊猫骑行实验室 / Panda Cycling Lab
+- Category: web
+- Status: 已上线 (Released)
+- Year: 2026
+- Role: 独立开发
 - Demo / Live URL: https://panda.cduyzh.top/
+- Source / Project Repository: https://github.com/cduyzh/panda-bicycle-svg-gallery
 - Technologies: HTML, CSS, JavaScript, AI生成
-- Chinese Summary: 实测 GPT、Claude、DeepSeek、Qwen 等主流 AI 大模型的 SVG 动画生成能力。
-- English Summary: Side-by-side benchmark testing GPT, Claude, DeepSeek, and Qwen on declarative SVG vector animation.
+- Chinese Summary: 同一条「熊猫骑自行车」提示词，对比不同大模型生成的 SVG 动画。
+- English Summary: One panda-on-a-bicycle prompt, with SVG animations from different AI models to compare.
 - Chinese Highlights:
   - 用同一提示词实测主流大模型 SVG 动画生成
   - 集中展示并直观对比代码生成、画面表现与动画效果
-  - 无框架轻量级原生前端实现，沉浸式动画对比体验
+  - 原生 HTML、CSS 与 JavaScript 页面，可切换不同模型作品
 
-### 月来信 / Luna Note
-- Category: mobile
-- Status: 开发中 (In Development)
-- Year: 2026
-- Role: 产品构思与独立开发
-- Technologies: React, TypeScript, Tailwind CSS, IndexedDB, PWA
-- Chinese Summary: 专注隐私的经期规律记录与伴侣关怀提醒工具，以温和克制的设计守护身心节奏。
-- English Summary: Privacy-first menstrual cycle tracking and mindful partner care notifications with on-device encryption.
-- Chinese Highlights:
-  - 端侧本地加密存储，经期生理数据严格保留在用户设备内
-  - 轻量化周期环形视图，直观呈现生理期与预测关键节点
-  - 伴侣轻提醒方案，提供温和、非侵入式的状态通知与关怀建议
+## 3. Public Contact Channels
 
-### 成都区级降雨与精细网格气象 / Chengdu Micro-Grid Precipitation Radar
-- Category: mobile
-- Status: 开发中 (In Development)
-- Year: 2026
-- Role: 数据整理与前端研发
-- Technologies: TypeScript, Canvas / WebGL, 气象数据接口, GeoJSON
-- Chinese Summary: 面向成都及周边区县的精细化网格降水与雷达云图速览，聚焦超局地短时天气。
-- English Summary: Hyper-local weather visualization tracking convective cloud clusters across Chengdu municipal districts.
-- Chinese Highlights:
-  - 聚焦成都区县级精细化切片，直观呈现局地云团移动趋势
-  - 摒弃商业天气应用的冗余资讯流，专注于核心降水雷达与分钟刻度
-  - 针对高分辨率雷达切片实现轻量渲染管线
-
-### 未发售游戏前瞻与发售日聚合 / Upcoming Games Release Radar
-- Category: game
-- Status: 构思中 (Concept Phase)
-- Year: 2026
-- Role: 构思与数据抓取设计
-- Technologies: Next.js, TypeScript, Node.js 爬虫/聚合, Tailwind CSS
-- Chinese Summary: 追踪全球独立与主流作品的发售日更迭、平台排期与发售口碑前瞻聚合。
-- English Summary: Curated timeline tracking launch windows, platform milestones, and delay tracking for PC & consoles.
-- Chinese Highlights:
-  - 发售日变动动态追踪，直观标记延期与确定发售节点
-  - 多维度标签筛选（独立/3A、发布平台、引擎与发售季度）
-  - 个人期待清单与日历订阅导入导出
-
-### GPT Image 提示词工作库 / GPT Image Prompt Lab
-- Category: mobile
-- Status: 研究中 (Research)
-- Year: 2025
-- Role: 独立设计与工具沉淀
-- Technologies: React, TypeScript, LocalStorage, Tailwind CSS
-- Chinese Summary: 面向生成式图像的结构化提示词资产库，模块化沉淀艺术风格、镜头景别与光影配方。
-- English Summary: Modular prompt engineering library deconstructing styles, lighting recipes, and camera perspectives for generative imaging.
-- Chinese Highlights:
-  - 参数化提示词拼装，支持占位符与动态变量插值
-  - 分类标签化索引（光影、镜头、材质、画风体系）
-  - 本地快照导出，沉淀高可用高质量的生图配方
-
-### 星铁强敌弱点与战斗机制速查 / Star Rail Enemy Weakness & Toughness Index
-- Category: game
-- Status: 研究中 (Research)
-- Year: 2025
-- Role: 资料整理与前端实现
-- Technologies: React, TypeScript, 静态数据索引, Fuzzy Search
-- Chinese Summary: 崩坏：星穹铁道 混沌回忆与末日幻影强敌机制速查，整理弱点属性、韧性条与抗性数据。
-- English Summary: Fast-lookup compendium of boss elemental resistances, toughness bars, and crowd control immunities.
-- Chinese Highlights:
-  - 全 BOSS 属性抗性与韧性数值结构化一览
-  - 按弱点属性与版本周期快速筛选过滤
-  - 轻量纯静态架构，离线环境亦可毫秒级模糊检索
-
-### 人物立绘与角色卡片自动化工作流 / Character Portrait Pipeline
-- Category: mobile
-- Status: 研究中 (Research)
-- Year: 2025
-- Role: 工作流设计与前端管线
-- Technologies: TypeScript, Canvas, HTML-to-Image, SVG
-- Chinese Summary: 探索基于轻量 AI 工作流的角色立绘生成与统一规格人物设定卡片自动化管线。
-- English Summary: Automated generative workflow synthesizing stylized character portraits and uniform character profile cards.
-- Chinese Highlights:
-  - 标准化人物属性卡片排版模板，支持高分辨率导出
-  - 统一色调与材质质感管线，确保系列角色视觉一致性
-  - 前端即时微调布局，快速修正提示词与图文比例
-
----
-
-## 3. Frequently Asked Questions (FAQ)
-
-### Q: cduyzh 是谁，公开作品包括哪些？ / Who is cduyzh and what is publicly available?
-**中文回答**：cduyzh 是常驻成都的 Web 前端开发者与独立开发者。公开作品包括 iScreenshot 极速截屏、iTrans 极译 AI、打牌记分微信小程序，以及星穹铁道数据工具和熊猫骑行 AI SVG 实验室。
-
-**English Answer**: cduyzh is a frontend and independent developer based in Chengdu, China. Public work includes iScreenshot, iTrans, the Cards Score WeChat mini program, Honkai: Star Rail data tools, and the Panda Cycling AI SVG Lab.
-
-### Q: iScreenshot 极速截屏适合哪些 Mac 场景？ / What can I do with iScreenshot on Mac?
-**中文回答**：iScreenshot 是原生 macOS 菜单栏工具，适合区域截图、滚动长截图、屏幕取色、截图样机美化与录屏。产品页提供中英文说明和下载入口。
-
-**English Answer**: iScreenshot is a native macOS menu-bar utility for region capture, scrolling screenshots, color picking, screenshot mockups, and screen recording. Its product page is available in Chinese and English.
-
-### Q: iTrans 极译 AI 如何处理翻译与隐私？ / How does iTrans handle translation and privacy?
-**中文回答**：iTrans 提供菜单栏与划词翻译、DeepSeek 自带 API Key、Google 翻译和本地术语记忆。待翻译文本会发送给所选翻译服务，并非完全离线；术语库保存在本机。
-
-**English Answer**: iTrans offers menu-bar and selection translation, DeepSeek with your own API key, Google Translate, and local terminology memory. Selected text is sent to the chosen translation provider; the glossary stays on your Mac.
-
-### Q: 星穹铁道工具站分别解决什么问题？ / What does each Honkai: Star Rail tool do?
-**中文回答**：竞速档案站检索真实终局通关配队；血量趋势站展示历期怪物总 HP 与膨胀变化；行动实验室计算行动值、速度断点、拉条和排轴。三个站当前均以中文内容为主。
-
-**English Answer**: The archive searches verified endgame team clears, the trend site visualizes boss HP changes, and Action Lab calculates action value, speed breakpoints, action advance, and turn plans. All three currently publish primarily Chinese content.
-
-### Q: 哪些页面支持中英文？ / Which pages are available in Chinese and English?
-**中文回答**：个人主站、Mac 工具门户、iScreenshot 与 iTrans 产品页提供独立中英文 URL。游戏数据站、熊猫骑行实验室和食间目前以中文为主；llms 文件提供双语项目摘要，不代表这些站已有完整英文页面。
-
-**English Answer**: The portfolio, Mac apps portal, iScreenshot, and iTrans product pages have separate Chinese and English URLs. The game data sites, Panda Cycling Lab, and Shijian are currently Chinese-first; bilingual llms summaries do not imply full English page coverage.
-
+- GitHub: @cduyzh (https://github.com/cduyzh)
+- Email: cduyzh@gmail.com
+- 微信: cduyzh
+- B 站: UID 21083720 (https://space.bilibili.com/21083720)
+- 公众号: cduyzh
+- X（推特）: @cduyzh_top (https://x.com/cduyzh_top)
+- 小红书: cduyzh (https://www.xiaohongshu.com/user/profile/557001e6484fb6782b7f2fc2)
