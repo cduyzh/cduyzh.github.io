@@ -39,7 +39,7 @@ export const enProjects: LocalizedProject[] = [
     demoUrl: 'https://apps.cduyzh.top/iScreenshot/',
     repoUrl: 'https://github.com/cduyzh/SnapScreen',
     featured: true,
-    cover: '/assets/iscreenshot-project.svg',
+    cover: '/assets/iscreenshot-project.jpg',
     coverAlt: 'iScreenshot dark-studio artwork showing a macOS capture selection frame, pixel loupe, markup toolbar, scrolling strip, and recording waveform'
   },
   {
@@ -62,7 +62,7 @@ export const enProjects: LocalizedProject[] = [
     demoUrl: 'https://apps.cduyzh.top/iTrans/',
     repoUrl: 'https://github.com/cduyzh/iTrans',
     featured: true,
-    cover: '/assets/itrans-project.svg',
+    cover: '/assets/itrans-project.jpg',
     coverAlt: 'iTrans dark-studio artwork showing side-by-side translation glass panes, a luminous neural prism bridge, dual-engine toggle, and shortcut keycaps'
   },
   {
@@ -84,7 +84,7 @@ export const enProjects: LocalizedProject[] = [
     ],
     qrCode: '/assets/cards-score-qrcode.jpg',
     featured: true,
-    cover: '/assets/cards-score-project.svg',
+    cover: '/assets/cards-score-project.jpg',
     coverAlt: 'Cards Score moody tabletop artwork with jade mahjong tiles, black-and-gold playing cards, and a dark-mode four-player scorekeeper phone on emerald felt'
   },
   {
@@ -144,7 +144,7 @@ export const enProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-archive.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-archive-project.svg',
+    cover: '/assets/hsr-archive-project.jpg',
     coverAlt: 'HSR Speedrun Archive cosmic vault artwork with golden astrolabe rings, smoked-glass hexagonal monoliths, four endgame mode emblems, and replay filmstrips'
   },
   {
@@ -166,7 +166,7 @@ export const enProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-trend.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-trend-project.svg',
+    cover: '/assets/hsr-trend-project.jpg',
     coverAlt: 'HSR HP Trends dark data visualization artwork with ascending mint-cyan and amber-gold trend curves, perspective grid, and multi-wave crystal bars'
   },
   {
@@ -184,7 +184,7 @@ export const enProjects: LocalizedProject[] = [
     highlights: ['Calculate action value and speed thresholds', 'Simulate team action advance and buffs', 'Save and export battle plans'],
     demoUrl: 'https://hsr.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-action-lab-project.svg',
+    cover: '/assets/hsr-action-lab-project.jpg',
     coverAlt: 'HSR Action Lab precision timeline artwork with a calibrated speed-breakpoint chronometer dial, four action-value tracks, coral action-advance leap arc, and SP/energy gauges'
   },
   {
@@ -207,7 +207,7 @@ export const enProjects: LocalizedProject[] = [
     demoUrl: 'https://panda.cduyzh.top/',
     repoUrl: 'https://github.com/cduyzh/panda-bicycle-svg-gallery',
     featured: true,
-    cover: '/assets/panda-project.svg',
+    cover: '/assets/panda-project.jpg',
     coverAlt: 'Panda Cycling Lab vector blueprint artwork showing a geometric neon-outlined panda riding a bicycle with Bezier handles and ghosted multi-model wireframe echoes'
   },
   {

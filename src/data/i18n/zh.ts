@@ -39,7 +39,7 @@ export const zhProjects: LocalizedProject[] = [
     demoUrl: 'https://apps.cduyzh.top/iScreenshot/zh.html',
     repoUrl: 'https://github.com/cduyzh/SnapScreen',
     featured: true,
-    cover: '/assets/iscreenshot-project.svg',
+    cover: '/assets/iscreenshot-project.jpg',
     coverAlt: 'iScreenshot 深色工作室配图：macOS 截屏选区、像素取色放大镜、标注工具栏、滚动长图与录屏声波'
   },
   {
@@ -62,7 +62,7 @@ export const zhProjects: LocalizedProject[] = [
     demoUrl: 'https://apps.cduyzh.top/iTrans/zh.html',
     repoUrl: 'https://github.com/cduyzh/iTrans',
     featured: true,
-    cover: '/assets/itrans-project.svg',
+    cover: '/assets/itrans-project.jpg',
     coverAlt: 'iTrans 深色工作室配图：双栏对照翻译面板、AI 棱镜光束、双引擎切换与快捷键键帽'
   },
   {
@@ -84,7 +84,7 @@ export const zhProjects: LocalizedProject[] = [
     ],
     qrCode: '/assets/cards-score-qrcode.jpg',
     featured: true,
-    cover: '/assets/cards-score-project.svg',
+    cover: '/assets/cards-score-project.jpg',
     coverAlt: '打牌记分深色桌面配图：翡翠呢绒牌桌上的麻将牌、黑金扑克牌与手机四人实时记分界面'
   },
   {
@@ -144,7 +144,7 @@ export const zhProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-archive.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-archive-project.svg',
+    cover: '/assets/hsr-archive-project.jpg',
     coverAlt: '星铁竞速档案星穹配图：金色星盘轨道、六边形玻璃档案碑、四种终局徽记与实战录像胶片环'
   },
   {
@@ -166,7 +166,7 @@ export const zhProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-trend.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-trend-project.svg',
+    cover: '/assets/hsr-trend-project.jpg',
     coverAlt: '星铁血量趋势数据可视化配图：青金双色立体血量涨幅曲线、透视网格与多波次柱状图'
   },
   {
@@ -184,7 +184,7 @@ export const zhProjects: LocalizedProject[] = [
     highlights: ['计算行动值与 134/160 等速度断点', '模拟全队拉条、行动提前与队伍 Buff', '保存并导出排轴场景'],
     demoUrl: 'https://hsr.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-action-lab-project.svg',
+    cover: '/assets/hsr-action-lab-project.jpg',
     coverAlt: '星铁行动实验室时序配图：精密速度断点星表盘、四条行动值轨道、拉条跃迁光弧与战技能量槽'
   },
   {
@@ -207,7 +207,7 @@ export const zhProjects: LocalizedProject[] = [
     demoUrl: 'https://panda.cduyzh.top/',
     repoUrl: 'https://github.com/cduyzh/panda-bicycle-svg-gallery',
     featured: true,
-    cover: '/assets/panda-project.svg',
+    cover: '/assets/panda-project.jpg',
     coverAlt: '熊猫骑行实验室矢量蓝图配图：深色网格上的几何熊猫骑车、荧光贝塞尔控制柄与多模型线框残影'
   },
   {
