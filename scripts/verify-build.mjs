@@ -34,13 +34,25 @@ export function verifyBuild(directory = 'dist') {
     assert.ok(html.includes(`hreflang="x-default" href="${origin}/en.html"`), `${label} consistent default alternate`);
     const graph = JSON.parse(html.match(/<script\s+type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1] ?? '{}')['@graph'];
     assert.ok(Array.isArray(graph), `${label} JSON-LD graph`);
-    assert.ok(!graph.some(entity => entity['@type'] === 'FAQPage'), `${label} removed FAQ schema`);
     const site = graph.find(entity => entity['@type'] === 'WebSite');
     const page = graph.find(entity => entity['@type'] === 'CollectionPage');
     const person = graph.find(entity => entity['@type'] === 'Person');
+    const profile = graph.find(entity => entity['@type'] === 'ProfilePage');
+    const faq = graph.find(entity => entity['@type'] === 'FAQPage');
     assert.equal(person?.['@id'], `${origin}/#person`, `${label} stable author identity`);
     assert.equal(site?.publisher?.['@id'], person?.['@id'], `${label} publisher identity`);
     assert.equal(page?.url, locale.url, `${label} CollectionPage URL`);
+    assert.equal(profile?.mainEntity?.['@id'], person?.['@id'], `${label} ProfilePage author identity`);
+    assert.equal(profile?.url, locale.url, `${label} ProfilePage URL`);
+    assert.equal(faq?.url, `${locale.url}#faq`, `${label} FAQPage URL`);
+    const faqHtml = html.match(/<section\b[^>]*\bid="faq"[^>]*>([\s\S]*?)<\/section>/)?.[1];
+    assert.ok(faqHtml, `${label} visible FAQ section exists`);
+    const visibleFaq = [...faqHtml.matchAll(/<details\b[^>]*\bid="([^"]+)"[^>]*>\s*<summary>([\s\S]*?)<\/summary>\s*<p>([\s\S]*?)<\/p>\s*<\/details>/g)]
+      .map(([, id, question, answer]) => ({ id, question: decodeText(question), answer: decodeText(answer) }));
+    assert.ok(visibleFaq.length > 0, `${label} native FAQ disclosures are prerendered`);
+    assert.deepEqual(visibleFaq.map(entry => entry.question), faq?.mainEntity?.map(entry => entry.name), `${label} visible FAQ questions match schema`);
+    assert.deepEqual(visibleFaq.map(entry => entry.answer), faq?.mainEntity?.map(entry => entry.acceptedAnswer?.text), `${label} visible FAQ answers match schema`);
+    assert.deepEqual(visibleFaq.map(entry => `${locale.url}#${entry.id}`), faq?.mainEntity?.map(entry => entry['@id']), `${label} FAQ anchors match schema`);
     const projects = site?.hasPart;
     assert.ok(projects?.length > 0, `${label} projects schema`);
     const ids = [...html.matchAll(/<article\b[^>]*\bid="project-card-([^"]+)"/g)].map(match => match[1]);

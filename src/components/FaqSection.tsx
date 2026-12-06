@@ -1,6 +1,6 @@
 import { useLanguage } from '../context/LanguageContext';
 import { faqEntries } from '../data/faq';
-import './chrome.css';
+import './faq.css';
 
 export default function FaqSection() {
   const { lang } = useLanguage();
@@ -16,7 +16,7 @@ export default function FaqSection() {
           {faqEntries.map((entry) => {
             const content = entry[lang];
             return (
-              <details key={entry.id} className="faq-item">
+              <details key={entry.id} id={`faq-${entry.id}`} className="faq-item">
                 <summary>{content.question}</summary>
                 <p>{content.answer}</p>
               </details>

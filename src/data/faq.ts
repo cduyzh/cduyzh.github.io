@@ -31,11 +31,11 @@ export const faqEntries: FaqEntry[] = [
     id: 'itrans',
     zh: {
       question: 'iTrans 极译 AI 如何处理翻译与隐私？',
-      answer: 'iTrans 提供菜单栏与划词翻译、DeepSeek 自带 API Key、Google 翻译和本地术语记忆。待翻译文本会发送给所选翻译服务，并非完全离线；术语库保存在本机。',
+      answer: 'iTrans 提供 Google、个人 DeepSeek API Key，以及 Magpie 本地 HTTP 网关/Codex CLI 翻译。本地通道复用 Mac 上已配置的凭证，不必在 iTrans 另填 API Key；模型与思考程度实时读取，None 仅在模型支持时可用。文本仍发送给所选上游服务，并非完全离线；术语库保存在本机。',
     },
     en: {
       question: 'How does iTrans handle translation and privacy?',
-      answer: 'iTrans offers menu-bar and selection translation, DeepSeek with your own API key, Google Translate, and local terminology memory. Selected text is sent to the chosen translation provider; the glossary stays on your Mac.',
+      answer: 'iTrans offers Google, your DeepSeek API key, or the local Magpie HTTP gateway/Codex CLI. Local routes reuse credentials configured on your Mac without another API key in iTrans. Models and supported reasoning levels are discovered live; None is available only when the model supports it. Text still goes to the selected upstream provider; the glossary stays on your Mac.',
     },
   },
   {

@@ -8,6 +8,7 @@ import { verifyBuild } from './verify-build.mjs';
 import { sitemapIndexEntries, networkSiteCatalog, canonicalHost } from '../src/data/discovery';
 import { getPublishedProjects } from '../src/data/publishedProjects';
 import { socialsData } from '../src/data/socials';
+import { faqEntries } from '../src/data/faq';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -81,6 +82,27 @@ const createJsonLd = (language: 'zh' | 'en') => {
         image: `https://${canonicalHost}/assets/avatar-cduyzh.png`,
         address: { '@type': 'PostalAddress', addressLocality: isZh ? '成都' : 'Chengdu', addressRegion: 'Sichuan', addressCountry: 'CN' },
         sameAs: socialsData.filter(social => !social.isCopyable && social.url.startsWith('https://')).map(social => social.url)
+      },
+      {
+        '@type': 'ProfilePage',
+        '@id': `https://${canonicalHost}${suffix}#profile`,
+        url: `https://${canonicalHost}${suffix}`,
+        inLanguage: locale,
+        mainEntity: { '@id': `https://${canonicalHost}/#person` },
+        isPartOf: { '@id': `https://${canonicalHost}${suffix}#website` },
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': `https://${canonicalHost}${suffix}#faq`,
+        url: `https://${canonicalHost}${suffix}#faq`,
+        inLanguage: locale,
+        isPartOf: { '@id': `https://${canonicalHost}${suffix}#webpage` },
+        mainEntity: faqEntries.map(entry => ({
+          '@type': 'Question',
+          '@id': `https://${canonicalHost}${suffix}#faq-${entry.id}`,
+          name: entry[language].question,
+          acceptedAnswer: { '@type': 'Answer', text: entry[language].answer },
+        })),
       },
       {
         '@type': 'WebSite',
@@ -286,6 +308,14 @@ llmsFullTxt += `## 3. Public Contact Channels
 
 ${socialsData.map(social => `- ${social.name}: ${social.handle}${social.isCopyable ? '' : ` (${social.url})`}`).join('\n')}
 `;
+
+llmsFullTxt += `
+## 4. Frequently Asked Questions
+
+${faqEntries.map(entry => `### ${entry.zh.question} / ${entry.en.question}
+- Chinese Answer: ${entry.zh.answer}
+- English Answer: ${entry.en.answer}
+`).join('\n')}`;
 
 fs.writeFileSync(distLlmsPath, llmsTxt, 'utf-8');
 fs.writeFileSync(distLlmsFullPath, llmsFullTxt, 'utf-8');

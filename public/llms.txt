@@ -11,7 +11,7 @@ GitHub: https://github.com/cduyzh
 ## Released Projects & Public URLs
 
 - [iScreenshot 极速截屏 / iScreenshot](https://apps.cduyzh.top/iScreenshot/zh.html): 截取滚动长图、标注截图，也能录制屏幕与系统声音。 / Capture scrolling screenshots, add annotations, and record your screen with system audio.
-- [iTrans 极译 AI / iTrans](https://apps.cduyzh.top/iTrans/zh.html): 选中文字后按快捷键翻译，支持 Google 和使用自己 API Key 的 DeepSeek。 / Translate selected text with a shortcut, using Google or DeepSeek with your own API key.
+- [iTrans 极译 AI / iTrans](https://apps.cduyzh.top/iTrans/zh.html): 快捷键翻译选中文字，可选 Google、DeepSeek 或本地 Magpie/Codex 通道。 / Translate selected text with Google, DeepSeek, or your local Magpie/Codex setup.
 - [打牌记分 / Cards Score](https://www.cduyzh.top/#project-card-cards-score): 扑克、麻将和桌游的多人记分、结算与历史记录。 / Multiplayer scoring, settlement, and match history for cards, mahjong, and board games.
 - [星铁竞速档案 / HSR Speedrun Archive](https://hsr-archive.cduyzh.top/): 查找星穹铁道终局通关记录，按阵容、成本和成绩筛选实战视频。 / Find Honkai: Star Rail endgame clears and replays by team, cost, and result.
 - [星铁血量趋势 / HSR HP Trends](https://hsr-trend.cduyzh.top/): 对比各期终局敌人血量、环比涨幅与波次构成。 / Compare enemy HP, changes between periods, and wave details across endgame modes.

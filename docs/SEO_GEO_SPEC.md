@@ -32,6 +32,8 @@
 - **`Person` 实体**：定义作者名字、多别名、职业头衔、常驻城市（PostalAddress: 成都）、掌握技能（knowsAbout）及 GitHub 官方主页关联（sameAs）。
 - **`WebSite` 实体**：定义站点规范 URL、名称、描述及发布者（指向 Person 实体）。
 - **`hasPart` 列表**：通过 `SoftwareApplication` / `WebApplication` / `CollectionPage` 明确声明个人名下的所有独立项目实体（如打牌记分、HSR 行动实验室、食间、Panda SVG 画廊等），便于 AI 直接建立实体关系网。
+- **`ProfilePage` 实体**：通过 `mainEntity` 引用同一个 `Person` 标识，不复制另一份作者身份。
+- **`FAQPage` 实体**：只描述实际挂载的 `FaqSection`；双语问题与回答从 `src/data/faq.ts` 同源生成，使用原生 `details` / `summary` 展示。构建检查逐条核对可见正文、锚点与 Schema，不添加页面上不存在的问答。
 
 ---
 

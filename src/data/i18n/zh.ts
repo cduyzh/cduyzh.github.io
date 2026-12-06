@@ -47,8 +47,8 @@ export const zhProjects: LocalizedProject[] = [
     slug: 'mac-translator',
     category: 'mac',
     title: 'iTrans 极译 AI',
-    summary: '选中文字后按快捷键翻译，支持 Google 和使用自己 API Key 的 DeepSeek。',
-    description: '原生 macOS 菜单栏翻译工具，支持选中文字后用快捷键呼出、Google 与 DeepSeek 双引擎、原文译文并排查看，以及保存在本机的术语记忆。',
+    summary: '快捷键翻译选中文字，可选 Google、DeepSeek 或本地 Magpie/Codex 通道。',
+    description: '原生 macOS 菜单栏翻译工具。iTrans 1.1.0 新增 Magpie HTTP 网关直连与 Codex CLI，复用本机已配置的凭证，不必在 iTrans 另填 API Key；支持实时模型与思考程度选择、原文译文并排查看，以及本地术语记忆。',
     status: '已上线',
     tags: ['Mac 工具', '翻译', '菜单栏'],
     year: '2026',
@@ -56,8 +56,8 @@ export const zhProjects: LocalizedProject[] = [
     technologies: ['Swift', 'SwiftUI', 'macOS'],
     highlights: [
       '快捷键呼出翻译面板，原文与译文并排查看',
-      'Google 翻译与使用个人 API Key 的 DeepSeek',
-      '本机保存个人术语记忆与行业词库'
+      'Google、DeepSeek API 与复用本机凭证的 Magpie 网关/Codex CLI',
+      '实时模型与思考程度选择（None 依模型支持），保留本地术语记忆'
     ],
     demoUrl: 'https://apps.cduyzh.top/iTrans/zh.html',
     repoUrl: 'https://github.com/cduyzh/iTrans',

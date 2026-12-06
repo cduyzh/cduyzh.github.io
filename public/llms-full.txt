@@ -118,12 +118,12 @@ GitHub Profile: https://github.com/cduyzh
 - Demo / Live URL: https://apps.cduyzh.top/iTrans/zh.html
 - Source / Project Repository: https://github.com/cduyzh/iTrans
 - Technologies: Swift, SwiftUI, macOS
-- Chinese Summary: 选中文字后按快捷键翻译，支持 Google 和使用自己 API Key 的 DeepSeek。
-- English Summary: Translate selected text with a shortcut, using Google or DeepSeek with your own API key.
+- Chinese Summary: 快捷键翻译选中文字，可选 Google、DeepSeek 或本地 Magpie/Codex 通道。
+- English Summary: Translate selected text with Google, DeepSeek, or your local Magpie/Codex setup.
 - Chinese Highlights:
   - 快捷键呼出翻译面板，原文与译文并排查看
-  - Google 翻译与使用个人 API Key 的 DeepSeek
-  - 本机保存个人术语记忆与行业词库
+  - Google、DeepSeek API 与复用本机凭证的 Magpie 网关/Codex CLI
+  - 实时模型与思考程度选择（None 依模型支持），保留本地术语记忆
 
 ### 打牌记分 / Cards Score
 - Category: mobile
@@ -203,3 +203,25 @@ GitHub Profile: https://github.com/cduyzh
 - B 站: UID 21083720 (https://space.bilibili.com/21083720)
 - X（推特）: @cduyzh_top (https://x.com/cduyzh_top)
 - 小红书: cduyzh (https://www.xiaohongshu.com/user/profile/557001e6484fb6782b7f2fc2)
+
+## 4. Frequently Asked Questions
+
+### cduyzh 是谁，公开作品包括哪些？ / Who is cduyzh and what is publicly available?
+- Chinese Answer: cduyzh 是常驻成都的 Web 前端开发者与独立开发者。公开作品包括 iScreenshot 极速截屏、iTrans 极译 AI、打牌记分微信小程序，以及星穹铁道数据工具和熊猫骑行 AI SVG 实验室。
+- English Answer: cduyzh is a frontend and independent developer based in Chengdu, China. Public work includes iScreenshot, iTrans, the Cards Score WeChat mini program, Honkai: Star Rail data tools, and the Panda Cycling AI SVG Lab.
+
+### iScreenshot 极速截屏适合哪些 Mac 场景？ / What can I do with iScreenshot on Mac?
+- Chinese Answer: iScreenshot 是原生 macOS 菜单栏工具，适合区域截图、滚动长截图、屏幕取色、截图样机美化与录屏。产品页提供中英文说明和下载入口。
+- English Answer: iScreenshot is a native macOS menu-bar utility for region capture, scrolling screenshots, color picking, screenshot mockups, and screen recording. Its product page is available in Chinese and English.
+
+### iTrans 极译 AI 如何处理翻译与隐私？ / How does iTrans handle translation and privacy?
+- Chinese Answer: iTrans 提供 Google、个人 DeepSeek API Key，以及 Magpie 本地 HTTP 网关/Codex CLI 翻译。本地通道复用 Mac 上已配置的凭证，不必在 iTrans 另填 API Key；模型与思考程度实时读取，None 仅在模型支持时可用。文本仍发送给所选上游服务，并非完全离线；术语库保存在本机。
+- English Answer: iTrans offers Google, your DeepSeek API key, or the local Magpie HTTP gateway/Codex CLI. Local routes reuse credentials configured on your Mac without another API key in iTrans. Models and supported reasoning levels are discovered live; None is available only when the model supports it. Text still goes to the selected upstream provider; the glossary stays on your Mac.
+
+### 星穹铁道工具站分别解决什么问题？ / What does each Honkai: Star Rail tool do?
+- Chinese Answer: 竞速档案站检索真实终局通关配队；血量趋势站展示历期怪物总 HP 与膨胀变化；行动实验室计算行动值、速度断点、拉条和排轴。三个站当前均以中文内容为主。
+- English Answer: The archive searches verified endgame team clears, the trend site visualizes boss HP changes, and Action Lab calculates action value, speed breakpoints, action advance, and turn plans. All three currently publish primarily Chinese content.
+
+### 哪些页面支持中英文？ / Which pages are available in Chinese and English?
+- Chinese Answer: 个人主站、Mac 工具门户、iScreenshot 与 iTrans 产品页提供独立中英文 URL。游戏数据站、熊猫骑行实验室和食间目前以中文为主；llms 文件提供双语项目摘要，不代表这些站已有完整英文页面。
+- English Answer: The portfolio, Mac apps portal, iScreenshot, and iTrans product pages have separate Chinese and English URLs. The game data sites, Panda Cycling Lab, and Shijian are currently Chinese-first; bilingual llms summaries do not imply full English page coverage.

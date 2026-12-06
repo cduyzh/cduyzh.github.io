@@ -47,8 +47,8 @@ export const enProjects: LocalizedProject[] = [
     slug: 'mac-translator',
     category: 'mac',
     title: 'iTrans',
-    summary: 'Translate selected text with a shortcut, using Google or DeepSeek with your own API key.',
-    description: 'A native macOS menu bar translator with selected-text shortcuts, Google and DeepSeek engines, side-by-side translation, and terminology memory stored locally.',
+    summary: 'Translate selected text with Google, DeepSeek, or your local Magpie/Codex setup.',
+    description: 'A native macOS menu bar translator. iTrans 1.1.0 adds direct local Magpie HTTP and Codex CLI routes that reuse existing credentials without another API key in iTrans, live model and reasoning controls, side-by-side translation, and local terminology memory.',
     status: 'Released',
     tags: ['macOS Utility', 'Translation', 'Menu Bar'],
     year: '2026',
@@ -56,8 +56,8 @@ export const enProjects: LocalizedProject[] = [
     technologies: ['Swift', 'SwiftUI', 'macOS'],
     highlights: [
       'Open a side-by-side translation panel with a keyboard shortcut',
-      'Choose Google or connect DeepSeek using your own API key',
-      'Keep personal terminology memory and domain glossaries locally'
+      'Choose Google, your DeepSeek API key, or local Magpie/Codex credentials',
+      'Discover models and supported reasoning levels, including None where available, with local terminology memory'
     ],
     demoUrl: 'https://apps.cduyzh.top/iTrans/',
     repoUrl: 'https://github.com/cduyzh/iTrans',

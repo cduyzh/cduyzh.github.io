@@ -1,0 +1,44 @@
+.faq-section {
+  padding-block: 56px;
+  border-top: 1px solid var(--border-subtle);
+  color: var(--ink-primary);
+}
+
+.faq-header {
+  margin-bottom: 24px;
+}
+
+.faq-header h2 {
+  margin: 10px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 1.3rem + 1vw, 2.4rem);
+  line-height: 1.2;
+}
+
+.faq-item {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.faq-item:last-child {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.faq-item summary {
+  min-height: 48px;
+  padding-block: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.faq-item summary::marker {
+  color: var(--accent);
+}
+
+.faq-item p {
+  max-width: 80ch;
+  margin: 0;
+  padding-bottom: 20px;
+  color: var(--ink-secondary);
+  line-height: 1.8;
+}

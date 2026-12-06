@@ -7,6 +7,7 @@ import Hero from './components/Hero';
 import ProjectsSection from './components/ProjectsSection';
 import Footer from './components/Footer';
 import ContactSection from './components/ContactSection';
+import FaqSection from './components/FaqSection';
 
 function AppContent() {
   const { ui } = useLanguage();
@@ -18,6 +19,7 @@ function AppContent() {
       <main id="main-content">
         <Hero />
         <ProjectsSection />
+        <FaqSection />
         <ContactSection />
       </main>
       <Footer />
