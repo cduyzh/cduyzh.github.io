@@ -11,6 +11,7 @@ const runtimePath = process.env.BROWSER_QA_RUNTIME
 const { withManagedBrowser } = await import(pathToFileURL(runtimePath).href);
 const output = process.env.UI_QA_OUTPUT || resolve(tmpdir(), 'cduyzh-projects-qa');
 const baseUrl = new URL(process.env.UI_QA_URL || 'http://127.0.0.1:3101/');
+const linuxDoUrl = 'https://linux.do/u/cduyzh/summary';
 const checks = [];
 const pageErrors = [];
 const consoleErrors = [];
@@ -164,11 +165,13 @@ try {
         })));
         const names = evidence.map((channel) => channel.name).join(' ');
         return {
-          pass: evidence.length === 7
-            && [/GitHub/i, /Email|邮箱/i, /X|推特|Twitter/i, /小红书|Xiaohongshu/i, /微信|WeChat/i, /B\s*站|Bilibili/i, /公众号|WeChat Official Account/i].every((pattern) => pattern.test(names))
+          pass: evidence.length === 6
+            && [/GitHub/i, /Email|邮箱/i, /推特|Twitter/i, /微信|WeChat/i, /B\s*站|Bilibili/i, /公众号|WeChat Official Account/i].every((pattern) => pattern.test(names))
             && evidence.every((channel) => channel.handle && (channel.copyable || /^(https:\/\/|mailto:)/.test(channel.href || '')))
-            && evidence.some((channel) => channel.name === 'B 站' && channel.href === 'https://space.bilibili.com/21083720')
-            && evidence.filter((channel) => channel.copyable && channel.handle === 'cduyzh').length === 2,
+            && evidence.some((channel) => channel.href === 'https://space.bilibili.com/21083720')
+            && evidence.some((channel) => channel.name === 'LINUX DO' && channel.handle === '@cduyzh' && channel.href === linuxDoUrl)
+            && evidence.some((channel) => channel.copyable && channel.handle === 'cduyzh')
+            && evidence.some((channel) => channel.copyable && channel.handle.includes('@')),
           evidence,
         };
       });
@@ -216,7 +219,7 @@ try {
           return {
             schemaNames: (website?.hasPart || []).map((project) => project.name),
             visibleNames: [...document.querySelectorAll('.projects-card-content > h3')].map((heading) => heading.textContent),
-            hasFaq: graphs.some((entity) => entity['@type'] === 'FAQPage'),
+            hasFaq: Boolean(document.getElementById('faq')) || graphs.some((entity) => entity['@type'] === 'FAQPage'),
           };
         });
         return { pass: sameValues(evidence.visibleNames, evidence.schemaNames) && !evidence.hasFaq, evidence };
@@ -408,7 +411,7 @@ try {
           const contactNames = await staticPage.locator('#contact .contact-channel-name').allTextContents();
           await languageLink.click();
           const expectedPath = locale.lang === 'en' ? '/' : '/en.html';
-          return { pass: sameValues(slugs, expectedProjectSlugs) && visible && contactNames.length >= 7 && new URL(staticPage.url()).pathname === expectedPath,
+          return { pass: sameValues(slugs, expectedProjectSlugs) && visible && contactNames.length === 6 && contactNames.includes('LINUX DO') && new URL(staticPage.url()).pathname === expectedPath,
             evidence: { slugs, visible, contactNames, destination: staticPage.url() } };
         });
       }

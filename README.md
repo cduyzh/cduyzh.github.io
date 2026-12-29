@@ -47,5 +47,5 @@
 
 - **Email**：cduyzh@gmail.com
 - **微信**：cduyzh
-- **小红书**：cduyzh
+- **LINUX DO** [@cduyzh](https://linux.do/u/cduyzh/summary)
 - **GitHub**：[@cduyzh](https://github.com/cduyzh)

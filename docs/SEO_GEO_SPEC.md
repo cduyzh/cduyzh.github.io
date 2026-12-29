@@ -33,7 +33,7 @@
 - **`WebSite` 实体**：定义站点规范 URL、名称、描述及发布者（指向 Person 实体）。
 - **`hasPart` 列表**：通过 `SoftwareApplication` / `WebApplication` / `CollectionPage` 明确声明个人名下的所有独立项目实体（如打牌记分、HSR 行动实验室、食间、Panda SVG 画廊等），便于 AI 直接建立实体关系网。
 - **`ProfilePage` 实体**：通过 `mainEntity` 引用同一个 `Person` 标识，不复制另一份作者身份。
-- **`FAQPage` 实体**：只描述实际挂载的 `FaqSection`；双语问题与回答从 `src/data/faq.ts` 同源生成，使用原生 `details` / `summary` 展示。构建检查逐条核对可见正文、锚点与 Schema，不添加页面上不存在的问答。
+- **公开账号**由 `src/data/socials.ts` 统一维护。联系区、`Person.sameAs` 和 `llms-full.txt` 共用 GitHub、B 站、X 和 LINUX DO 的个人主页链接。
 
 ---
 
@@ -52,7 +52,7 @@
   - 独立集合 `https://www.cduyzh.top/sitemap-pages.xml` 采用标准 `<urlset>`，通过 `<xhtml:link rel="alternate">` 完整互联中文页与英文页 (`/en.html`)。
 - **LLM 与 Agent 语义发现**：
   - `/llms.txt`：符合 llmstxt.org 规范，提供工作室摘要、中英文入口、各子站与独立项目直接跳转链接与地理事实（四川成都）。
-  - `/llms-full.txt`：提供全站知识库、各站点与产品架构、技术栈规范与中英文常见问答（FAQ）。
+  - `/llms-full.txt` 提供各站点入口、双语作品摘要、技术栈与公开联系方式。
 
 ---
 

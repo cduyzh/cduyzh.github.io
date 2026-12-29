@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const origin = 'https://www.cduyzh.top';
+const linuxDoUrl = 'https://linux.do/u/cduyzh/summary';
 const locales = [
   { file: 'index.html', lang: 'zh-CN', url: `${origin}/` },
   { file: 'en.html', lang: 'en', url: `${origin}/en.html` },
@@ -38,21 +39,14 @@ export function verifyBuild(directory = 'dist') {
     const page = graph.find(entity => entity['@type'] === 'CollectionPage');
     const person = graph.find(entity => entity['@type'] === 'Person');
     const profile = graph.find(entity => entity['@type'] === 'ProfilePage');
-    const faq = graph.find(entity => entity['@type'] === 'FAQPage');
     assert.equal(person?.['@id'], `${origin}/#person`, `${label} stable author identity`);
+    assert.ok(person.sameAs.includes(linuxDoUrl), `${label} LINUX DO author profile`);
     assert.equal(site?.publisher?.['@id'], person?.['@id'], `${label} publisher identity`);
     assert.equal(page?.url, locale.url, `${label} CollectionPage URL`);
     assert.equal(profile?.mainEntity?.['@id'], person?.['@id'], `${label} ProfilePage author identity`);
     assert.equal(profile?.url, locale.url, `${label} ProfilePage URL`);
-    assert.equal(faq?.url, `${locale.url}#faq`, `${label} FAQPage URL`);
-    const faqHtml = html.match(/<section\b[^>]*\bid="faq"[^>]*>([\s\S]*?)<\/section>/)?.[1];
-    assert.ok(faqHtml, `${label} visible FAQ section exists`);
-    const visibleFaq = [...faqHtml.matchAll(/<details\b[^>]*\bid="([^"]+)"[^>]*>\s*<summary>([\s\S]*?)<\/summary>\s*<p>([\s\S]*?)<\/p>\s*<\/details>/g)]
-      .map(([, id, question, answer]) => ({ id, question: decodeText(question), answer: decodeText(answer) }));
-    assert.ok(visibleFaq.length > 0, `${label} native FAQ disclosures are prerendered`);
-    assert.deepEqual(visibleFaq.map(entry => entry.question), faq?.mainEntity?.map(entry => entry.name), `${label} visible FAQ questions match schema`);
-    assert.deepEqual(visibleFaq.map(entry => entry.answer), faq?.mainEntity?.map(entry => entry.acceptedAnswer?.text), `${label} visible FAQ answers match schema`);
-    assert.deepEqual(visibleFaq.map(entry => `${locale.url}#${entry.id}`), faq?.mainEntity?.map(entry => entry['@id']), `${label} FAQ anchors match schema`);
+    assert.ok(!graph.some(entity => entity['@type'] === 'FAQPage'), `${label} removed FAQ schema`);
+    assert.doesNotMatch(html, /\b(?:id="faq"|href="#faq")/, `${label} removed FAQ section and links`);
     const projects = site?.hasPart;
     assert.ok(projects?.length > 0, `${label} projects schema`);
     const ids = [...html.matchAll(/<article\b[^>]*\bid="project-card-([^"]+)"/g)].map(match => match[1]);
@@ -75,13 +69,13 @@ export function verifyBuild(directory = 'dist') {
     const contact = html.match(/<section\b[^>]*\bid="contact"[^>]*>([\s\S]*?)<\/section>/)?.[1];
     assert.ok(contact, `${label} prerendered contact section`);
     const contactText = decodeText(contact);
-    for (const platform of [/GitHub/i, /Email|邮箱/i, /X|推特|Twitter/i, /小红书|Xiaohongshu/i, /微信|WeChat/i, /B\s*站|Bilibili/i, /公众号|WeChat Official Account/i]) {
+    for (const platform of [/GitHub/i, /Email|邮箱/i, /推特|Twitter/i, /LINUX DO/i, /微信|WeChat/i, /B\s*站|Bilibili/i, /公众号|WeChat Official Account/i]) {
       assert.ok(platform.test(contactText), `${label} contact platform ${platform}`);
     }
     assert.ok(contact.includes('https://github.com/cduyzh'), `${label} GitHub contact URL`);
     assert.ok(contact.includes('https://space.bilibili.com/21083720'), `${label} Bilibili contact URL`);
     assert.ok(contact.includes('https://x.com/cduyzh_top'), `${label} X contact URL`);
-    assert.ok(contact.includes('https://www.xiaohongshu.com/user/profile/'), `${label} Xiaohongshu profile URL`);
+    assert.ok(contact.includes(`href="${linuxDoUrl}"`), `${label} LINUX DO contact URL`);
     assert.ok(!/待补充|Account details pending/i.test(contactText), `${label} no pending contact placeholders`);
     catalogs.push(ids);
     projectNames.push(projects.map(project => project.name));
@@ -109,6 +103,8 @@ export function verifyBuild(directory = 'dist') {
   assert.equal([...llms.matchAll(/^- \[/gm)].length, catalogs[0].length, 'LLM project catalog matches visible projects');
   const fullLlms = readFileSync(path.join(root, 'llms-full.txt'), 'utf8');
   assert.ok(!hiddenProjectPattern.test(fullLlms), 'Unpublished apps excluded from full LLM documentation');
+  assert.ok(fullLlms.includes(linuxDoUrl), 'Full LLM documentation includes LINUX DO profile');
+  assert.doesNotMatch(fullLlms, /^## .*Frequently Asked Questions/im, 'Full LLM documentation excludes the removed FAQ');
   const fullCatalog = fullLlms.split('## 2. Featured Projects Catalog\n')[1];
   assert.ok(fullCatalog, 'Full LLM project catalog section');
   const fullProjectNames = [...fullCatalog.split(/\n## /)[0].matchAll(/^### (.+)$/gm)].map(match => match[1]);

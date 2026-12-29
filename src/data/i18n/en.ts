@@ -144,8 +144,8 @@ export const enProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-archive.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-archive-project.jpg',
-    coverAlt: 'HSR Speedrun Archive cosmic vault artwork with golden astrolabe rings, smoked-glass hexagonal monoliths, four endgame mode emblems, and replay filmstrips'
+    cover: '/assets/hsr-archive-project.webp',
+    coverAlt: 'March 7th raises her camera beside a replay filmstrip showing Stelle, Dan Heng, Himeko and Welt.'
   },
   {
     id: '02',
@@ -166,8 +166,8 @@ export const enProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-trend.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-trend-project.jpg',
-    coverAlt: 'HSR HP Trends dark data visualization artwork with ascending mint-cyan and amber-gold trend curves, perspective grid, and multi-wave crystal bars'
+    cover: '/assets/hsr-trend-project.webp',
+    coverAlt: 'Jade bars and a gold line illustrate changes in enemy HP across a moonlit lake beside the Abundant Ebon Deer.'
   },
   {
     id: '15',
@@ -184,8 +184,8 @@ export const enProjects: LocalizedProject[] = [
     highlights: ['Calculate action value and speed thresholds', 'Simulate team action advance and buffs', 'Save and export battle plans'],
     demoUrl: 'https://hsr.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-action-lab-project.jpg',
-    coverAlt: 'HSR Action Lab precision timeline artwork with a calibrated speed-breakpoint chronometer dial, four action-value tracks, coral action-advance leap arc, and SP/energy gauges'
+    cover: '/assets/hsr-action-lab-project.webp',
+    coverAlt: 'Sparkle pulls Archer forward with red strings. Arrows on a timeline beneath a golden clock show his turn advancing.'
   },
   {
     id: '10',

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { ArrowUpRight, BookHeart, Check, Copy, Github, Mail, MessageSquare, Newspaper, Video } from 'lucide-react';
+import { ArrowUpRight, Check, Copy, Github, Mail, MessageSquare, MessagesSquare, Newspaper, Video } from 'lucide-react';
 import { contactData, socialsData } from '../data/socials';
 import { useLanguage } from '../context/LanguageContext';
 import './contact.css';
@@ -12,7 +12,7 @@ function SocialIcon({ name }: { name?: string }) {
     case 'Github': return <Github size={22} aria-hidden="true" />;
     case 'Mail': return <Mail size={22} aria-hidden="true" />;
     case 'MessageSquare': return <MessageSquare size={22} aria-hidden="true" />;
-    case 'BookHeart': return <BookHeart size={22} aria-hidden="true" />;
+    case 'MessagesSquare': return <MessagesSquare size={22} aria-hidden="true" />;
     case 'Video': return <Video size={22} aria-hidden="true" />;
     case 'Newspaper': return <Newspaper size={22} aria-hidden="true" />;
     default: return <ArrowUpRight size={22} aria-hidden="true" />;
@@ -89,7 +89,6 @@ export default function ContactSection() {
       case '微信 / 公众号': return 'WeChat / Official';
       case 'B 站': return 'Bilibili';
       case 'X（推特）': return 'X (Twitter)';
-      case '小红书': return 'Xiaohongshu';
       default: return name;
     }
   };

@@ -49,9 +49,9 @@ export const socialsData: SocialLink[] = [
     icon: 'ArrowUpRight'
   },
   {
-    name: '小红书',
-    handle: 'cduyzh',
-    url: 'https://www.xiaohongshu.com/user/profile/557001e6484fb6782b7f2fc2',
-    icon: 'BookHeart'
+    name: 'LINUX DO',
+    handle: '@cduyzh',
+    url: 'https://linux.do/u/cduyzh/summary',
+    icon: 'MessagesSquare'
   }
 ];

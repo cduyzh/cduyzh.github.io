@@ -144,8 +144,8 @@ export const zhProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-archive.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-archive-project.jpg',
-    coverAlt: '星铁竞速档案星穹配图：金色星盘轨道、六边形玻璃档案碑、四种终局徽记与实战录像胶片环'
+    cover: '/assets/hsr-archive-project.webp',
+    coverAlt: '三月七举起相机，身旁的录像胶片依次映出星、丹恒、姬子和瓦尔特。'
   },
   {
     id: '02',
@@ -166,8 +166,8 @@ export const zhProjects: LocalizedProject[] = [
     ],
     demoUrl: 'https://hsr-trend.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-trend-project.jpg',
-    coverAlt: '星铁血量趋势数据可视化配图：青金双色立体血量涨幅曲线、透视网格与多波次柱状图'
+    cover: '/assets/hsr-trend-project.webp',
+    coverAlt: '丰饶玄鹿立在月下，湖面上的青色柱状图与金色折线示意历期敌人血量变化。'
   },
   {
     id: '15',
@@ -184,8 +184,8 @@ export const zhProjects: LocalizedProject[] = [
     highlights: ['计算行动值与 134/160 等速度断点', '模拟全队拉条、行动提前与队伍 Buff', '保存并导出排轴场景'],
     demoUrl: 'https://hsr.cduyzh.top/',
     featured: true,
-    cover: '/assets/hsr-action-lab-project.jpg',
-    coverAlt: '星铁行动实验室时序配图：精密速度断点星表盘、四条行动值轨道、拉条跃迁光弧与战技能量槽'
+    cover: '/assets/hsr-action-lab-project.webp',
+    coverAlt: '花火用红线牵引红 A，金色钟盘前的时间轴以箭头示意行动提前。'
   },
   {
     id: '10',

@@ -171,7 +171,8 @@ html[data-theme="light"] .projects-card--hsr-action-lab { --project-accent: #c24
 .projects-grid[data-category="mac"] .projects-card { grid-column: span 6; }
 .projects-grid[data-category="web"] .projects-card,
 .projects-grid[data-category="mobile"] .projects-card { grid-column: span 12; }
-.projects-grid[data-category="game"] .projects-card:last-child { grid-column: span 12; }
+.projects-grid[data-category="game"] .projects-card { grid-column: span 4; }
+.projects-grid[data-category="game"] .projects-summary { flex-grow: 1; }
 
 .projects-card--panda-svg,
 .projects-grid[data-category="mobile"] .projects-card {
@@ -487,8 +488,10 @@ html[data-theme="light"] .projects-card--hsr-action-lab { --project-accent: #c24
     text-align: left;
     max-width: 46ch;
   }
-  .projects-card { grid-column: span 6; }
-  .projects-card--mediaforge { grid-column: span 6; }
+  .projects-card,
+  .projects-card--mediaforge,
+  .projects-grid[data-category="game"] .projects-card { grid-column: span 6; }
+  .projects-grid[data-category="game"] .projects-card:last-child,
   .projects-card--panda-svg { grid-column: span 12; }
 }
 
